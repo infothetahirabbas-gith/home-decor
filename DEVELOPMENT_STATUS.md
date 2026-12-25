@@ -72,11 +72,13 @@ cluster growth. Tool roadmap: 17 live of 50 PRD-listed.
     HTML, skip link, focus, alt text, reduced motion). Core Web Vitals and
     Lighthouse are UNMEASURED at launch; targets LCP 2.5s, INP 200ms,
     CLS 0.1 to be verified with field data.
-12. Production deployment and documentation: Vercel production deploy from
-    this repo; GitHub repository creation via connector returned 403
-    (integration permission), so repo creation plus Muse GitHub App
-    selection is the pending owner-side route, then code push and Vercel
-    git linking for auto-deploy. README and this file document the rest.
+12. Production deployment and documentation: DONE. GitHub repository
+    published at github.com/infothetahirabbas-gith/home-decor (public,
+    main, 110 files, commit 869ac91). Vercel project home-decor is
+    git-connected to that repository with production branch main for
+    push-to-deploy. Live production URL:
+    https://home-decor-one-nu.vercel.app (home-decor.vercel.app is not
+    this project). README and this file document the rest.
 
 ## QA at launch (scripts/qa.mjs)
 
@@ -93,6 +95,3 @@ cluster growth. Tool roadmap: 17 live of 50 PRD-listed.
 - DATABASE_URL (PostgreSQL) + auth provider for accounts/CMS/sync.
 - Email provider for newsletter delivery and contact inbox.
 - GA4 ID and Google Search Console verification.
-- GitHub: create public repo `home-decor` in the signed-in browser and add
-  it to the Muse GitHub App selected repositories; then push this code
-  and link Vercel for auto-deploy from main.
