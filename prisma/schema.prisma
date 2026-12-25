@@ -1,0 +1,238 @@
+// Home Decor database schema (PostgreSQL via Prisma).
+// Architecture phase: schema and migration are in the repo so the CMS,
+// accounts and persistence layers can be connected when real credentials
+// (DATABASE_URL, auth provider) are provided. Nothing here is faked as live:
+// the current site runs on typed content files plus localStorage.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  SUPER_ADMIN
+  ADMINISTRATOR
+  MANAGING_EDITOR
+  EDITOR
+  AUTHOR
+  CONTRIBUTOR
+  REVIEWER
+  PRODUCT_RESEARCHER
+  SEO_MANAGER
+}
+
+enum EditorialStatus {
+  IDEA
+  RESEARCH
+  DRAFT
+  EDITORIAL_REVIEW
+  SEO_REVIEW
+  VISUAL_REVIEW
+  APPROVED
+  PUBLISHED
+  NEEDS_UPDATE
+  ARCHIVED
+}
+
+enum ContentType {
+  HUB
+  SUBCATEGORY
+  ARTICLE
+  ROOM_GUIDE
+  STYLE_GUIDE
+  BUYING_GUIDE
+  DIY_TUTORIAL
+  TRANSFORMATION
+  GLOSSARY_TERM
+  COUNTRY_GUIDE
+  TOOL
+}
+
+model User {
+  id           String    @id @default(cuid())
+  email        String    @unique
+  displayName  String?
+  role         Role      @default(CONTRIBUTOR)
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+  authored     Content[] @relation("AuthoredContent")
+  reviewed     Content[] @relation("ReviewedContent")
+  savedItems   SavedItem[]
+  moodBoards   MoodBoard[]
+  roomPlans    RoomPlan[]
+  auditLogs    AuditLog[]
+
+  @@index([role])
+}
+
+model Content {
+  id            String          @id @default(cuid())
+  type          ContentType
+  slug          String
+  title         String
+  excerpt       String?
+  body          Json?
+  status        EditorialStatus @default(IDEA)
+  authorId      String?
+  author        User?           @relation("AuthoredContent", fields: [authorId], references: [id])
+  reviewerId    String?
+  reviewer      User?           @relation("ReviewedContent", fields: [reviewerId], references: [id])
+  seoTitle      String?
+  seoDescription String?
+  canonicalPath String?
+  publishedAt   DateTime?
+  updatedAt     DateTime        @updatedAt
+  createdAt     DateTime        @default(now())
+  media         Media[]         @relation("ContentMedia")
+  categories    Category[]      @relation("ContentCategories")
+
+  @@unique([type, slug])
+  @@index([status])
+  @@index([type, status])
+}
+
+model Category {
+  id       String    @id @default(cuid())
+  slug     String    @unique
+  name     String
+  parentId String?
+  parent   Category? @relation("CategoryTree", fields: [parentId], references: [id])
+  children Category[] @relation("CategoryTree")
+  contents Content[] @relation("ContentCategories")
+
+  @@index([parentId])
+}
+
+model Media {
+  id          String    @id @default(cuid())
+  url         String
+  altText     String
+  caption     String?
+  source      String
+  licence     String
+  width       Int?
+  height      Int?
+  createdAt   DateTime  @default(now())
+  contents    Content[] @relation("ContentMedia")
+}
+
+model SavedItem {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  href      String
+  title     String
+  kind      String
+  imageUrl  String?
+  createdAt DateTime @default(now())
+
+  @@unique([userId, href])
+  @@index([userId])
+}
+
+model MoodBoard {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  name      String
+  room      String
+  colors    Json
+  images    Json
+  tags      Json
+  notes     String?
+  isPrivate Boolean  @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId])
+}
+
+model RoomPlan {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  name      String
+  plan      Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId])
+}
+
+model NewsletterSubscriber {
+  id           String    @id @default(cuid())
+  email        String    @unique
+  confirmedAt  DateTime?
+  unsubscribedAt DateTime?
+  createdAt    DateTime  @default(now())
+}
+
+model AuditLog {
+  id        String   @id @default(cuid())
+  actorId   String?
+  actor     User?    @relation(fields: [actorId], references: [id])
+  action    String
+  entity    String
+  entityId  String?
+  metadata  Json?
+  createdAt DateTime @default(now())
+
+  @@index([entity, entityId])
+  @@index([createdAt])
+}
+
+// Home Improvement wing extensions: content revisions, redirects, reader
+// feedback, saved projects and calculator configurations.
+model ContentRevision {
+  id        String   @id @default(cuid())
+  contentId String
+  editorId  String?
+  summary   String
+  body      Json?
+  createdAt DateTime @default(now())
+
+  @@index([contentId])
+}
+
+model Redirect {
+  id        String   @id @default(cuid())
+  fromPath  String   @unique
+  toPath    String
+  permanent Boolean  @default(true)
+  createdAt DateTime @default(now())
+}
+
+model Feedback {
+  id        String   @id @default(cuid())
+  pagePath  String
+  kind      String
+  message   String
+  email     String?
+  resolved  Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  @@index([pagePath])
+}
+
+model SavedProject {
+  id        String   @id @default(cuid())
+  userId    String
+  name      String
+  kind      String
+  data      Json
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId])
+}
+
+model CalculatorConfig {
+  id        String   @id @default(cuid())
+  toolSlug  String   @unique
+  config    Json
+  updatedAt DateTime @updatedAt
+}
