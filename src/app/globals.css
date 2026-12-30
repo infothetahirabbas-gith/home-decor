@@ -58,3 +58,13 @@ input[type="checkbox"] { accent-color: #454b3b; }
   main { padding: 0 !important; }
   a { color: #242421; text-decoration: none; }
 }
+
+details.toc-dropdown summary { list-style: none; cursor: pointer; }
+details.toc-dropdown summary::-webkit-details-marker { display: none; }
+details.toc-dropdown summary:focus-visible { outline: 3px solid var(--color-brass); outline-offset: 3px; border-radius: 6px; }
+details.toc-dropdown .toc-arrow { display: inline-block; transition: transform .25s ease; }
+details.toc-dropdown[open] .toc-arrow { transform: rotate(180deg); }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  details.toc-dropdown .toc-arrow { transition: none; }
+}

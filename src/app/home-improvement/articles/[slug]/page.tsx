@@ -79,20 +79,6 @@ export default async function WingArticlePage({ params }: { params: Promise<{ sl
         </Container>
       </section>
       <Container className="py-14">
-        <div className="no-print mb-8 lg:hidden">
-          <details className="faq rounded-2xl border border-line bg-linen px-5 py-3">
-            <summary className="flex items-center justify-between font-display text-lg text-ink">
-              Contents <span className="faq-plus text-xl text-brass" aria-hidden="true">+</span>
-            </summary>
-            <ul className="space-y-2.5 py-4">
-              {article.sections.map((sec, i) => (
-                <li key={sec.h}><a href={`#section-${i}`} className="text-cocoa hover:text-clay">{sec.h}</a></li>
-              ))}
-              <li><a href="#checklist" className="text-cocoa hover:text-clay">Checklist</a></li>
-              <li><a href="#faqs" className="text-cocoa hover:text-clay">FAQs</a></li>
-            </ul>
-          </details>
-        </div>
         <div className="grid gap-12 lg:grid-cols-[280px_1fr]">
           <aside className="lg:sticky lg:top-44 lg:self-start">
             <p className="text-sm leading-relaxed text-cocoa">
@@ -104,14 +90,20 @@ export default async function WingArticlePage({ params }: { params: Promise<{ sl
               <br />Updated 26 December 2026
               <br />{article.readMinutes} minute read · {article.difficulty}
             </p>
-            <p className="mt-8 text-[11px] font-bold uppercase tracking-[0.28em] text-clay">Contents</p>
-            <ul className="mt-4 space-y-2.5">
-              {article.sections.map((sec, i) => (
-                <li key={sec.h}><a href={`#section-${i}`} className="text-cocoa hover:text-clay">{sec.h}</a></li>
-              ))}
-              <li><a href="#checklist" className="text-cocoa hover:text-clay">Checklist</a></li>
-              <li><a href="#faqs" className="text-cocoa hover:text-clay">FAQs</a></li>
-            </ul>
+            <details className="toc-dropdown no-print mt-8 rounded-2xl border border-line bg-linen px-5 py-3">
+              <summary className="flex items-center justify-between font-display text-lg text-ink">
+                Table of Contents <span className="toc-arrow text-xl text-brass" aria-hidden="true">&#9662;</span>
+              </summary>
+              <nav aria-label="Table of contents">
+                <ul className="space-y-2.5 py-4">
+                  {article.sections.map((sec, i) => (
+                    <li key={sec.h}><a href={`#section-${i}`} className="text-cocoa hover:text-clay">{sec.h}</a></li>
+                  ))}
+                  <li><a href="#checklist" className="text-cocoa hover:text-clay">Checklist</a></li>
+                  <li><a href="#faqs" className="text-cocoa hover:text-clay">FAQs</a></li>
+                </ul>
+              </nav>
+            </details>
             {category && (
               <div className="mt-8 rounded-3xl bg-sand/60 p-6">
                 <p className="font-display text-xl text-ink">{category.name}</p>

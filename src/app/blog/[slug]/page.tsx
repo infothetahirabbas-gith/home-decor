@@ -58,18 +58,6 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       />
       <Container className="py-14">
         <div className="no-print mb-8 flex flex-wrap items-center gap-3 lg:hidden">
-          <details className="faq w-full rounded-2xl border border-line bg-linen px-5 py-3">
-            <summary className="flex items-center justify-between font-display text-lg text-ink">
-              Contents <span className="faq-plus text-xl text-brass" aria-hidden="true">+</span>
-            </summary>
-            <ul className="space-y-2.5 py-4">
-              {article.sections.map((sec, i) => (
-                <li key={sec.h}><a href={`#section-${i}`} className="text-cocoa hover:text-clay">{sec.h}</a></li>
-              ))}
-              <li><a href="#checklist" className="text-cocoa hover:text-clay">Checklist</a></li>
-              <li><a href="#faqs" className="text-cocoa hover:text-clay">FAQs</a></li>
-            </ul>
-          </details>
           <PrintButton />
         </div>
         <div className="grid gap-12 lg:grid-cols-[280px_1fr]">
@@ -86,14 +74,20 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               <br />
               {article.readMinutes} minute read
             </p>
-            <p className="mt-8 text-[11px] font-bold uppercase tracking-[0.28em] text-clay">Contents</p>
-            <ul className="mt-4 space-y-2.5">
-              {article.sections.map((s, i) => (
-                <li key={s.h}><a href={`#section-${i}`} className="text-cocoa hover:text-clay">{s.h}</a></li>
-              ))}
-              <li><a href="#checklist" className="text-cocoa hover:text-clay">Checklist</a></li>
-              <li><a href="#faqs" className="text-cocoa hover:text-clay">FAQs</a></li>
-            </ul>
+            <details className="toc-dropdown no-print mt-8 rounded-2xl border border-line bg-linen px-5 py-3">
+              <summary className="flex items-center justify-between font-display text-lg text-ink">
+                Table of Contents <span className="toc-arrow text-xl text-brass" aria-hidden="true">&#9662;</span>
+              </summary>
+              <nav aria-label="Table of contents">
+                <ul className="space-y-2.5 py-4">
+                  {article.sections.map((s, i) => (
+                    <li key={s.h}><a href={`#section-${i}`} className="text-cocoa hover:text-clay">{s.h}</a></li>
+                  ))}
+                  <li><a href="#checklist" className="text-cocoa hover:text-clay">Checklist</a></li>
+                  <li><a href="#faqs" className="text-cocoa hover:text-clay">FAQs</a></li>
+                </ul>
+              </nav>
+            </details>
             <div className="mt-6 hidden lg:block"><PrintButton /></div>
             <div className="mt-8 hidden lg:block"><AdContainer slot="sidebar" /></div>
           </aside>
