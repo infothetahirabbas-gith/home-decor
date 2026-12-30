@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const article = wingArticleBySlug(slug);
   if (!article) return {};
-  return pageMeta(article.title, article.excerpt, `/home-improvement/articles/${article.slug}`, article.image);
+  return pageMeta(article.title, article.excerpt, `/home-improvement/articles/${article.slug}`, article.image, { type: "article", publishedTime: "2026-12-26" });
 }
 
 export default async function WingArticlePage({ params }: { params: Promise<{ slug: string }> }) {

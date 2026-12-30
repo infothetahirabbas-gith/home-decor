@@ -33,13 +33,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/corrections-policy",
     "/sources-and-references",
     "/faqs",
-    "/search",
     "/about",
     "/contact",
     "/authors/home-decor-editorial-team",
     "/partnerships",
-    "/account",
-    "/dashboard",
     "/privacy",
     "/terms",
     "/editorial-policy",
@@ -50,9 +47,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/disclaimer",
   ];
   const unique = Array.from(new Set(paths));
+  const LAUNCH = "2026-12-26";
+  const latest = articles.reduce((m, a) => ((a.date || LAUNCH) > m ? a.date || LAUNCH : m), LAUNCH);
+  const articleDates = new Map(articles.map((a) => [`/blog/${a.slug}`, a.date || LAUNCH]));
   return unique.map((path) => ({
     url: `${base}${path}`,
-    changeFrequency: path === "" ? "weekly" : "monthly",
+    lastModified: articleDates.get(path) || (path === "" || path === "/blog" ? latest : LAUNCH),
+    changeFrequency: path === "" ? "weekly" as const : "monthly" as const,
     priority: path === "" ? 1 : path.split("/").length <= 2 ? 0.8 : 0.6,
   }));
 }

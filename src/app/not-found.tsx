@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+export const metadata: Metadata = { title: "Page not found | Home Decor", description: "The requested page could not be found on Home Decor. Search rooms, styles and guides, or return home.", robots: { index: false, follow: true } };
 import Link from "next/link";
 import { Container } from "@/components/templates";
 

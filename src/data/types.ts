@@ -18,6 +18,8 @@ export interface StyleGuide {
 
 export interface Article {
   slug: string; title: string; category: string; excerpt: string;
+  metaDescription?: string;
+  sources?: { label: string; url: string }[];
   image: string; alt: string; readMinutes: number; date?: string;
   sections: Section[]; checklist: string[]; faqs: Faq[]; related: string[];
 }

@@ -39,7 +39,7 @@ export function DetailHero({ eyebrow, title, tagline, image, alt, trail, saveIte
 }) {
   return (
     <section className="relative overflow-hidden bg-ink text-cream">
-      <img src={image} alt={alt} className="kenburns absolute inset-0 h-full w-full object-cover opacity-55" />
+      <img src={image} alt={alt} fetchPriority="high" width={1600} height={900} className="kenburns absolute inset-0 h-full w-full object-cover opacity-55" />
       <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/35 to-transparent" aria-hidden="true" />
       <Container className="relative pb-16 pt-10 sm:pb-24">
         <div className="[&_a]:text-cream/80 [&_span]:text-cream">
@@ -90,14 +90,20 @@ export function GuideDetail({ guide, kind, related, relatedArticles }: {
       <Container className="py-14">
         <div className="grid gap-12 lg:grid-cols-[280px_1fr]">
           <aside className="lg:sticky lg:top-36 lg:self-start">
-            <p className="text-[11px] font-bold uppercase tracking-[0.28em] text-clay">On this page</p>
-            <ul className="mt-4 space-y-2.5">
-              {toc.map((t) => (
-                <li key={t.id}>
-                  <a href={`#${t.id}`} className="text-cocoa hover:text-clay">{t.label}</a>
-                </li>
-              ))}
-            </ul>
+            <details className="toc-dropdown no-print rounded-2xl border border-line bg-linen px-5 py-3">
+              <summary className="flex items-center justify-between font-display text-lg text-ink">
+                Table of Contents <span className="toc-arrow text-xl text-brass" aria-hidden="true">&#9662;</span>
+              </summary>
+              <nav aria-label="Table of contents">
+                <ul className="space-y-2.5 py-4">
+                  {toc.map((t) => (
+                    <li key={t.id}>
+                      <a href={`#${t.id}`} className="text-cocoa hover:text-clay">{t.label}</a>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            </details>
             <div className="mt-8 rounded-3xl bg-sand/60 p-6">
               <p className="font-display text-xl text-ink">Plan it with free tools</p>
               <ul className="mt-3 space-y-2 text-sm font-semibold">

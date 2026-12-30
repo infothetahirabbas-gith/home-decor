@@ -7,7 +7,9 @@ import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta(
   "Search Home Decor",
   "Search rooms, styles, guides, DIY projects, buying guides, tools, countries and glossary terms across Home Decor.",
-  "/search"
+  "/search",
+  undefined,
+  { robots: { index: false, follow: true } }
 );
 
 export default async function SearchPage({ searchParams }: { searchParams: Promise<{ q?: string }> }) {

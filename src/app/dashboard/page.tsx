@@ -6,7 +6,9 @@ import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta(
   "My Dashboard and Saved Inspiration",
   "Your saved inspiration, mood boards, room plans and checklist progress, stored privately in your browser.",
-  "/dashboard"
+  "/dashboard",
+  undefined,
+  { robots: { index: false, follow: false } }
 );
 
 export default function DashboardPage() {

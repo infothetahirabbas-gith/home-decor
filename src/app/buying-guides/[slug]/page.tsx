@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const guide = buyingBySlug(slug);
   if (!guide) return {};
-  return pageMeta(guide.title, guide.excerpt, `/buying-guides/${guide.slug}`, guide.image);
+  return pageMeta(guide.title, guide.excerpt, `/buying-guides/${guide.slug}`, guide.image, { type: "article", publishedTime: "2026-12-26" });
 }
 
 export default async function BuyingGuidePage({ params }: { params: Promise<{ slug: string }> }) {
@@ -38,7 +38,21 @@ export default async function BuyingGuidePage({ params }: { params: Promise<{ sl
       />
       <Container className="py-14">
         <div className="max-w-3xl">
-          <aside className="rounded-3xl border border-line bg-sand/50 p-6 text-cocoa">
+          <details className="toc-dropdown no-print rounded-2xl border border-line bg-linen px-5 py-3">
+            <summary className="flex items-center justify-between font-display text-lg text-ink">
+              Table of Contents <span className="toc-arrow text-xl text-brass" aria-hidden="true">&#9662;</span>
+            </summary>
+            <nav aria-label="Table of contents">
+              <ul className="space-y-2.5 py-4">
+                <li><a href="#what-to-consider" className="text-cocoa hover:text-clay">What to consider</a></li>
+                <li><a href="#sizing" className="text-cocoa hover:text-clay">Sizing that works</a></li>
+                <li><a href="#care" className="text-cocoa hover:text-clay">Care and maintenance</a></li>
+                <li><a href="#price" className="text-cocoa hover:text-clay">About price</a></li>
+                <li><a href="#faqs" className="text-cocoa hover:text-clay">FAQs</a></li>
+              </ul>
+            </nav>
+          </details>
+          <aside className="mt-8 rounded-3xl border border-line bg-sand/50 p-6 text-cocoa">
             <p><strong className="text-ink">How we write buying guides:</strong> {guide.methodology}</p>
             <p className="mt-3 text-sm">
               Affiliate disclosure: Home Decor may earn a commission from qualifying purchases made through
@@ -46,7 +60,7 @@ export default async function BuyingGuidePage({ params }: { params: Promise<{ sl
               paid for placement. See our <Link href="/affiliate-disclosure" className="font-bold text-clay hover:underline">affiliate disclosure</Link>.
             </p>
           </aside>
-          <h2 className="mt-12 font-display text-3xl text-ink sm:text-4xl">What to consider</h2>
+          <h2 id="what-to-consider" className="mt-12 scroll-mt-36 font-display text-3xl text-ink sm:text-4xl">What to consider</h2>
           <div className="mt-7 grid gap-5 sm:grid-cols-2">
             {guide.considerations.map((c, i) => (
               <article key={c.title} className="rounded-3xl border border-line bg-linen p-6">
@@ -70,13 +84,13 @@ export default async function BuyingGuidePage({ params }: { params: Promise<{ sl
               </ul>
             </div>
           </div>
-          <h2 className="mt-12 font-display text-3xl text-ink sm:text-4xl">Sizing that works</h2>
+          <h2 id="sizing" className="mt-12 scroll-mt-36 font-display text-3xl text-ink sm:text-4xl">Sizing that works</h2>
           <div className="mt-4 text-lg"><BodyText body={guide.sizing} /></div>
-          <h2 className="mt-12 font-display text-3xl text-ink sm:text-4xl">Care and maintenance</h2>
+          <h2 id="care" className="mt-12 scroll-mt-36 font-display text-3xl text-ink sm:text-4xl">Care and maintenance</h2>
           <div className="mt-4 text-lg"><BodyText body={guide.care} /></div>
-          <h2 className="mt-12 font-display text-3xl text-ink sm:text-4xl">About price</h2>
+          <h2 id="price" className="mt-12 scroll-mt-36 font-display text-3xl text-ink sm:text-4xl">About price</h2>
           <div className="mt-4 text-lg"><BodyText body={guide.priceNote} /></div>
-          <h2 className="mt-12 font-display text-3xl text-ink sm:text-4xl">Frequently asked questions</h2>
+          <h2 id="faqs" className="mt-12 scroll-mt-36 font-display text-3xl text-ink sm:text-4xl">Frequently asked questions</h2>
           <div className="mt-6"><FaqList faqs={guide.faqs} /></div>
         </div>
         <section className="mt-20">

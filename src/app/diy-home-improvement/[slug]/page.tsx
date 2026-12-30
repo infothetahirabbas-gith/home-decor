@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const project = diyBySlug(slug);
   if (!project) return {};
-  return pageMeta(project.title, project.excerpt, `/diy-home-improvement/${project.slug}`, project.image);
+  return pageMeta(project.title, project.excerpt, `/diy-home-improvement/${project.slug}`, project.image, { type: "article", publishedTime: "2026-12-26" });
 }
 
 export default async function DiyProjectPage({ params }: { params: Promise<{ slug: string }> }) {
@@ -49,6 +49,20 @@ export default async function DiyProjectPage({ params }: { params: Promise<{ slu
       <Container className="py-14">
         <div className="grid gap-12 lg:grid-cols-[340px_1fr]">
           <aside className="space-y-6 lg:sticky lg:top-36 lg:self-start">
+            <details className="toc-dropdown no-print rounded-2xl border border-line bg-linen px-5 py-3">
+              <summary className="flex items-center justify-between font-display text-lg text-ink">
+                Table of Contents <span className="toc-arrow text-xl text-brass" aria-hidden="true">&#9662;</span>
+              </summary>
+              <nav aria-label="Table of contents">
+                <ul className="space-y-2.5 py-4">
+                  <li><a href="#materials" className="text-cocoa hover:text-clay">Materials and tools</a></li>
+                  <li><a href="#safety" className="text-cocoa hover:text-clay">Safety first</a></li>
+                  <li><a href="#step-by-step" className="text-cocoa hover:text-clay">Step by step</a></li>
+                  <li><a href="#troubleshooting" className="text-cocoa hover:text-clay">Troubleshooting</a></li>
+                  <li><a href="#faqs" className="text-cocoa hover:text-clay">FAQs</a></li>
+                </ul>
+              </nav>
+            </details>
             <div className="rounded-3xl border border-line bg-linen p-6">
               <p className="text-[11px] font-bold uppercase tracking-[0.28em] text-clay">At a glance</p>
               <dl className="mt-4 space-y-3 text-cocoa">
@@ -57,7 +71,7 @@ export default async function DiyProjectPage({ params }: { params: Promise<{ slu
               </dl>
             </div>
             <div className="rounded-3xl border border-line bg-linen p-6">
-              <h2 className="font-display text-xl text-ink">Materials</h2>
+              <h2 id="materials" className="scroll-mt-36 font-display text-xl text-ink">Materials</h2>
               <ul className="mt-3 space-y-2 text-cocoa">
                 {project.materials.map((m) => <li key={m} className="flex gap-2.5"><span className="text-brass" aria-hidden="true">✦</span>{m}</li>)}
               </ul>
@@ -67,7 +81,7 @@ export default async function DiyProjectPage({ params }: { params: Promise<{ slu
               </ul>
             </div>
             <div className="rounded-3xl bg-ink p-6 text-cream">
-              <h2 className="font-display text-xl">Safety first</h2>
+              <h2 id="safety" className="scroll-mt-36 font-display text-xl">Safety first</h2>
               <p className="mt-3 leading-relaxed text-cream/85">{project.safety}</p>
               <Link href="/diy-safety-disclaimer" className="mt-4 inline-block font-bold text-brass hover:underline">
                 Read the DIY safety disclaimer →
@@ -75,7 +89,7 @@ export default async function DiyProjectPage({ params }: { params: Promise<{ slu
             </div>
           </aside>
           <div className="min-w-0 max-w-3xl">
-            <h2 className="font-display text-3xl text-ink sm:text-4xl">Step by step</h2>
+            <h2 id="step-by-step" className="scroll-mt-36 font-display text-3xl text-ink sm:text-4xl">Step by step</h2>
             <ol className="mt-8 space-y-5">
               {project.steps.map((step, i) => (
                 <li key={i} className="flex gap-5 rounded-3xl border border-line bg-linen p-6">
@@ -84,7 +98,7 @@ export default async function DiyProjectPage({ params }: { params: Promise<{ slu
                 </li>
               ))}
             </ol>
-            <h2 className="mt-14 font-display text-3xl text-ink sm:text-4xl">Troubleshooting</h2>
+            <h2 id="troubleshooting" className="mt-14 scroll-mt-36 font-display text-3xl text-ink sm:text-4xl">Troubleshooting</h2>
             <div className="mt-6 space-y-4">
               {project.troubleshooting.map((t) => (
                 <article key={t.problem} className="rounded-3xl border border-line bg-linen p-6">
@@ -93,7 +107,7 @@ export default async function DiyProjectPage({ params }: { params: Promise<{ slu
                 </article>
               ))}
             </div>
-            <h2 className="mt-14 font-display text-3xl text-ink sm:text-4xl">Frequently asked questions</h2>
+            <h2 id="faqs" className="mt-14 scroll-mt-36 font-display text-3xl text-ink sm:text-4xl">Frequently asked questions</h2>
             <div className="mt-6"><FaqList faqs={project.faqs} /></div>
           </div>
         </div>

@@ -1,21 +1,33 @@
 import type { Metadata } from "next";
-import { SITE_NAME, siteUrl } from "@/lib/site";
+import { SITE_NAME, siteUrl, heroImage } from "@/lib/site";
 
-export function pageMeta(title: string, description: string, path: string, image?: string): Metadata {
+export interface PageMetaOpts {
+  type?: "website" | "article";
+  robots?: { index: boolean; follow: boolean };
+  publishedTime?: string;
+  modifiedTime?: string;
+}
+
+export function pageMeta(title: string, description: string, path: string, image?: string, opts: PageMetaOpts = {}): Metadata {
   const url = `${siteUrl()}${path}`;
+  const img = image || heroImage.src;
   return {
     title: `${title} | ${SITE_NAME}`,
     description,
     alternates: { canonical: url },
+    ...(opts.robots ? { robots: opts.robots } : {}),
     openGraph: {
       title: `${title} | ${SITE_NAME}`,
       description,
       url,
       siteName: SITE_NAME,
-      type: "website",
-      images: image ? [{ url: image }] : undefined,
+      type: opts.type || "website",
+      images: [{ url: img }],
+      ...(opts.type === "article" && opts.publishedTime
+        ? { publishedTime: opts.publishedTime, modifiedTime: opts.modifiedTime || opts.publishedTime }
+        : {}),
     },
-    twitter: { card: "summary_large_image", title: `${title} | ${SITE_NAME}`, description, images: image ? [image] : undefined },
+    twitter: { card: "summary_large_image", title: `${title} | ${SITE_NAME}`, description, images: [img] },
   };
 }
 

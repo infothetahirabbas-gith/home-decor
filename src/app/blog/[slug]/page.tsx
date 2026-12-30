@@ -18,7 +18,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const article = articleBySlug(slug);
   if (!article) return {};
-  return pageMeta(article.title, article.excerpt, `/blog/${article.slug}`, article.image);
+  return pageMeta(article.title, article.metaDescription || article.excerpt, `/blog/${article.slug}`, article.image, {
+    type: "article",
+    publishedTime: article.date ?? "2026-12-26",
+  });
 }
 
 export default async function ArticlePage({ params }: { params: Promise<{ slug: string }> }) {
@@ -68,9 +71,9 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                 Home Decor Editorial Team
               </Link>
               <br />
-              Published 26 December 2026
+              Published {article.date === "2026-12-30" ? "30 December 2026" : "26 December 2026"}
               <br />
-              Updated 26 December 2026
+              Updated {article.date === "2026-12-30" ? "30 December 2026" : "26 December 2026"}
               <br />
               {article.readMinutes} minute read
             </p>
@@ -85,6 +88,9 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                   ))}
                   <li><a href="#checklist" className="text-cocoa hover:text-clay">Checklist</a></li>
                   <li><a href="#faqs" className="text-cocoa hover:text-clay">FAQs</a></li>
+                  {article.sources && article.sources.length > 0 && (
+                    <li><a href="#sources" className="text-cocoa hover:text-clay">Sources and further reading</a></li>
+                  )}
                 </ul>
               </nav>
             </details>
@@ -105,6 +111,18 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               <h2 className="font-display text-3xl text-ink sm:text-4xl">Frequently asked questions</h2>
               <div className="mt-6"><FaqList faqs={article.faqs} /></div>
             </section>
+            {article.sources && article.sources.length > 0 && (
+              <section id="sources" className="mt-14 scroll-mt-36">
+                <h2 className="font-display text-3xl text-ink sm:text-4xl">Sources and further reading</h2>
+                <ul className="mt-6 list-disc space-y-2 pl-6 text-lg text-cocoa">
+                  {article.sources.map((s) => (
+                    <li key={s.url}>
+                      <a href={s.url} target="_blank" rel="noopener noreferrer" className="font-semibold text-clay hover:underline">{s.label}</a>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
             <div className="mt-14"><AdContainer slot="article-end" /></div>
             <section className="mt-8 rounded-3xl bg-sand/60 p-6 sm:p-8">
               <h2 className="font-display text-2xl text-ink">One useful room idea, every Sunday</h2>
