@@ -4,6 +4,7 @@ import { roomsExtra } from "@/data/rooms-extra";
 import { stylesExtra } from "@/data/styles-extra";
 import { articlesA } from "@/data/articles-a";
 import { articlesB } from "@/data/articles-b";
+import { articlesDaily } from "@/data/articles-daily";
 import { glossary as glossaryCore } from "@/data/glossary";
 import { glossaryExtra } from "@/data/glossary-extra";
 import { glossaryImprovement } from "@/data/glossary-improvement";
@@ -26,7 +27,7 @@ export { hubFaqs, hubs, countries, diyProjects, buyingGuides, transformations, t
 export const wingCategories = [...wingA, ...wingB, ...wingC, ...wingD, ...wingE];
 export const wingCategoryBySlug = (slug: string) => wingCategories.find((c) => c.slug === slug);
 export const wingArticleBySlug = (slug: string) => wingArticles.find((a) => a.slug === slug);
-export const articles: Article[] = [...articlesA, ...articlesB];
+export const articles: Article[] = [...articlesA, ...articlesB, ...articlesDaily];
 
 export interface Guide {
   slug: string;

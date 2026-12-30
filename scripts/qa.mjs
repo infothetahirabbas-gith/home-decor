@@ -43,7 +43,7 @@ const countSlugs = (text) => (text.match(/"?slug"?:\s*"/g) ?? []).length;
 const counts = {
   rooms: countSlugs(dataText("rooms.ts")) + countSlugs(dataText("rooms-extra.ts")),
   styles: countSlugs(dataText("styles.ts")) + countSlugs(dataText("styles-extra-a.ts")) + countSlugs(dataText("styles-extra-b.ts")),
-  articles: countSlugs(dataText("articles-a.ts")) + countSlugs(dataText("articles-b.ts")),
+  articles: countSlugs(dataText("articles-a.ts")) + countSlugs(dataText("articles-b.ts")) + countSlugs(dataText("articles-daily.ts")),
   hubs: countSlugs(dataText("hubs.ts")),
   countries: countSlugs(dataText("countries.ts")),
   diy: countSlugs(dataText("diy.ts")),
@@ -108,7 +108,7 @@ const routes = new Set([
 ]);
 for (const s of [...slugsIn(dataText("rooms.ts")), ...slugsIn(dataText("rooms-extra.ts"))]) routes.add(`/rooms/${s}`);
 for (const s of [...slugsIn(dataText("styles.ts")), ...slugsIn(dataText("styles-extra-a.ts")), ...slugsIn(dataText("styles-extra-b.ts"))]) routes.add(`/interior-design-styles/${s}`);
-for (const s of [...slugsIn(dataText("articles-a.ts")), ...slugsIn(dataText("articles-b.ts"))]) routes.add(`/blog/${s}`);
+for (const s of [...slugsIn(dataText("articles-a.ts")), ...slugsIn(dataText("articles-b.ts")), ...slugsIn(dataText("articles-daily.ts"))]) routes.add(`/blog/${s}`);
 for (const s of slugsIn(dataText("hubs.ts"))) routes.add(`/${s}`);
 for (const s of slugsIn(dataText("countries.ts"))) routes.add(`/home-decor-by-country/${s}`);
 for (const s of slugsIn(dataText("diy.ts"))) routes.add(`/diy-home-improvement/${s}`);
@@ -149,12 +149,12 @@ console.log(`broken internal links: ${broken}`);
 if (broken === 0) ok("broken internal links 0");
 
 // Related slugs in data must exist.
-const articleSlugs = new Set([...slugsIn(dataText("articles-a.ts")), ...slugsIn(dataText("articles-b.ts"))]);
+const articleSlugs = new Set([...slugsIn(dataText("articles-a.ts")), ...slugsIn(dataText("articles-b.ts")), ...slugsIn(dataText("articles-daily.ts"))]);
 const roomSlugs = new Set([...slugsIn(dataText("rooms.ts")), ...slugsIn(dataText("rooms-extra.ts"))]);
 const styleSlugs = new Set([...slugsIn(dataText("styles.ts")), ...slugsIn(dataText("styles-extra-a.ts")), ...slugsIn(dataText("styles-extra-b.ts"))]);
 const hubSlugs = new Set(slugsIn(dataText("hubs.ts")));
 let badRelated = 0;
-for (const name of ["rooms.ts", "styles.ts", "articles-a.ts", "articles-b.ts", "rooms-extra.ts", "styles-extra-a.ts", "styles-extra-b.ts", "hubs.ts"]) {
+for (const name of ["rooms.ts", "styles.ts", "articles-a.ts", "articles-b.ts", "articles-daily.ts", "rooms-extra.ts", "styles-extra-a.ts", "styles-extra-b.ts", "hubs.ts"]) {
   const text = dataText(name);
   for (const m of text.matchAll(/(?:related|relatedArticles|relatedStyles|relatedRooms|relatedHubs):\s*\[([^\]]*)\]/g)) {
     for (const s of m[1].matchAll(/"([^"]+)"/g)) {
@@ -171,7 +171,7 @@ if (badRelated === 0) ok("related slugs all resolve");
 // 6. Image URLs: unique count, placements, HTTP check.
 const imageUrls = [];
 for (const f of textFiles) {
-  for (const m of f.text.matchAll(/https:\/\/images\.unsplash\.com\/photo-[a-z0-9-]+/g)) imageUrls.push(m[0]);
+  for (const m of f.text.matchAll(/https:\/\/(?:images\.unsplash\.com\/photo-[a-z0-9-]+|images\.pexels\.com\/photos\/\d+\/pexels-photo-\d+\.jpeg)/g)) imageUrls.push(m[0]);
 }
 const uniqueImages = [...new Set(imageUrls)];
 console.log(`image placements: ${imageUrls.length}, unique images: ${uniqueImages.length}`);
