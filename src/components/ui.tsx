@@ -141,11 +141,51 @@ export function JsonLd({ data }: { data: Record<string, unknown> }) {
 }
 
 export function BodyText({ body }: { body: string }) {
+  const blocks = body.split(/\n\n+/);
   return (
     <>
-      {body.split(/\n\n+/).map((para, i) => (
-        <p key={i} className="mt-4 leading-[1.85] text-cocoa first:mt-0">{para}</p>
-      ))}
+      {blocks.map((para, i) => {
+        const lines = para.split("\n").map((l) => l.trim()).filter(Boolean);
+        const isTable =
+          lines.length >= 3 &&
+          lines.every((l) => l.startsWith("|") && l.endsWith("|")) &&
+          /^\|[\s:|-]+\|$/.test(lines[1]);
+        if (!isTable) {
+          return (
+            <p key={i} className="mt-4 leading-[1.85] text-cocoa first:mt-0">{para}</p>
+          );
+        }
+        const cells = (line: string) =>
+          line.slice(1, -1).split("|").map((c) => c.trim());
+        const head = cells(lines[0]);
+        const rows = lines.slice(2).map(cells);
+        return (
+          <div key={i} className="mt-6 overflow-x-auto rounded-2xl border border-line">
+            <table className="w-full min-w-[480px] border-collapse text-left text-base">
+              <thead>
+                <tr className="border-b border-line bg-linen">
+                  {head.map((h, j) => (
+                    <th key={j} scope="col" className="px-4 py-3 font-semibold text-ink">{h}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {rows.map((row, r) => (
+                  <tr key={r} className="border-b border-line last:border-0">
+                    {row.map((cell, c) =>
+                      c === 0 ? (
+                        <th key={c} scope="row" className="px-4 py-3 font-semibold text-ink">{cell}</th>
+                      ) : (
+                        <td key={c} className="px-4 py-3 leading-relaxed text-cocoa">{cell}</td>
+                      )
+                    )}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        );
+      })}
     </>
   );
 }
