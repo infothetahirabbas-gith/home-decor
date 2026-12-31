@@ -11,15 +11,16 @@ export function Container({ children, className = "" }: { children: ReactNode; c
   return <div className={`mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8 ${className}`}>{children}</div>;
 }
 
-export function SectionHead({ eyebrow, title, copy, href, linkLabel }: {
-  eyebrow: string; title: string; copy?: string; href?: string; linkLabel?: string;
+export function SectionHead({ eyebrow, title, copy, href, linkLabel, as = "h2" }: {
+  eyebrow: string; title: string; copy?: string; href?: string; linkLabel?: string; as?: "h1" | "h2";
 }) {
+  const Heading = as;
   return (
     <Reveal>
       <div className="flex flex-wrap items-end justify-between gap-6">
         <div className="max-w-2xl">
           <Eyebrow>{eyebrow}</Eyebrow>
-          <h2 className="mt-3 font-display text-4xl leading-tight text-ink sm:text-5xl">{title}</h2>
+          <Heading className="mt-3 font-display text-4xl leading-tight text-ink sm:text-5xl">{title}</Heading>
           {copy && <p className="mt-4 text-lg leading-relaxed text-cocoa">{copy}</p>}
         </div>
         {href && (

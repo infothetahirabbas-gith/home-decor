@@ -16,7 +16,7 @@ export default function StylesPage() {
     <Container className="py-14">
       <Breadcrumbs trail={[{ label: "Interior Design Styles" }]} />
       <div className="mt-10">
-        <SectionHead
+        <SectionHead as="h1"
           eyebrow="Explore by style"
           title="Find the style that feels like you"
           copy={`${counts.styles} style guides with origins, colour palettes, materials, furniture, lighting, room applications and honest budget adaptations.`}

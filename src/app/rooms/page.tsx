@@ -16,7 +16,7 @@ export default function RoomsPage() {
     <Container className="py-14">
       <Breadcrumbs trail={[{ label: "Rooms" }]} />
       <div className="mt-10">
-        <SectionHead
+        <SectionHead as="h1"
           eyebrow="Explore by room"
           title="Every room, done properly"
           copy={`${counts.rooms} room guides covering layout, lighting, flooring, textiles, storage and the small-room and accessible choices that make a space work for real life.`}

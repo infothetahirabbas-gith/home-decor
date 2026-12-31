@@ -17,7 +17,7 @@ export default function BlogPage() {
     <Container className="py-14">
       <Breadcrumbs trail={[{ label: "Blog" }]} />
       <div className="mt-10">
-        <SectionHead
+        <SectionHead as="h1"
           eyebrow="Ideas and guides"
           title="Practical guides, no fluff"
           copy="Colour, lighting, layout, textiles, storage and budget strategy. Every guide ends with a checklist and straight answers to common questions."

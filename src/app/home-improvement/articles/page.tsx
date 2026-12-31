@@ -22,7 +22,7 @@ export default function WingArticlesPage() {
       <Container className="py-14">
         <Breadcrumbs trail={[{ label: "Home Improvement", href: "/home-improvement" }, { label: "Guides" }]} />
         <div className="mt-10">
-          <SectionHead
+          <SectionHead as="h1"
             eyebrow="Improvement guides"
             title="Guides that respect your home and your wallet"
             copy={`${libraryTotal} articles in the wing library: ${wingArticles.length} improvement guides, ${diyProjects.length} DIY tutorials and ${buyingGuides.length} buying guides. Safety notes, materials, tools and region labels where codes and costs vary.`}

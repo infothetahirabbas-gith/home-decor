@@ -17,7 +17,7 @@ export default function ToolsPage() {
     <Container className="py-14">
       <Breadcrumbs trail={[{ label: "Tools" }]} />
       <div className="mt-10">
-        <SectionHead
+        <SectionHead as="h1"
           eyebrow="Interactive tools"
           title="Plan it before you buy it"
           copy={`${counts.tools} working tools with formulas and assumptions shown. No sign-up, no invented prices: budget tools only split numbers you enter.`}

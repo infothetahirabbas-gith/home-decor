@@ -15,7 +15,7 @@ export default function GlossaryPage() {
     <Container className="py-14">
       <Breadcrumbs trail={[{ label: "Glossary" }]} />
       <div className="mt-10">
-        <SectionHead
+        <SectionHead as="h1"
           eyebrow="Design education"
           title="The decor glossary"
           copy={`${counts.glossary} terms explained in plain English, each with its own page. Filter by word or browse by letter.`}

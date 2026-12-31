@@ -14,7 +14,7 @@ export default function PartnershipsPage() {
     <Container className="py-14">
       <Breadcrumbs trail={[{ label: "Partnerships" }]} />
       <div className="mt-10">
-        <SectionHead
+        <SectionHead as="h1"
           eyebrow="Partnerships"
           title="Work with Home Decor"
           copy="We are building a premium decor platform with strict honesty rules. Partnerships that respect those rules are welcome; anything that needs invented prices, ratings or reviews is not."

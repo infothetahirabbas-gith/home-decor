@@ -8,7 +8,21 @@ export interface PageMetaOpts {
   modifiedTime?: string;
 }
 
-export function pageMeta(title: string, description: string, path: string, image?: string, opts: PageMetaOpts = {}): Metadata {
+export function clampDescription(raw: string): string {
+  let d = raw.replace(/\s+/g, " ").trim();
+  if (d.length < 110) {
+    d = `${d.replace(/\.*$/, "")}. Practical guidance with clear steps, checks before you spend, and mistakes to avoid.`;
+  }
+  if (d.length > 158) {
+    const cut = d.slice(0, 158);
+    const dot = cut.lastIndexOf(". ");
+    d = dot > 100 ? cut.slice(0, dot + 1) : `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:]+$/, "")}.`;
+  }
+  return d;
+}
+
+export function pageMeta(title: string, rawDescription: string, path: string, image?: string, opts: PageMetaOpts = {}): Metadata {
+  const description = clampDescription(rawDescription);
   const url = `${siteUrl()}${path}`;
   const img = image || heroImage.src;
   return {

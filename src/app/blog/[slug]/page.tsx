@@ -71,9 +71,9 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                 Home Decor Editorial Team
               </Link>
               <br />
-              Published {article.date === "2026-12-30" ? "30 December 2026" : "26 December 2026"}
+              Published {new Date(`${article.date ?? "2026-12-26"}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })}
               <br />
-              Updated {article.date === "2026-12-30" ? "30 December 2026" : "26 December 2026"}
+              Updated {new Date(`${article.date ?? "2026-12-26"}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })}
               <br />
               {article.readMinutes} minute read
             </p>
@@ -98,6 +98,25 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             <div className="mt-8 hidden lg:block"><AdContainer slot="sidebar" /></div>
           </aside>
           <div className="min-w-0 max-w-3xl">
+            <aside className="rounded-3xl border border-line bg-linen p-6">
+              <p className="text-[11px] font-bold uppercase tracking-[0.28em] text-clay">Quick answer</p>
+              <p className="mt-3 text-lg leading-relaxed text-ink">{article.excerpt}</p>
+              <p className="mt-3 leading-relaxed text-cocoa">Start with the first section for the decision that matters most, then use the checklist at the end before you buy or book anything.</p>
+            </aside>
+            <div className="mt-8 overflow-x-auto rounded-3xl border border-line">
+              <table className="w-full min-w-[520px] border-collapse text-left">
+                <caption className="bg-linen px-5 py-3 text-left font-display text-lg text-ink">This guide at a glance</caption>
+                <thead><tr className="border-b border-line bg-linen"><th scope="col" className="px-5 py-3">Section</th><th scope="col" className="px-5 py-3">What it covers</th></tr></thead>
+                <tbody>
+                  {article.sections.map((section, i) => (
+                    <tr key={section.h} className="border-b border-line last:border-0">
+                      <th scope="row" className="px-5 py-3 font-semibold text-ink"><a className="hover:text-clay hover:underline" href={`#section-${i}`}>{section.h}</a></th>
+                      <td className="px-5 py-3 leading-relaxed text-cocoa">{section.body.split(". ")[0]}.</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
             {article.sections.map((section, i) => (
               <section key={section.h} id={`section-${i}`} className="mt-12 scroll-mt-36 first:mt-0">
                 <h2 className="font-display text-3xl text-ink sm:text-4xl">{section.h}</h2>

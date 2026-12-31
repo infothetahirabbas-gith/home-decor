@@ -10,7 +10,7 @@ export default function ContactPage() {
     <Container className="py-14">
       <Breadcrumbs trail={[{ label: "Contact" }]} />
       <div className="mt-10">
-        <SectionHead eyebrow="Contact" title="Talk to us"
+        <SectionHead as="h1" eyebrow="Contact" title="Talk to us"
           copy="A correction, a question, a room you are stuck on, or a partnership idea. We read everything once the inbox is live, and the form below is honest about its current status." />
       </div>
       <div className="mt-10 grid gap-8 lg:grid-cols-[1fr_360px]">

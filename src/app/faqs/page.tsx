@@ -16,7 +16,7 @@ export default function FaqsPage() {
       <JsonLd data={faqLd(hubFaqs)} />
       <Breadcrumbs trail={[{ label: "FAQs" }]} />
       <div className="mt-10">
-        <SectionHead
+        <SectionHead as="h1"
           eyebrow="Questions, answered"
           title="Decor FAQs"
           copy="The questions we hear most, answered plainly. For depth, every answer has a full guide behind it in the blog."
