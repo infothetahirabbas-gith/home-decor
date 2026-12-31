@@ -6,24 +6,25 @@ import { Footer } from "@/components/footer";
 import { JsonLd } from "@/components/ui";
 import { rooms, styles, articles, tools } from "@/lib/content";
 import { SITE_NAME, SITE_DESCRIPTION, SITE_TAGLINE, siteUrl, heroImage } from "@/lib/site";
+import { clampDescription } from "@/lib/seo";
 
 const fraunces = Fraunces({ subsets: ["latin"], variable: "--font-fraunces", display: "swap" });
 const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl()),
-  title: `${SITE_NAME} | ${SITE_TAGLINE}`,
-  description: SITE_DESCRIPTION,
+  title: `${SITE_NAME} | Room Guides, Styles and DIY Ideas`,
+  description: clampDescription(SITE_DESCRIPTION),
   alternates: { canonical: siteUrl() },
   openGraph: {
-    title: `${SITE_NAME} | ${SITE_TAGLINE}`,
-    description: SITE_DESCRIPTION,
+    title: `${SITE_NAME} | Room Guides, Styles and DIY Ideas`,
+    description: clampDescription(SITE_DESCRIPTION),
     url: siteUrl(),
     siteName: SITE_NAME,
     type: "website",
     images: [{ url: heroImage.src }],
   },
-  twitter: { card: "summary_large_image", title: `${SITE_NAME} | ${SITE_TAGLINE}`, description: SITE_DESCRIPTION, images: [heroImage.src] },
+  twitter: { card: "summary_large_image", title: `${SITE_NAME} | Room Guides, Styles and DIY Ideas`, description: clampDescription(SITE_DESCRIPTION), images: [heroImage.src] },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -3,6 +3,7 @@ import { GlossaryClient } from "@/components/personal";
 import { Container, SectionHead } from "@/components/templates";
 import { Breadcrumbs } from "@/components/ui";
 import { pageMeta } from "@/lib/seo";
+import { heroImage } from "@/lib/site";
 
 export const metadata = pageMeta(
   "Home Decor Glossary",
@@ -21,6 +22,10 @@ export default function GlossaryPage() {
           copy={`${counts.glossary} terms explained in plain English, each with its own page. Filter by word or browse by letter.`}
         />
       </div>
+      <figure className="mt-10">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={heroImage.src} alt={heroImage.alt} width={1600} height={1000} loading="lazy" className="w-full rounded-3xl object-cover" />
+      </figure>
       <div className="mt-10">
         <GlossaryClient terms={glossary} />
       </div>

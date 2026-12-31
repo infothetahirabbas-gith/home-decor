@@ -18,20 +18,30 @@ export function clampDescription(raw: string): string {
     const dot = cut.lastIndexOf(". ");
     d = dot > 100 ? cut.slice(0, dot + 1) : `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:]+$/, "")}.`;
   }
+  if (d.length < 110) d = `${d.replace(/\.*$/, "")}. Clear steps, honest checks and mistakes to avoid, explained in plain English.`.slice(0, 158);
   return d;
+}
+
+export function clampTitle(title: string): string {
+  const full = `${title} | ${SITE_NAME}`;
+  if (full.length <= 65) return full;
+  if (title.length <= 65) return title;
+  const cut = title.slice(0, 65);
+  return cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:|\-]+$/, "").trim();
 }
 
 export function pageMeta(title: string, rawDescription: string, path: string, image?: string, opts: PageMetaOpts = {}): Metadata {
   const description = clampDescription(rawDescription);
   const url = `${siteUrl()}${path}`;
   const img = image || heroImage.src;
+  const seoTitle = clampTitle(title);
   return {
-    title: `${title} | ${SITE_NAME}`,
+    title: seoTitle,
     description,
     alternates: { canonical: url },
     ...(opts.robots ? { robots: opts.robots } : {}),
     openGraph: {
-      title: `${title} | ${SITE_NAME}`,
+      title: seoTitle,
       description,
       url,
       siteName: SITE_NAME,
@@ -41,7 +51,7 @@ export function pageMeta(title: string, rawDescription: string, path: string, im
         ? { publishedTime: opts.publishedTime, modifiedTime: opts.modifiedTime || opts.publishedTime }
         : {}),
     },
-    twitter: { card: "summary_large_image", title: `${title} | ${SITE_NAME}`, description, images: [img] },
+    twitter: { card: "summary_large_image", title: seoTitle, description, images: [img] },
   };
 }
 
