@@ -141,24 +141,33 @@ export function JsonLd({ data }: { data: Record<string, unknown> }) {
 }
 
 export function BodyText({ body }: { body: string }) {
-  const blocks = body.split(/\n\n+/);
+  const cells = (line: string) => line.slice(1, -1).split("|").map((c) => c.trim());
+  const parts: ({ kind: "p"; text: string } | { kind: "table"; lines: string[] })[] = [];
+  for (const block of body.split(/\n\n+/)) {
+    let text: string[] = [];
+    let table: string[] = [];
+    const flushText = () => { if (text.length) parts.push({ kind: "p", text: text.join(" ") }); text = []; };
+    const flushTable = () => {
+      if (table.length >= 3 && /^\|[\s:|-]+\|$/.test(table[1])) parts.push({ kind: "table", lines: table });
+      else if (table.length) parts.push({ kind: "p", text: table.join(" ") });
+      table = [];
+    };
+    for (const raw of block.split("\n")) {
+      const line = raw.trim();
+      if (!line) continue;
+      if (line.startsWith("|") && line.endsWith("|")) { flushText(); table.push(line); }
+      else { flushTable(); text.push(line); }
+    }
+    flushText(); flushTable();
+  }
   return (
     <>
-      {blocks.map((para, i) => {
-        const lines = para.split("\n").map((l) => l.trim()).filter(Boolean);
-        const isTable =
-          lines.length >= 3 &&
-          lines.every((l) => l.startsWith("|") && l.endsWith("|")) &&
-          /^\|[\s:|-]+\|$/.test(lines[1]);
-        if (!isTable) {
-          return (
-            <p key={i} className="mt-4 leading-[1.85] text-cocoa first:mt-0">{para}</p>
-          );
+      {parts.map((part, i) => {
+        if (part.kind === "p") {
+          return <p key={i} className="mt-4 leading-[1.85] text-cocoa first:mt-0">{part.text}</p>;
         }
-        const cells = (line: string) =>
-          line.slice(1, -1).split("|").map((c) => c.trim());
-        const head = cells(lines[0]);
-        const rows = lines.slice(2).map(cells);
+        const head = cells(part.lines[0]);
+        const rows = part.lines.slice(2).map(cells);
         return (
           <div key={i} className="mt-6 overflow-x-auto rounded-2xl border border-line">
             <table className="w-full min-w-[480px] border-collapse text-left text-base">
