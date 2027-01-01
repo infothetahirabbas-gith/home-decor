@@ -1925,5 +1925,926 @@ export const articlesDaily: Article[] = [
       "seasonal-home-refresh",
       "textiles-and-soft-furnishings"
     ]
+  },
+  {
+    "slug": "tv-size-viewing-distance-guide",
+    "title": "What Size TV for Your Room? Viewing Distance Guide",
+    "category": "Living Room",
+    "excerpt": "For most UK living rooms, sit about 1.2 to 1.6 times the TV diagonal from the screen. A 55 inch TV suits about 1.7 to 2.3 metres, and a 65 inch TV suits about 2.0 to 2.7 metres, measured from your eyes to the screen.",
+    "metaDescription": "What size TV for your room? Use the 1.2 to 1.6 times diagonal rule, a size and distance table in metres and feet, plus mount height and cost drivers.",
+    "image": "https://images.pexels.com/photos/6198652/pexels-photo-6198652.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "alt": "Modern living room with a large television on a dark media console facing a light sectional sofa",
+    "readMinutes": 8,
+    "date": "2027-01-01",
+    "sections": [
+      {
+        "h": "The short answer: measure eyes to screen, not wall to wall",
+        "body": "This guide uses UK rooms, metres first with feet beside them, and January 2027 viewing habits: films, sport, news and games on one screen. Sit roughly 1.2 to 1.6 times the screen diagonal away. The closer end fills about 40 degrees of your view, the cinema style figure linked to THX guidance. The farther end fills about 30 degrees, the mixed use figure linked to SMPTE guidance. Measure from where your eyes rest against the sofa back to the screen face. Do not measure wall to wall. Sofa depth, a media unit and a wall bracket all eat distance. If two rows of seats matter, size for the main sofa and accept that a side chair will feel different. Checked against the sources listed for this article on 1 January 2027."
+      },
+      {
+        "h": "Size and distance table for common TVs",
+        "body": "Use the table as a starting range, then test with tape on the wall. Screen width matters too, because a 65 inch TV is about 144 cm wide before the bezel. Check that width against chimney breasts, alcoves and door swings.\n\n| TV diagonal | Screen width, approx. | Seat distance | Best fit |\n| --- | --- | --- | --- |\n| 43 in (109 cm) | 95 cm | 1.3 to 1.8 m (4.3 to 5.8 ft) | Bedroom, small room |\n| 50 in (127 cm) | 111 cm | 1.5 to 2.1 m (5.0 to 6.8 ft) | Small living room |\n| 55 in (140 cm) | 122 cm | 1.7 to 2.3 m (5.5 to 7.5 ft) | Most living rooms |\n| 65 in (165 cm) | 144 cm | 2.0 to 2.7 m (6.5 to 8.8 ft) | Film and sport focus |\n| 75 in (191 cm) | 166 cm | 2.3 to 3.1 m (7.5 to 10.2 ft) | Large living room |\n| 85 in (216 cm) | 188 cm | 2.6 to 3.5 m (8.5 to 11.5 ft) | Media room |\n\nWidths are geometry for a 16:9 picture, rounded. Your model adds bezel and stand feet, so read the maker dimensions before you order."
+      },
+      {
+        "h": "Why some guides give a much longer distance",
+        "body": "Older rules often say 1.5 to 2.5 times the diagonal. That advice suited lower resolution pictures, where pixels showed up sooner. With a good 4K picture you can sit closer before the image looks grainy. Resolution is not the whole story, though. News tickers, game menus and subtitles need legible text. Fast sport can feel tiring if the picture fills too much of your view. Older eyes, glasses and eye strain also matter more than a chart. Treat 1.2 times as an immersive film seat, not a duty. Many households land near 1.4 to 1.6 times for mixed use. If your sofa is fixed at 3 metres, a 65 inch set will look calm rather than huge. A 75 inch set will feel closer to cinema. Neither choice is wrong if the room still works for conversation."
+      },
+      {
+        "h": "A worked example for a 3.6 metre room",
+        "body": "Here is a worked example with illustrative measurements only. Suppose the room is 3.6 metres from TV wall to sofa wall. The sofa back sits against the wall and your eyes rest about 45 cm in front of that wall. A wall mounted screen face sits about 10 cm off the TV wall. Your viewing distance is 360 minus 45 minus 10, which equals 305 cm, or 3.05 metres. Divide 305 by 1.6 and by 1.2. The diagonal range is about 191 cm down to 254 cm, which is 75 to 100 inches. That sounds huge because the maths targets immersion. For mixed use, many people would still choose 65 or 75 inches and enjoy the calmer picture. The lesson is to run both ends of the range, then decide how cinema-like you want daily viewing to feel."
+      },
+      {
+        "h": "Height, glare and the wall behind the TV",
+        "body": "Distance fails if the screen sits too high. Aim the centre of the screen near seated eye level, often around 100 to 110 cm from the floor for a sofa, then adjust for your seat height and recline. A TV over a fireplace usually forces a chin-up angle. That may suit a short clip and punish a two hour film. Check glare at the times you watch. In a UK winter, low sun through a south or west window can wash out a screen by mid afternoon. Curtains, a blind, or turning the seating plan can matter more than one size step. Leave air space around the set as the maker directs. Fix wall brackets into suitable structure with the right fixings. A large TV is heavy, and plasterboard alone is not a fixing plan. If in doubt, use a stand or a qualified installer."
+      },
+      {
+        "h": "Sound, seating width and room balance",
+        "body": "A bigger picture with thin sound can feel odd. Budget for sound as a cost driver, not as an afterthought: a soundbar, a stand wide enough for it, cables, bracket and possibly an installer. Prices in pounds vary by brand, size, panel type and date, so compare the full basket rather than the screen alone. Seating width matters too. Viewers far off centre see weaker contrast and colour on many panels. A wide L-shaped sofa may need the TV centred on the main run, not on the room. Keep a walkway past the media unit. Do not let a huge screen force the sofa into a doorway or block a radiator. The best room is one where people can talk, walk and watch without moving furniture each evening."
+      },
+      {
+        "h": "Test before you buy: tape, cardboard and returns",
+        "body": "Mark the screen outline on the wall with painter tape at the planned height. Sit in every seat. Watch a trailer, read subtitles on your current set from that distance, and check reflections with lamps on. Cardboard cut to size helps you feel the width in an alcove. Measure lift, stair and door access for large sets, plus the box size. Check the retailer returns terms before delivery, in case the size overwhelms the room. Keep packaging until you are sure. January sales can tempt a size jump. Let the tape test decide, not the discount label. If the outline crowds artwork, windows or a chimney breast, step down one size and spend the saving on sound, light control or a better panel."
+      }
+    ,
+      {
+        "h": "Small rooms and corner sofas",
+        "body": "Small UK living rooms often force a corner sofa and a TV in an alcove. In that layout, the best seat may not be the longest seat. Centre the screen on the seats used every night, even if the wall centre looks different. Check viewing angle from the chaise end. If heads turn sharply for a whole film, move the TV, shrink it, or accept that seat as a reading seat. Alcoves can trap sound and heat. Leave maker clearance around the set and do not push a soundbar hard against a wall if ports face back. A media unit lower than the screen centre helps the room feel balanced. Artwork beside a large TV should be quiet, or the wall becomes two competing screens."
+      }
+    ],
+    "checklist": [
+      "Measure from your eyes on the main sofa to the screen face.",
+      "Use 1.2 to 1.6 times the diagonal as your first range.",
+      "Tape the screen outline on the wall and sit in every seat.",
+      "Set screen centre near seated eye level, not over the fireplace by default.",
+      "Check glare in winter afternoon sun and under evening lamps.",
+      "Budget in pounds for bracket, stand, cables, sound and fitting.",
+      "Measure doors, stairs and lift access for the boxed TV.",
+      "Confirm returns terms before a sale size jump."
+    ],
+    "faqs": [
+      {
+        "q": "How far should I sit from a 65 inch TV?",
+        "a": "About 2.0 to 2.7 metres, or 6.5 to 8.8 feet, from your eyes to the screen. The closer end feels like cinema, the farther end suits mixed daily viewing."
+      },
+      {
+        "q": "What size TV suits a sofa 3 metres away?",
+        "a": "A 65 inch TV will feel calm and a 75 inch TV will feel immersive at 3 metres. Tape both outlines on the wall before you decide."
+      },
+      {
+        "q": "Is a TV too big if I can see pixels?",
+        "a": "With a good 4K picture, pixels are rarely the limit at normal sofa distances. Text size, motion comfort and room balance matter more."
+      },
+      {
+        "q": "How high should a TV be mounted?",
+        "a": "Put the centre near seated eye level, often around 100 to 110 cm from the floor on a sofa. Avoid a high fireplace mount for long viewing."
+      },
+      {
+        "q": "Does this guide work outside the UK?",
+        "a": "Yes, the geometry is the same worldwide. Only room sizes, plug types, broadcast habits and prices in local currency change."
+      }
+    ],
+    "related": [
+      "sofa-placement-guide",
+      "coffee-table-size-shape-guide",
+      "layered-lighting-guide"
+    ],
+    "sources": [
+      {
+        "label": "TV viewing distance rules compared",
+        "url": "https://seeitinmyhome.com/furniture/tv-viewing-distance/"
+      },
+      {
+        "label": "TV size and viewing distance guide",
+        "url": "https://screenversus.com/guides/tv-size-and-viewing-distance/"
+      }
+    ]
+  },
+  {
+    "slug": "uk-mattress-size-guide",
+    "title": "UK Mattress Sizes in cm and Feet: A Room-Fit Guide",
+    "category": "Bedroom",
+    "excerpt": "UK mattress sizes run from small single at 75 by 190 cm to super king at 180 by 200 cm. Choose by sleeper height, width per person and the room space left for doors, wardrobes and walking round the bed.",
+    "metaDescription": "UK mattress sizes in cm and feet, width per sleeper, the 10 cm length rule, room-fit checks and cost drivers, with no invented prices.",
+    "image": "https://images.pexels.com/photos/6523294/pexels-photo-6523294.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "alt": "Unmade white quilted mattress on a low upholstered bed frame in a minimalist bedroom",
+    "readMinutes": 8,
+    "date": "2027-01-01",
+    "sections": [
+      {
+        "h": "The short answer: length first, then width, then room",
+        "body": "This guide is for UK beds, in centimetres with feet and inches beside them. Start with length. The National Bed Federation advises a mattress at least 10 cm longer than the tallest sleeper. That makes the 190 cm sizes suit sleepers up to about 180 cm tall. Taller sleepers should look at king or super king at 200 cm long, or a made to measure length. Next choose width by how much room each sleeper gets. Then check the room. A super king in a small bedroom can block wardrobe doors and leave no path to the window. The best size is the largest one that still lets the room work every morning. Checked against the sources listed for this article on 1 January 2027."
+      },
+      {
+        "h": "UK mattress size table",
+        "body": "These are the six standard UK sizes listed by the National Bed Federation. Feet and inches are the trade labels, rounded, not exact conversions.\n\n| Size | Mattress, cm | Trade label | Width each if shared |\n| --- | --- | --- | --- |\n| Small single | 75 by 190 | 2 ft 6 in by 6 ft 3 in | One sleeper |\n| Single | 90 by 190 | 3 ft by 6 ft 3 in | One sleeper |\n| Small double | 120 by 190 | 4 ft by 6 ft 3 in | 60 cm each |\n| Double | 135 by 190 | 4 ft 6 in by 6 ft 3 in | 67.5 cm each |\n| King | 150 by 200 | 5 ft by 6 ft 6 in | 75 cm each |\n| Super king | 180 by 200 | 6 ft by 6 ft 6 in | 90 cm each |\n\nA double gives each partner less width than a small single gives one child. That single fact explains many restless nights. King adds width and length over double. Super king gives each partner the width of a single bed."
+      },
+      {
+        "h": "Frame size is not mattress size",
+        "body": "Bed frames are larger than the mattress they hold. Headboards, side rails and footboards add length and width. A chunky wooden frame can add 10 cm or more in each direction. Divan bases usually match the mattress footprint more closely. Measure the frame outer size before you order, and measure the room with skirting boards, radiators and door swings marked. Also measure access: stairs, landing turns, door widths and ceiling height on a turn. A super king mattress may arrive as one piece or as a zip and link pair. Zip and link can solve access and partner movement, but check how the join feels and whether bedding fits. Tolerance matters too. UK trade practice allows about plus or minus 2 cm on stated mattress size, so a tight frame fit needs maker confirmation."
+      },
+      {
+        "h": "Which size suits which sleeper?",
+        "body": "A small single suits a child or a narrow box room, but an adult guest will feel the width. A single suits children, teens and spare rooms. A small double suits one adult who wants to stretch, or a couple in a tight room for short stays. A double is the common couple size in UK homes, yet it is snug. King suits couples who can spare the floor space and want better sleep separation. Super king suits couples who read, work or have a child or dog joining them, in a room that can take it. Think about bedding cost and laundry too. Larger duvets, protectors and fitted sheets cost more in pounds and take longer to dry in a UK winter. Those running costs are part of size choice, not a footnote."
+      },
+      {
+        "h": "A worked example: will a king fit a 3.2 metre room?",
+        "body": "Here is a worked example with illustrative measurements only. Suppose the bedroom wall for the bed is 3.2 metres wide. A king mattress is 150 cm wide. Add a frame allowance of 10 cm, so the bed takes about 160 cm. The space left is 320 minus 160, which equals 160 cm, or 80 cm each side if centred. That leaves room for bedside tables and a comfortable path. Now test a super king at 180 cm plus 10 cm frame, which equals 190 cm. The space left is 130 cm, or 65 cm each side. That can still work, but wardrobe doors and drawers may clash. Tape both outlines on the floor. Open every door and drawer inside the tape test. The right answer shows itself in five minutes."
+      },
+      {
+        "h": "Cost drivers in pounds, without fake prices",
+        "body": "Price rises with size, but not in a straight line. Cost drivers include materials, springs or foam type, depth, edge support, trial period, delivery, old mattress removal and whether the base is included. A larger size also raises bedding and protector costs for years. Compare like with like: same range, same firmness, same delivery terms. A cheap super king with poor support is worse value than a well made king. Check fire safety labelling and maker guidance for the UK market. Keep the receipt and trial terms. If you share, test together in store if you can. Lie in your sleep positions, turn over, and sit on the edge as you would to dress. Size gets you space. Support decides whether that space feels restful."
+      },
+      {
+        "h": "January reset: measure, tape, then order",
+        "body": "January is a common month to replace a bed after guests and broken sleep. Slow down for one evening of measuring. Note sleeper heights, room walls, door swings, radiator position and access turns. Tape the mattress and frame outline on the floor. Walk round it with a laundry basket. Check bedside sockets, lamp reach and window opening. Then order bedding in the same size language as the mattress, because UK, EU and US size names differ. A US queen is not a UK small double. Keep names and centimetres together on every order. That habit prevents the classic mistake of a beautiful mattress that fits neither frame nor room."
+      }
+    ,
+      {
+        "h": "Bedding sizes and laundry reality",
+        "body": "Bedding names cause as many mistakes as mattress names. A UK king duvet on a double bed gives generous overhang and can feel cosy in winter. A double duvet on a king bed leaves edges short and partners fighting for cover. Fitted sheets must match mattress depth as well as width and length. Deep mattresses need deep fitted sheets. Protectors should be washable and quiet, not crinkly plastic. In a UK winter, a super king duvet is heavy to wash and slow to dry indoors. That can push moisture into the room and worsen window condensation. If laundry space is tight, king size bedding may be the practical sweet spot even when the room fits a super king frame."
+      }
+    ],
+    "checklist": [
+      "Check tallest sleeper height and apply the 10 cm length rule.",
+      "Compare width per sleeper, not just the size name.",
+      "Measure frame outer size, not mattress size alone.",
+      "Tape the bed outline and open doors, drawers and wardrobe fronts.",
+      "Measure stairs, landing turns and door widths for delivery.",
+      "Budget in pounds for base, bedding, protector, delivery and removal.",
+      "Keep UK size name and centimetres together on every order."
+    ],
+    "faqs": [
+      {
+        "q": "What size is a UK double mattress?",
+        "a": "A UK double mattress is 135 by 190 cm, labelled 4 ft 6 in by 6 ft 3 in. Shared by two, that is 67.5 cm of width each."
+      },
+      {
+        "q": "What size is a UK king mattress?",
+        "a": "A UK king mattress is 150 by 200 cm, labelled 5 ft by 6 ft 6 in. It is wider and longer than a double."
+      },
+      {
+        "q": "Is a small double big enough for a couple?",
+        "a": "It can work in a tight room, but each sleeper gets only 60 cm of width. Most couples sleep better in a double or king if the room allows."
+      },
+      {
+        "q": "How tall can I be for a 190 cm mattress?",
+        "a": "Use the 10 cm rule: a 190 cm mattress suits sleepers up to about 180 cm tall. Taller sleepers should look at 200 cm lengths."
+      },
+      {
+        "q": "Are UK and US bed sizes the same?",
+        "a": "No. Names such as queen and king mean different centimetre sizes in different countries. Always order by centimetres as well as name."
+      }
+    ],
+    "related": [
+      "guest-bedroom-ideas",
+      "bedroom-sleep-setup",
+      "winter-bedroom-decor-ideas"
+    ],
+    "sources": [
+      {
+        "label": "UK bed sizes and dimensions",
+        "url": "https://furnitureadvice.co.uk/bed-sizes/"
+      },
+      {
+        "label": "UK mattress sizes explained",
+        "url": "https://sleepmagazine.co.uk/uk-mattress-sizes/"
+      }
+    ]
+  },
+  {
+    "slug": "roman-blind-vs-roller-blind",
+    "title": "Roman Blind vs Roller Blind: Which Suits Your Room?",
+    "category": "Windows",
+    "excerpt": "Choose a roller blind for kitchens, bathrooms, tight recesses and reliable blackout. Choose a Roman blind where soft fabric folds matter most, such as a living room or a bedroom that does not need total darkness.",
+    "metaDescription": "Roman blind vs roller blind compared for blackout, insulation, cleaning, child safety, measuring and cost drivers in UK homes.",
+    "image": "https://images.pexels.com/photos/279640/pexels-photo-279640.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "alt": "Striped Roman blind partially lowered over a bright window in a calm interior",
+    "readMinutes": 8,
+    "date": "2027-01-01",
+    "sections": [
+      {
+        "h": "The short answer by room",
+        "body": "This comparison is for UK homes, with measurements in centimetres and cost drivers in pounds. Roller blinds suit busy and wet rooms. They wipe clean, sit flat in a recess and give precise light control at any height. Roman blinds suit rooms where fabric is part of the decor. Their folds look soft and tailored, and a lined Roman can feel warmer at the window. The trade is care. Folds collect dust, and stains can mean specialist cleaning. Neither blind fixes poor glazing or damp. Both need child safe operation. Decide by room job first: darkness, privacy, glare, moisture or looks. Then choose fabric. Checked against the sources listed for this article on 1 January 2027."
+      },
+      {
+        "h": "Side by side: light, privacy and looks",
+        "body": "The table below sums up the practical differences. Fabric choice can move any row, so read it as a starting point.\n\n| Feature | Roman blind | Roller blind |\n| --- | --- | --- |\n| Look | Soft folds, curtain-like | Flat, clean, minimal |\n| Light control | Good, stacks at top | Precise at any height |\n| Blackout | With blackout lining, edge leaks possible | Blackout fabric, usually darker result |\n| Insulation feel | Better with lining and interlining | Modest, single flat layer |\n| Cleaning | Vacuum folds, spot clean with care | Often wipeable |\n| Wet rooms | Poor choice in steam | Good with moisture resistant fabric |\n| Cost drivers | More fabric and making | Simpler make, usually lower |\n\nA Roman blind still covers part of the window when raised, because folds stack. In a small north facing room that lost daylight matters. A roller rolls into a slim tube and gives the glass back."
+      },
+      {
+        "h": "Blackout and insulation: what really helps",
+        "body": "For a nursery, shift worker or street light bedroom, a blackout roller usually wins. One flat panel leaves fewer edges for light to leak through. Fit inside the recess for a neat look, or outside the recess with overlap for better darkness. Side channels can cut edge light further. A blackout lined Roman looks warmer and softer, but stitch lines and fold edges can glow. Some homes layer both: a blackout roller for sleep and a Roman or curtains for looks. For insulation feel, lined fabric and trapped air help at the glass. Fit close, cover the full window and close blinds at dusk in winter. Do not expect a blind to match double glazing or wall insulation. If condensation forms behind a closed blind, ventilate the room and open the blind in the morning to dry the glass."
+      },
+      {
+        "h": "Kitchens, bathrooms and home offices",
+        "body": "Kitchens and bathrooms punish fabric folds. Steam, grease and splashes mark a Roman blind and can feed mildew in a poorly ventilated room. A wipeable roller in a moisture resistant fabric is the safer daily tool. Keep any blind clear of hob flames and heat. In a home office, glare control matters more than softness. A roller can stop at the exact height that cuts screen glare while keeping daylight above. Screen or dim-out fabrics soften light without full darkness. Roman blinds give a calmer backdrop on video calls and suit a study that doubles as a guest room. Measure desk and monitor position against window light before you choose. Side light is usually kinder than a window directly behind a screen."
+      },
+      {
+        "h": "Child safety is not optional",
+        "body": "Looped cords and chains can strangle babies and toddlers. RoSPA and GOV.UK guidance is clear: keep cords out of reach, fit safety devices and never place a cot or bed where a child can reach a cord. Since 2014, new internal blinds in the UK have had to meet child safety requirements in BS EN 13120. A cleat for pull cords should sit at least 1.5 metres from the floor. A looped chain needs a tensioner or tidy fixed to the wall so the loop stays taut. Do not cut a looped cord to shorten it. RoSPA advises that cutting does not remove the risk and can damage the blind. For a child bedroom, cordless or motorised designs remove the loop altogether. Check every room, including rentals and grandparents homes."
+      },
+      {
+        "h": "Measuring and a worked example",
+        "body": "Decide recess fit or face fit first. Recess fit looks neat and needs accurate width at top, middle and bottom, because UK window recesses are rarely square. Face fit overlaps the wall and can improve blackout and insulation feel. Here is a worked example with illustrative measurements only. Suppose a recess is 120 cm wide and 140 cm deep in drop. For a face fit roller with 5 cm overlap each side, order width is 120 plus 5 plus 5, which equals 130 cm. Add 10 cm above and below for overlap, so drop is 140 plus 10 plus 10, which equals 160 cm. Check handles, tiles, radiators and sill depth before ordering. Makers define order size differently, so follow the chosen maker measuring guide exactly."
+      },
+      {
+        "h": "Cost drivers and care over five years",
+        "body": "Roman blinds usually cost more because they use more fabric and more making time. Cost drivers in pounds include width, drop, fabric, lining, interlining, headrail, motor, fitting and pattern matching. Roller cost drivers include fabric type, blackout coating, cassette, side channels and motor. Ready made sizes cost less when your window matches them. Made to measure costs more and fits better. Care costs differ too. A roller often needs a damp cloth. A Roman needs gentle vacuuming with an upholstery tool and careful spot cleaning. Check the care label before buying, especially for linen and silk blends. Sun fade matters on south facing windows. Lining protects the face fabric and helps the blind hang well."
+      }
+    ,
+      {
+        "h": "Measuring mistakes that spoil both blinds",
+        "body": "Most blind regret starts with measuring. Measure width at top, middle and bottom of the recess and use the narrowest figure for recess fit. Measure drop at left, centre and right. Note window handles, trickle vents, tiles and sill slope. A roller blind tube needs bracket space. A Roman blind stack needs headroom above the glass or it will cover daylight when raised. Patterned Roman fabric needs pattern repeat checked against drop, or the main motif may land cut in half. Blackout roller fabric can curl at edges if the recess is tight and hot. Follow the maker guide for order size, because one maker may deduct clearance and another may expect exact recess size."
+      }
+    ],
+    "checklist": [
+      "Choose by room job: darkness, glare, moisture, privacy or looks.",
+      "Pick roller for kitchen, bathroom and true blackout needs.",
+      "Pick Roman for soft fabric looks in living rooms and calm bedrooms.",
+      "Fit child safety devices, or choose cordless in child rooms.",
+      "Measure recess width in three places before ordering.",
+      "Check handles, radiators, tiles and sill depth for clash points.",
+      "Compare full cost in pounds: fabric, lining, motor, fitting and care."
+    ],
+    "faqs": [
+      {
+        "q": "Which blind blocks light better?",
+        "a": "A blackout roller usually blocks light better than a Roman blind, because one flat panel leaves fewer gaps. Overlap or side channels improve darkness further."
+      },
+      {
+        "q": "Are Roman blinds warmer than roller blinds?",
+        "a": "A lined Roman blind often feels warmer at the window because fabric layers trap air. Fit and full coverage matter as much as blind type."
+      },
+      {
+        "q": "Can I put a Roman blind in a bathroom?",
+        "a": "It is usually a poor choice where steam is daily. Folds can mark and mildew. A moisture resistant roller blind is easier to wipe clean."
+      },
+      {
+        "q": "How do I make blind cords safe for children?",
+        "a": "Fit a tensioner or cleat at least 1.5 metres from the floor, keep loops taut and out of reach, and move cots and beds away from cords. Cordless is safest."
+      },
+      {
+        "q": "Should blinds fit inside or outside the recess?",
+        "a": "Inside looks neat and suits rollers. Outside overlap can improve blackout and insulation feel, if wall space and handles allow."
+      }
+    ],
+    "related": [
+      "curtains-and-window-treatments",
+      "winter-bedroom-decor-ideas",
+      "layered-lighting-guide"
+    ],
+    "sources": [
+      {
+        "label": "Roller blinds vs Roman blinds pros and cons",
+        "url": "https://shop.just-blinds.co.uk/blogs/news/roller-blinds-vs-roman-blinds-pros-and-cons"
+      },
+      {
+        "label": "Blind cord safety for children",
+        "url": "https://www.impressblinds.co.uk/guides/blind-cord-child-safety"
+      }
+    ]
+  },
+  {
+    "slug": "oak-vs-walnut-furniture",
+    "title": "Oak vs Walnut Furniture: Colour, Hardness and Care",
+    "category": "Furniture",
+    "excerpt": "Oak is lighter, usually harder in American species and often lower cost. Walnut is darker, finer grained and usually higher cost. Choose oak for bright busy rooms and walnut for calm contrast, then check the exact species and finish.",
+    "metaDescription": "Oak vs walnut furniture compared: colour change, Janka hardness, grain, care, room fit and cost drivers, with species named clearly.",
+    "image": "https://images.pexels.com/photos/8113038/pexels-photo-8113038.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "alt": "Rustic wooden dining table with visible grain set for a simple meal in sunlight",
+    "readMinutes": 8,
+    "date": "2027-01-01",
+    "sections": [
+      {
+        "h": "The short answer: species matters more than the label",
+        "body": "This guide is for UK buyers comparing oak and walnut furniture in pounds, with sizes in centimetres. Oak usually reads light to honey brown with bold open grain. Walnut reads mid to dark chocolate brown with finer grain. American white oak is clearly harder than American black walnut. European oak and European walnut are much closer, so hardness should not decide between those two. Ask which species, which finish and whether the piece is solid, veneer or a mix. A label that only says oak effect or walnut finish tells you colour, not timber. Checked against the sources listed for this article on 1 January 2027."
+      },
+      {
+        "h": "Colour and grain in real rooms",
+        "body": "White oak runs pale beige to honey, sometimes with a grey or olive cast. Red oak is warmer with a pink cast. European oak is light to medium brown and can look lively. Black walnut heartwood runs light brown to dark chocolate, sometimes with purple or grey streaks and pale sapwood. In a north facing UK room, walnut can look rich and calm, but a large dark table may swallow light. Oak lifts the same room and hides dust better. In a bright south facing room, oak can look golden and walnut gives needed contrast. Bring samples home. View them beside flooring, sofa fabric and wall paint in morning and evening light. Wood colour is a relationship, not a swatch."
+      },
+      {
+        "h": "Hardness table: what Janka numbers mean",
+        "body": "Janka hardness measures force needed to press a steel ball halfway into wood. Higher means better dent resistance. It does not measure scratch proofing, finish quality or joint strength.\n\n| Species | Janka hardness | Practical note |\n| --- | --- | --- |\n| American white oak | About 1,360 lbf (6,000 N) | Strong dent resistance for tables |\n| Northern red oak | About 1,290 lbf (5,700 N) | Hard, warmer colour |\n| European walnut | About 1,220 lbf (5,410 N) | Closer to oak than many expect |\n| European oak | About 1,120 lbf (4,980 N) | Species and cut matter |\n| American black walnut | About 1,010 lbf (4,500 N) | Dents sooner than white oak |\n\nFigures follow USDA Wood Handbook and Wood Database values reported in the sources checked. Finish matters as much as timber. A hard lacquer can chip. An oiled top dents into wood but can often be spot repaired."
+      },
+      {
+        "h": "How each wood changes with light and age",
+        "body": "Oak tends to warm and darken slightly with light and age. Walnut tends to lighten toward a warmer golden brown, especially in direct sun. A finish slows change but does not stop it. In the first months, move bowls, lamps and placemats now and then so one pale or dark patch does not form. South facing conservatories and large windows speed change. Curtains and blinds protect both woods. If you love new walnut at its darkest, accept lightening or keep the piece out of strong sun. If you love pale oak, expect warmth over time. Neither change is damage. It is timber responding to light, air and use. Choose the aged colour, not only the showroom colour."
+      },
+      {
+        "h": "Care, marks and repair",
+        "body": "Daily care is similar. Dust with a soft cloth. Wipe spills promptly and dry the surface. Use coasters, placemats and trivets for hot dishes. Avoid silicone polishes that build up and complicate repair. Oak has tannins that can turn black with wet iron, so keep wet metal, plant pots and rusty items off oak. Walnut scratches can show as lighter lines on a dark surface. Oak grain can hide small marks, though water rings still show. Oiled and hardwax oiled tops can often be lightly sanded in a small area and re-oiled, following maker guidance. Lacquered tops need gentler cleaning and specialist repair if the film cracks. Ask about finish before buying. It decides care more than species name."
+      },
+      {
+        "h": "Cost drivers and a worked room example",
+        "body": "Walnut usually costs more than oak. Cost drivers include species, board width, sapwood waste, solid versus veneer, joinery, finish, size, delivery and maker. Prices in pounds vary by date and retailer, so compare full specification rather than headline price. Here is a worked example with illustrative measurements only. Suppose a dining room is 340 cm wide. A table 180 cm long and 90 cm wide leaves chair space if placed across the room length. Along the width, 340 minus 90 equals 250 cm for chairs and walking, or 125 cm each side before walls and radiators. That is generous. Colour choice can then follow light. In a dim room, oak keeps the large top bright. In a bright room, walnut anchors the centre. Measure first, then choose timber."
+      },
+      {
+        "h": "Mixing oak and walnut without a clash",
+        "body": "You can mix both woods in one room. Repeat each tone at least twice so it looks planned. For example, an oak table with walnut chair frames and a walnut picture frame can work. Keep undertones in the same family: warm oak with warm walnut, not grey washed oak against red walnut. Limit the room to two or three wood tones including flooring. Flooring is the largest wood surface and sets the rules. If floors are orange toned, walnut often calms them. If floors are dark, oak furniture lifts the room. Test samples on the floor, not on a white shop counter. The right choice should still look calm after a week of living with it."
+      }
+    ,
+      {
+        "h": "Solid, veneer and finish checks in store",
+        "body": "Ask what is solid, what is veneer and what is edge banding. A veneer top can be stable and beautiful, but deep scratches are harder to sand out than solid wood. Check underside, drawer boxes, back panels and leg joints. Open drawers. Sit on chairs. Rock the table gently. Look for consistent finish in corners and under the top edge. Ask whether spare finish or care oil is available. For dining tables, check leaf storage and extension mechanism if you host. A walnut veneer with poor edge matching can look cheaper than honest oak. A solid oak top with good joinery can outlast a fashionable dark finish. Specification beats species romance."
+      }
+    ],
+    "checklist": [
+      "Ask exact species: white oak, red oak, European oak or walnut type.",
+      "View samples beside flooring in morning and evening light.",
+      "Choose white oak for busy tables where dents worry you.",
+      "Choose walnut for dark contrast and finer grain.",
+      "Ask finish type and repair method before buying.",
+      "Keep wet iron and plant pots off oak to avoid black marks.",
+      "Compare cost in pounds by full specification, not headline price."
+    ],
+    "faqs": [
+      {
+        "q": "Is oak harder than walnut?",
+        "a": "American white oak is harder than American black walnut. European oak and European walnut are closer, so check species before deciding."
+      },
+      {
+        "q": "Which wood is better for a dining table?",
+        "a": "White oak suits busy family use and bright rooms. Walnut suits calmer adult use and rooms that need dark contrast."
+      },
+      {
+        "q": "Does walnut lighten over time?",
+        "a": "Yes, walnut tends to lighten toward golden brown in daylight. Oak tends to warm and darken slightly."
+      },
+      {
+        "q": "Can I mix oak and walnut furniture?",
+        "a": "Yes. Repeat each tone at least twice, keep undertones warm together and count flooring as one of the wood tones."
+      },
+      {
+        "q": "Why does walnut usually cost more?",
+        "a": "Demand, narrower boards and waste from pale sapwood raise cost. Size, joinery, finish and solid versus veneer also drive price in pounds."
+      }
+    ],
+    "related": [
+      "solid-wood-vs-veneer-furniture",
+      "dining-table-size-guide",
+      "how-to-buy-a-sofa-that-lasts"
+    ],
+    "sources": [
+      {
+        "label": "Walnut vs oak hardness and colour",
+        "url": "https://fecivo.com/guides/walnut-vs-oak-dining-table"
+      },
+      {
+        "label": "Oak vs walnut differences",
+        "url": "https://homsee.com/blogs/news/oak-vs-walnut"
+      }
+    ]
+  },
+  {
+    "slug": "how-to-clean-velvet-sofa",
+    "title": "How to Clean a Velvet Sofa Without Crushing the Pile",
+    "category": "Care",
+    "excerpt": "Check the cleaning code first, vacuum with a soft brush in the pile direction, blot spills without rubbing, spot clean only as the code allows, dry fully, then brush the pile back. Water on the wrong velvet can leave a lasting mark.",
+    "metaDescription": "How to clean a velvet sofa safely: cleaning codes, weekly care, spills, water marks, crushed pile and when to call a professional.",
+    "image": "https://images.pexels.com/photos/4846097/pexels-photo-4846097.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "alt": "Emerald green velvet sofa with plump cushions in a calm living room",
+    "readMinutes": 8,
+    "date": "2027-01-01",
+    "sections": [
+      {
+        "h": "The short answer: code first, water last",
+        "body": "This guide suits UK homes and sofas bought in pounds, where care labels decide safe cleaning. Velvet describes a short dense pile, not one fibre. Polyester velvet, cotton velvet, viscose pile and silk velvet behave very differently. Find the cleaning code under a cushion, on the deck or on a tag under the sofa. W means water based cleaners used sparingly. S means solvent only, no water. W/S means either method with care. X means vacuum and brush only. If there is no code, treat the sofa as water sensitive until a hidden test or maker advice says otherwise. Checked against the sources listed for this article on 1 January 2027."
+      },
+      {
+        "h": "Cleaning code table",
+        "body": "Use the table before you touch a stain. The code beats internet recipes, including vinegar, alcohol and steam tips.\n\n| Code | Meaning | Safe home action |\n| --- | --- | --- |\n| W | Water based cleaners | Foam only, minimal moisture, test first |\n| W/S | Water or solvent | Start gentle, test first |\n| S | Solvent only | No water, no home steam |\n| X | Vacuum and brush only | Professional help for stains |\n| No code | Unknown | Hidden test, maker advice, caution |\n\nSteam needs separate permission from maker care guidance. A W code alone does not prove steam is safe. Silk, mohair, antique velvet and large water marks belong with a professional upholstery cleaner."
+      },
+      {
+        "h": "Weekly care that prevents deep cleaning",
+        "body": "Vacuum weekly with a soft upholstery brush on low suction. Move lightly in the direction the pile lies. Do seams, crevices and under cushions, where grit works into fabric. Brush with a soft clothes brush or velvet brush in light strokes. Rotate and flip cushions if the design allows, so one seat does not crush first. Keep velvet out of harsh direct sun where possible, because fade shows on a smooth pile. A throw on the favourite seat protects against jeans dye, pet claws and snack spills. In a UK winter, muddy paws and wet coats are the usual threat. A washable throw near the door side of the sofa saves the pile. Small weekly care beats a dramatic rescue clean."
+      },
+      {
+        "h": "Spills: blot, never rub",
+        "body": "Act fast and blot. Press a clean white lint free cloth straight down, lift, move to a dry part of cloth and press again. Rubbing pushes liquid deeper and crushes pile in the wrong direction. Lift solids with a spoon edge first. For W or W/S velvet, use foam, not liquid. Whisk a few drops of mild clear detergent in lukewarm water, dip the cloth in foam only, and dab from the outside of the mark toward the centre. Lift residue with a cloth barely damp with plain water if maker guidance allows. Blot dry and feather slightly beyond the edge so drying does not leave a ring. For S code, use an upholstery solvent on a cloth, never poured on fabric, with ventilation and label directions followed."
+      },
+      {
+        "h": "Water marks and crushed pile",
+        "body": "Many velvet marks are texture, not dirt. Pile pressed flat reflects light differently and looks like a stain. Brush gently against the pile to lift it, then with the pile to smooth it. Rotate cushions and give the area time. If maker guidance allows steam, hold a handheld steamer at a distance, keep it moving, never soak the fabric, then brush while it cools. Test a hidden area first and let it dry fully. Water rings on W code velvet sometimes need the whole panel lightly and evenly dampened so it dries as one surface, but that is risky on cotton and viscose pile. If the mark grows, stops brushing back or sits on a seat centre, call a professional before home methods set it."
+      },
+      {
+        "h": "Grease, ink, pet hair and everyday marks",
+        "body": "Grease needs absorbent first. Sprinkle baking soda or cornstarch, leave it for 15 to 30 minutes, then vacuum gently. Follow with the code safe spot method if needed. Coffee, tea and juice need fast blotting, then foam for W code or solvent for S code. Ink and makeup are high risk. Alcohol tips online can strip colour and pile finish, so test hidden areas and consider professional help for visible seats. Pet hair lifts with a lint roller, a soft brush or a slightly damp rubber glove used gently. Do not use a stiff pet brush on velvet. Food crumbs should be vacuumed before they grind in. The rule stays the same: least liquid, least friction, most patience."
+      },
+      {
+        "h": "Cost drivers and when to pay for help",
+        "body": "Professional cleaning cost in pounds depends on sofa size, fabric, stain type, access, parking and whether cushions and frames need separate treatment. Ask what method they use for velvet pile and whether they test colour fastness. A cheap wet clean can leave tide marks that cost more to fix. Pay for help with S or X code stains, silk or viscose pile, large water marks, pet urine in foam, smoke smell or a sofa you cannot replace. For a worked example with illustrative timing only, a weekly vacuum and brush might take 10 minutes. Over 52 weeks that is 520 minutes, about 8.7 hours a year. That small routine protects a sofa that would take far longer and cost far more to restore after neglect."
+      }
+    ,
+      {
+        "h": "Sun, jeans dye and cushion rotation",
+        "body": "Velvet pile shows light direction, so fading can look patchy before it looks pale. Rotate cushions and, if possible, turn the sofa or swap seat cushions so sun does not hit one arm all year. Dark denim can transfer dye to pale velvet, especially new jeans on a cream seat. A washable throw on the favourite seat prevents a blue shadow that cleaning may not lift. Pet claws can pull pile loops. Keep nails trimmed and give cats a scratch post near the sofa, not across the room. Vacuum under cushions where grit and crumbs grind into seams. These habits sound small. Together they keep velvet looking rich rather than tired."
+      }
+    ],
+    "checklist": [
+      "Find the W, S, W/S or X cleaning code before using liquid.",
+      "Vacuum weekly with a soft brush in the pile direction.",
+      "Blot spills straight down, never rub.",
+      "Use foam only on W code velvet, solvent only on S code.",
+      "Test hidden areas and let them dry fully before judging.",
+      "Brush pile after drying to restore light and texture.",
+      "Call a professional for silk, X code, large marks or urine in foam."
+    ],
+    "faqs": [
+      {
+        "q": "Can I clean a velvet sofa with water?",
+        "a": "Only if the cleaning code allows water, such as W or W/S, and even then use foam with minimal moisture. S code means no water."
+      },
+      {
+        "q": "How do I remove a water mark from velvet?",
+        "a": "Brush the pile first, because the mark may be flattened texture. If it remains and the code allows, use careful foam or professional help."
+      },
+      {
+        "q": "Why does velvet look patchy after sitting?",
+        "a": "Pile direction changes how light reflects. Brush against then with the pile, and rotate cushions to even wear."
+      },
+      {
+        "q": "Is steam safe on velvet?",
+        "a": "Only when maker care guidance allows steam. A water safe code alone does not prove steam is safe."
+      },
+      {
+        "q": "How often should I vacuum a velvet sofa?",
+        "a": "Weekly is a good routine in a lived in room, with extra care after pets, snacks or muddy winter days."
+      }
+    ],
+    "related": [
+      "how-to-buy-a-sofa-that-lasts",
+      "textiles-and-soft-furnishings",
+      "washing-machine-maintenance-guide"
+    ],
+    "sources": [
+      {
+        "label": "How to clean a velvet couch",
+        "url": "https://www.dreamsofa.com/how-to-clean-a-velvet-couch/"
+      },
+      {
+        "label": "Velvet sofa cleaning tips",
+        "url": "https://furnitureforamerica.com/blogs/news/velvet-sofa-cleaning-tips"
+      }
+    ]
+  },
+  {
+    "slug": "condensation-on-windows-guide",
+    "title": "Condensation on Windows: Causes and Fixes for UK Homes",
+    "category": "Home Care",
+    "excerpt": "Condensation on the room side of glass means moist indoor air is meeting a cold surface. Cut moisture, ventilate daily, keep heating steady and wipe sills dry. Mist between panes means a failed sealed unit, not a cleaning problem.",
+    "metaDescription": "Condensation on windows in UK homes: inside, between panes or outside, daily fixes, ventilation, heating, mould warning signs and cost drivers.",
+    "image": "https://images.pexels.com/photos/531768/pexels-photo-531768.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "alt": "Close view of heavy condensation droplets covering a cold window pane",
+    "readMinutes": 8,
+    "date": "2027-01-01",
+    "sections": [
+      {
+        "h": "The short answer: where the mist sits tells the cause",
+        "body": "This guide is for UK homes in winter, when cold glass, closed windows and indoor drying raise moisture. The Energy Saving Trust advice is simple in shape: reduce moisture, ventilate and keep rooms warm enough. A light mist that clears after morning ventilation can be normal. Water pooling on sills, black mould on frames or condensation on walls needs action. Do not seal every vent in the name of warmth. Draught proofing without ventilation can make condensation worse. January is the test month: short days, wet coats, showers, cooking and laundry all add moisture while windows stay shut. Checked against the sources listed for this article on 1 January 2027."
+      },
+      {
+        "h": "Inside, between panes or outside: diagnosis table",
+        "body": "Look before you spend. Each mist position points to a different fix.\n\n| Where mist sits | Likely meaning | First action |\n| --- | --- | --- |\n| Room side of glass | Moist air meeting cold glass | Ventilate, cut moisture, steady heat |\n| Between double glazing panes | Sealed unit has failed | Replace sealed glass unit, frame may stay |\n| Outside of glass | Cold clear morning, efficient glass | Usually nothing, it clears |\n| Walls and corners too | Cold surfaces, poor air flow, possible damp | Ventilate, move furniture, seek advice if persistent |\n| One room only | Moisture source or cold room | Check drying, extractor, heating balance |\n\nWipe a small patch dry. If mist returns on the room side, indoor moisture is active. If you cannot reach the mist, it is likely inside the sealed unit."
+      },
+      {
+        "h": "Cut moisture at source",
+        "body": "Cover pans and use the cooker hood or extractor while cooking. Keep kitchen and bathroom doors shut while steam is made, then ventilate. Run extractor fans during and after showers and cooking. Energy Saving Trust guidance commonly cited in UK advice includes opening windows for short bursts and running extractors after moisture events. Dry clothes outside when weather allows. Indoors, dry in one room with the door shut, a window open or a dehumidifier running. Avoid drying washing on bedroom radiators. Portable bottled gas and paraffin heaters add moisture and need great care with ventilation and carbon monoxide safety. Wipe shower walls and screens with a squeegee. Small habits remove litres of water before it reaches cold glass."
+      },
+      {
+        "h": "Ventilate without freezing the house",
+        "body": "Keep trickle vents open. They give background air without opening a window wide. Open windows for a few minutes several times a day where possible, even in winter. Short sharp ventilation swaps moist air while walls stay warm. Keep airbricks and vents clear. Leave a gap behind furniture on outside walls so air can move. Internal doors help air circulate when steam is not being made. If a room has no extractor and no trickle vent, a window habit matters more. Renters should report broken extractors, sealed vents and persistent mould to the landlord in writing. In England, damp and mould should not simply be blamed on tenant lifestyle. Landlords need to find and fix underlying causes such as leaks, poor ventilation or heating problems."
+      },
+      {
+        "h": "Heat steadily and warm cold surfaces",
+        "body": "Cold rooms attract condensation. Heating that swings from very cold to hot can leave walls and glass cold while air holds moisture. Steadier background heat in cold weather helps surfaces stay warmer. Balance radiators so bedrooms are not left icy while living rooms roast. Open curtains in the morning to let daylight warm glass and to check sills. Close lined curtains at dusk, but do not trap moist air against glass all day. If a radiator sits under a window, avoid long curtains blocking heat into the room. Insulation defects, cold bridges and gaps in cavity fill can create cold spots. Those need building advice, not just a dehumidifier. A dehumidifier can help one room, but it does not fix a leak or a failed extractor."
+      },
+      {
+        "h": "A worked example: one load of laundry",
+        "body": "Here is a worked example with illustrative figures only. Suppose a wash load holds 2 litres of water after spinning. If that water dries into indoor air, the room must remove about 2 litres through ventilation, extraction or a dehumidifier tank. Two loads in a weekend double the job. That is why a spare bedroom used as a drying room often shows the worst window mist on Monday. The fix is not mysterious. Dry fewer loads indoors, use a vented tumble dryer if you have one, or dry in one ventilated room with the door shut. Empty dehumidifier tanks and clean filters as the maker directs. Cost drivers in pounds include electricity, extractor repair, dehumidifier purchase and sealed unit replacement. Compare running cost and cause, not gadget claims."
+      },
+      {
+        "h": "Mould, health and when to get help",
+        "body": "Wipe condensation from glass and sills each morning so water does not soak frames and plaster. Clean small mould areas carefully following current UK health and housing guidance, ventilate well and avoid mixing cleaning chemicals. If mould is widespread, returns quickly, smells musty, or comes with leaks, tidemarks or peeling paint, get proper advice. People with asthma, allergies or weak immune systems should take extra care and may need someone else to clean. Do not paint over mould and call it solved. Find the moisture path. For rented homes, keep dated photos and messages. For owned homes, check gutters, pointing, roof leaks and plumbing before buying new windows. New glass cannot cure water entering through a wall."
+      }
+    ,
+      {
+        "h": "Dehumidifiers, window vacs and gadget limits",
+        "body": "A window vacuum can clear morning mist quickly and stop water soaking sills. It treats the symptom, not the moisture source. A dehumidifier can help a laundry room or cold bedroom, but tank size, noise, running cost in pounds and filter care matter. Place it where air can circulate, not tight in a corner. Anti condensation paint and thermal film may warm a surface slightly, but they cannot fix leaks, failed extractors or daily indoor drying without ventilation. Secondary glazing can raise inner surface temperature in some homes, yet trapped moisture between layers needs careful sealing and ventilation. Spend first on extractor repair, trickle vents, steady heating and laundry habits. Gadgets work best after causes are handled."
+      }
+    ],
+    "checklist": [
+      "Identify mist position: room side, between panes or outside.",
+      "Keep trickle vents open and airbricks clear.",
+      "Run extractors during and after cooking and showers.",
+      "Dry laundry in one ventilated room, not on bedroom radiators.",
+      "Heat steadily in cold weather and avoid icy spare rooms.",
+      "Wipe sills dry each morning and move furniture off cold walls.",
+      "Report persistent damp or mould in rented homes in writing."
+    ],
+    "faqs": [
+      {
+        "q": "Why is condensation on the inside of my windows?",
+        "a": "Moist indoor air is meeting cold glass. Cooking, showering, breathing and drying clothes add moisture, especially in UK winter with windows shut."
+      },
+      {
+        "q": "What does condensation between panes mean?",
+        "a": "The sealed double glazing unit has likely failed. Ventilation will not clear it. The glass unit usually needs replacement."
+      },
+      {
+        "q": "Is condensation outside windows a problem?",
+        "a": "Usually no. Outside mist on a cold clear morning often means the glass is insulating well. It should clear as the day warms."
+      },
+      {
+        "q": "Will a dehumidifier fix window condensation?",
+        "a": "It can help one room, especially for laundry drying. It will not fix leaks, broken extractors or failed sealed units."
+      },
+      {
+        "q": "Should I close trickle vents in winter?",
+        "a": "No, keep trickle vents open for background ventilation. Closing them often makes condensation and mould worse."
+      }
+    ],
+    "related": [
+      "winter-bedroom-decor-ideas",
+      "bleed-radiator-guide",
+      "roman-blind-vs-roller-blind"
+    ],
+    "sources": [
+      {
+        "label": "How to stop condensation on windows in winter",
+        "url": "https://ecohomeguide.co.uk/guides/condensation-on-windows"
+      },
+      {
+        "label": "Condensation on windows causes and fixes",
+        "url": "https://switchable.co.uk/windows-and-doors/condensation-on-windows/"
+      }
+    ]
+  },
+  {
+    "slug": "under-stairs-storage-ideas",
+    "title": "Under Stairs Storage Ideas That Respect Meters and Fire Safety",
+    "category": "Storage",
+    "excerpt": "The best under stairs storage matches the slope: pull-out drawers for deep low space, a tall cupboard for coats and vacuum, or open shelves where structure and fire rules allow. Meters, consumer units and escape routes set the limits.",
+    "metaDescription": "Under stairs storage ideas for UK homes: drawers, cupboards, pantry and desk options, meter access, fire safety checks and cost drivers.",
+    "image": "https://images.pexels.com/photos/6956620/pexels-photo-6956620.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "alt": "White staircase with wooden treads and a potted plant in a bright modern hallway",
+    "readMinutes": 8,
+    "date": "2027-01-01",
+    "sections": [
+      {
+        "h": "The short answer: design around slope, services and escape",
+        "body": "This guide is for UK houses, with measurements in centimetres and cost drivers in pounds. Under stairs space is triangular. The tall end suits coats, vacuum and standing items. The low end suits shoes, drawers and boxes. Before choosing doors or drawers, find meters, consumer unit, stopcock, pipes and cables. Check whether the stair is a protected escape route, especially with a loft conversion or three storeys. Never cut stair strings, supports or panels that may carry the stair to gain room. Good storage makes the hall calmer without hiding services or weakening fire protection. Checked against the sources listed for this article on 1 January 2027."
+      },
+      {
+        "h": "Ideas table: what fits where",
+        "body": "Match the idea to stair position. A hall stair by the front door has different jobs from a stair opening into a living room.\n\n| Idea | Works best when | Check first |\n| --- | --- | --- |\n| Pull-out drawers | Deep low void, shoes and bags | Floor level, runners, service route |\n| Coat and shoe cupboard | Stair rises from front door | Ventilation for damp coats |\n| Tall utility cupboard | Vacuum, ironing board, suitcases | Door swing and tall end height |\n| Pantry shelves | Space backs onto kitchen | Food storage hygiene, lighting |\n| Desk or reading nook | Wide hall or living room stair | Headroom, socket, light |\n| Open shelves | Display and books | Structure and fire enclosure |\n| Downstairs WC | Standing headroom and drain nearby | Drainage, ventilation, building control |\n\nDrawers bring the back of the void to you. Cupboards are simpler and keep tall space. Many homes need a mix."
+      },
+      {
+        "h": "Meters, consumer unit and pipes stay reachable",
+        "body": "Many UK homes hide the electricity meter, gas meter, consumer unit or stopcock under the stairs. They must stay easy to reach for readings, isolation and emergencies. Design a dedicated bay with a door that opens fully. Do not shelve in front of the consumer unit. Do not seal meters in a box without ventilation or access. Tell any joiner about every service before drawings start. Photograph labels and valve positions. Keep access to stopcock clear in a burst pipe emergency. Lighting inside deep storage helps, but wired lighting needs a qualified electrician and compliance with BS 7671. Battery sensor lights can suit shallow cupboards. If services need moving, only the supplier or registered trades should move meters and gas equipment."
+      },
+      {
+        "h": "Fire safety and building control checks",
+        "body": "Simple fitted storage does not usually need building control approval. The picture changes where the stairway is a protected escape route. In England, Approved Document B guidance is relevant where a floor is more than 4.5 metres above ground, including many loft conversions. Fire resisting enclosure and doors may be expected. A cupboard opening into that route needs careful checking against loft paperwork or building control advice. Avoid storing flammable liquids, fuel or large amounts of paper under a stair on an escape route. Keep the hall route clear. Do not remove spandrel panels or under stair lining until you know whether they are structural or fire resisting. Scotland, Wales and Northern Ireland have their own guidance, so check local rules."
+      },
+      {
+        "h": "Measure the triangle properly",
+        "body": "Measure length along the floor, depth to the back wall, height at tall end, height at low end and width of opening. Note skirting, flooring thickness, radiator pipes and door swings. Stair slope means drawer heights step down. A drawer that fits at the front may clash with the underside at the back. Here is a worked example with illustrative measurements only. Suppose the void is 240 cm long and 90 cm deep. Three pull-out bays at 75 cm wide use 225 cm, leaving 15 cm for frame and fillers. Each drawer front can step with the slope. The tall bay holds coats. Middle bay holds shoes. Low bay holds bags and recycling. Tape bay widths on the floor and stand in the hall with the front door open. If drawers block the route when open, redesign."
+      },
+      {
+        "h": "Cost drivers in pounds, without fake quotes",
+        "body": "Cost rises with bespoke joinery, drawer runners, soft close hardware, painted finish, lighting, electrics and making good walls and flooring. Simple doors and shelves cost less than full depth pull-outs. Flat pack units cost less still, but slope gaps waste space and can look unfinished. Compare quotes by specification: carcass material, runner load rating, door finish, handles, ventilation, service access and warranty. Ask how the design handles meters and fire enclosure. A low quote that boxes in a consumer unit is not a saving. January is a good planning month. Measure, photograph services, list what must live there and remove what should not. Storage works when every item has a reason to be by the stairs."
+      },
+      {
+        "h": "Style it so the hall still feels calm",
+        "body": "Match doors to hallway woodwork for a quiet built in look, or use open shelves where the stair opens to a living room. Keep shoe storage ventilated. Add hooks at child height only if coats will not block the route. A bench can work at the tall end if headroom and door swing allow. Use baskets for gloves, dog leads and school items. Label low drawers by job, not by person, so guests can help reset the hall. Keep a clear landing strip for post and keys outside the cupboard. The aim is not to hide chaos behind expensive doors. Edit first. A smaller, well planned unit beats a large unit full of items that belong elsewhere."
+      }
+    ,
+      {
+        "h": "Ventilation, lighting and damp coats",
+        "body": "Under stair cupboards can smell musty if damp coats, wet shoes and closed doors meet no air flow. Add discreet ventilation where fire rules allow, or leave a shadow gap designed by the joiner. Shoe drawers need air and a washable liner. Do not store wet umbrellas in a sealed drawer. Lighting helps deep drawers and cupboards, but battery sensor lights avoid wiring in many cases. If wired lighting is planned, use a qualified electrician. Check for condensation on cold external walls inside the void. Insulation defects or leaks should be fixed before joinery hides them. A beautiful cupboard over a damp wall becomes an expensive cover for a problem."
+      }
+    ],
+    "checklist": [
+      "Photograph meters, consumer unit, stopcock, pipes and cables first.",
+      "Check protected stairway and loft conversion paperwork.",
+      "Never cut stair supports or lining without structural advice.",
+      "Use drawers for deep low space and tall cupboard for coats.",
+      "Tape bay widths and test front door and drawer opening together.",
+      "Keep flammables out of under stair storage on escape routes.",
+      "Compare quotes in pounds by runners, finish, access and warranty."
+    ],
+    "faqs": [
+      {
+        "q": "What is the best use of under stairs space?",
+        "a": "For most hall stairs, pull-out drawers plus a tall coat cupboard work best. The right mix depends on slope, services and nearby rooms."
+      },
+      {
+        "q": "Can I box in meters under the stairs?",
+        "a": "No, meters and consumer units must stay reachable. Design a full opening bay with ventilation where needed and no shelves in front."
+      },
+      {
+        "q": "Does under stairs storage need building control approval?",
+        "a": "Simple storage usually does not. A protected escape route, loft conversion, WC, drainage or structural change can need approval or advice."
+      },
+      {
+        "q": "Are pull-out drawers better than cupboards?",
+        "a": "Drawers suit deep low space because contents come to you. Cupboards suit tall items and usually cost less to build."
+      },
+      {
+        "q": "Can I put a desk under the stairs?",
+        "a": "Yes if headroom, light, socket position and fire enclosure allow. It suits occasional work better than a full time office for most homes."
+      }
+    ],
+    "related": [
+      "entryway-decor-ideas-small-hallway",
+      "storage-and-organisation",
+      "pantry-organisation-ideas"
+    ],
+    "sources": [
+      {
+        "label": "Bespoke under stairs storage guide",
+        "url": "https://www.bespokejoinery.org.uk/guides/bespoke-under-stairs-storage/"
+      },
+      {
+        "label": "Under stairs storage and fire safety",
+        "url": "https://madisonsltd.co.uk/blog/under-stairs-storage/"
+      }
+    ]
+  },
+  {
+    "slug": "north-facing-bedroom-paint-colours",
+    "title": "North-Facing Bedroom Paint Colours That Feel Warm",
+    "category": "Colour",
+    "excerpt": "North-facing bedrooms in the UK get cool indirect light, so choose warm undertones: creamy white, warm stone, plaster pink, soft terracotta, warm sage or deep warm colour for a cocoon. Avoid blue grey and icy white that turn colder.",
+    "metaDescription": "North-facing bedroom paint colours for UK light: warm undertones, LRV, testing method, lighting, finishes and cost drivers.",
+    "image": "https://images.pexels.com/photos/15999513/pexels-photo-15999513.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "alt": "Bright minimalist bedroom with layered cream bedding and wicker decor",
+    "readMinutes": 8,
+    "date": "2027-01-01",
+    "sections": [
+      {
+        "h": "The short answer: warm undertone beats pale colour",
+        "body": "This guide is for UK bedrooms facing north, where windows get steady indirect light and little or no direct sun. North light is cool and slightly blue. It pulls warmth out of paint. A pale blue grey that looked calm in a south facing shop can look flat and chilly at home. Choose colours with yellow, red, pink, ochre or brown in the undertone. Creamy white, warm stone, mushroom, plaster pink, soft terracotta and warm sage usually hold their warmth. Deep warm colours can also work when you want a cocoon for sleep. January light is the hardest test. If a colour feels kind then, it will usually feel easier by spring. Checked against the sources listed for this article on 1 January 2027."
+      },
+      {
+        "h": "Colour families table for north light",
+        "body": "Use families, not brand names first. Brands change ranges, but undertones travel.\n\n| Family | Undertone to seek | Bedroom feel | Watch out |\n| --- | --- | --- | --- |\n| Creamy white | Yellow or pink | Bright and soft | Stark blue white looks icy |\n| Warm stone | Taupe, fawn, mushroom | Calm and grown up | Cool silver grey turns cold |\n| Plaster pink | Clay or brown pink | Warm and restful | Candy pink can shout |\n| Soft terracotta | Earthy red brown | Cosy, evening glow | Too much can darken small rooms |\n| Warm sage or olive | Yellow green | Natural and quiet | Blue sage can look grey |\n| Deep warm colour | Umber, aubergine, warm ink | Cocoon for sleep | Needs lamps and pale bedding balance |\n\nPair walls with warm white woodwork, oak or walnut, linen, wool and brass or aged metal. Cool chrome and blue grey bedding can pull the room cold again."
+      },
+      {
+        "h": "LRV, finish and why samples lie",
+        "body": "Light Reflectance Value, or LRV, runs from 0 for black to 100 for pure white. Higher LRV reflects more light, but only if light reaches the wall. A high LRV icy white can still feel cold in north light. A slightly deeper warm colour may feel brighter because it looks intentional. Finish matters too. Matt paint softens walls and hides minor flaws. Eggshell or satin on woodwork wipes clean and reflects a little light. Colour drenching walls, ceiling and woodwork in one warm tone can make a small bedroom feel enveloping. It can also darken a room with a tiny window. Test large samples on two walls, beside the bed and opposite the window. View at breakfast, mid afternoon and under lamps."
+      },
+      {
+        "h": "Lighting is half the paint colour",
+        "body": "North facing bedrooms need warm layered light. Use bedside lamps with diffused shades, a ceiling light that does not glare, and warm white bulbs around 2700K to 3000K for evening rest. Check dimmer and bulb compatibility. Cool white bulbs can undo warm paint in one switch. Place lamps so light washes walls gently rather than pooling only on bedding. Mirrors can bounce window light, but avoid reflecting a blank cold wall. Curtains in warm linen or wool blend soften the window edge. In winter, open curtains fully in the day and close them at dusk for warmth. A rug in warm neutral tones stops bare boards making the room feel colder than the paint choice."
+      },
+      {
+        "h": "A worked example: testing four samples",
+        "body": "Here is a worked example with illustrative measurements only. Suppose the bedroom is 3.4 metres by 3.0 metres. Paint four sample boards at 60 cm by 60 cm: creamy white, warm stone, plaster pink and warm sage. Move each board to the wall behind the bed, the window wall and the darkest corner over two days. Score each from 1 to 5 for morning calm, evening warmth and bedding match. Add scores. A colour with 13 points that feels calm at night beats a colour with 15 points that only wins at noon, because bedrooms are used most in low light. Keep the winning board. Take it shopping for bedding and curtains. Cost drivers in pounds include sample pots, paint quality, primer over strong colours, decorator time and making good cracks."
+      },
+      {
+        "h": "Bedding, wood and textiles that support the colour",
+        "body": "Paint cannot warm a room alone. Layer bedding in cream, oatmeal, stone, clay or soft green. Add wool or knitted texture for winter. Oak furniture warms north light. Walnut adds depth but needs pale bedding balance. Black metal can sharpen a warm room in small doses. Avoid large areas of cool grey upholstery unless cushions and throws warm it. Art with warm landscape, abstract clay tones or botanical greens helps. Plants need light, so choose shade tolerant types near the window rather than forcing sun lovers into a dark corner. Keep surfaces clear enough for lamps, books and water. A calm bedside makes colour feel restful rather than merely decorative."
+      },
+      {
+        "h": "Mistakes that make north bedrooms colder",
+        "body": "The common mistake is choosing brilliant white to brighten the room. In north light it can look blue and stark. Another mistake is copying a south facing influencer bedroom without checking orientation. Grey is not banned, but it needs beige, taupe or red undertone. Blue is not banned either. Warm ink, deep teal with green warmth or muted blue with grey brown base can cocoon a bedroom. The test is undertone and light, not colour name. Do not judge paint under shop lighting. Do not paint one small patch behind a door. Do not forget ceiling colour. A warm off-white ceiling can lift the room without the icy edge of pure white."
+      }
+    ,
+      {
+        "h": "Ceiling, woodwork and door colour",
+        "body": "Ceiling and woodwork decide whether warm walls look finished. A warm off-white ceiling lifts the room without icy contrast. Skirting and architraves in the same warm family keep edges calm. Painting internal doors the wall colour can make a small bedroom feel larger by removing visual stops. A deeper warm door can add character in a larger room. Test woodwork finish beside wall paint, because satin reflects more light and can look cooler. Radiators painted to match walls disappear better than bright white blocks. Keep one contrast if you like definition: warm white woodwork against plaster pink walls, or deep warm doors against creamy walls. Too many contrasts chop a north room into cold pieces."
+      }
+    ],
+    "checklist": [
+      "Choose warm undertones: yellow, red, pink, ochre or brown.",
+      "Avoid icy white and blue grey in north light.",
+      "Test large boards on two walls over two days.",
+      "Score colours for evening calm, not only noon brightness.",
+      "Use warm bulbs around 2700K to 3000K with layered lamps.",
+      "Pair paint with warm bedding, wood and textile texture.",
+      "Budget in pounds for samples, primer, paint and decorator time."
+    ],
+    "faqs": [
+      {
+        "q": "What colour makes a north-facing bedroom feel warm?",
+        "a": "Warm neutrals, creamy whites, plaster pink, soft terracotta and warm sage work well because their undertones balance cool north light."
+      },
+      {
+        "q": "Should I paint a north-facing bedroom white?",
+        "a": "Choose creamy or warm white, not brilliant blue white. Test large samples in morning, afternoon and lamplight."
+      },
+      {
+        "q": "Can grey work in a north-facing room?",
+        "a": "Yes if the grey has beige, taupe or red undertone. Cool silver or lilac grey often looks chilly."
+      },
+      {
+        "q": "Do dark colours work in north-facing bedrooms?",
+        "a": "Yes, deep warm colours can make a sleep cocoon. Balance them with pale bedding, warm lamps and clear surfaces."
+      },
+      {
+        "q": "What bulbs suit north-facing bedrooms?",
+        "a": "Warm white bulbs around 2700K to 3000K suit evening rest. Cool white bulbs can make warm paint look cold."
+      }
+    ],
+    "related": [
+      "colour-palettes-by-room",
+      "winter-bedroom-decor-ideas",
+      "guest-bedroom-ideas"
+    ],
+    "sources": [
+      {
+        "label": "Paint colours for north-facing rooms",
+        "url": "https://www.tenenltd.co.uk/post/paint-colours-for-north-facing-rooms"
+      },
+      {
+        "label": "Bedroom paint colours guide",
+        "url": "https://neartdecorating.co.uk/guides/bedroom-paint-colours/"
+      }
+    ]
+  },
+  {
+    "slug": "home-office-desk-size-guide",
+    "title": "Home Office Desk Size Guide: Width, Depth and Clearance",
+    "category": "Home Office",
+    "excerpt": "For daily work, aim for a desk about 120 cm wide and 60 to 80 cm deep, with 80 to 100 cm clear behind it for your chair. Laptop only setups can be smaller. Dual monitors usually need 140 to 160 cm width and 80 cm depth.",
+    "metaDescription": "Home office desk size guide in cm: width, depth, height, chair clearance, monitor distance, small room layouts and cost drivers.",
+    "image": "https://images.pexels.com/photos/2528118/pexels-photo-2528118.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "alt": "Minimalist home office with a white desk, chair and tidy work setup",
+    "readMinutes": 8,
+    "date": "2027-01-01",
+    "sections": [
+      {
+        "h": "The short answer: depth decides comfort",
+        "body": "This guide uses UK home offices, centimetres first and cost drivers in pounds. Width gets the attention, but depth decides whether your screen sits at a comfortable distance. A desk 45 to 50 cm deep suits a laptop for short sessions. A desk 60 cm deep is the working minimum for many single monitor setups. A desk 70 to 80 cm deep gives room for monitor, keyboard, notebook and mug without crowding. Standard fixed desk height is about 72 to 75 cm. Chair adjustment matters more than a perfect desk number. Set feet flat, forearms roughly level and screen top near eye level. Checked against the sources listed for this article on 1 January 2027."
+      },
+      {
+        "h": "Desk size table by setup",
+        "body": "Use the table with chair space included. A desk that fits the wall but traps the chair does not fit the room.\n\n| Setup | Desk width | Desk depth | Clear behind desk |\n| --- | --- | --- | --- |\n| Laptop, occasional | 80 to 100 cm | 45 to 50 cm | 70 to 90 cm |\n| Laptop, riser and keyboard | 100 to 120 cm | 60 cm | 80 to 100 cm |\n| Single monitor, daily | 120 cm | 60 to 70 cm | 80 to 100 cm |\n| Large monitor or documents | 140 cm | 70 to 80 cm | 90 to 100 cm |\n| Dual monitors | 140 to 160 cm | 80 cm | 90 to 100 cm |\n| Corner desk | 120 cm each wing | 50 to 60 cm each wing | 90 cm at seat |\n\nKnee space matters too. Allow at least about 60 cm clear width under the desk and enough height for thighs and chair arms. Drawer pedestals are the usual clash."
+      },
+      {
+        "h": "Monitor distance, height and glare",
+        "body": "A screen should sit about an arm length away for many adults, often 50 to 70 cm from eyes. Desk depth must hold monitor base or arm, keyboard and wrist space. A monitor arm clamped at the back can buy depth on a 60 cm desk. Raise the screen so the top is near eye level, then tilt slightly. Laptop only work forces a choice between screen height and keyboard height. A riser plus separate keyboard and mouse solves it. Place the desk side on to a window where possible. Facing a window can silhouette the screen. A window behind you can reflect in the screen. In UK winter, low sun moves fast, so a blind that cuts glare without full darkness helps."
+      },
+      {
+        "h": "A worked example for a box room",
+        "body": "Here is a worked example with illustrative measurements only. Suppose a spare room wall is 240 cm wide and the room depth is 210 cm. A desk 120 cm wide and 70 cm deep leaves 120 cm of wall for shelves or a door swing check. Behind the desk, room depth left is 210 minus 70, which equals 140 cm. That allows chair space and standing room if the door does not swing into the chair. Now test a dual monitor desk at 160 cm wide and 80 cm deep. Wall left is 80 cm. Depth left is 130 cm. It may fit, but the room can feel like a cockpit. Tape both footprints, sit in the chair, open the door and walk past with a mug. The smaller desk often wins in a box room."
+      },
+      {
+        "h": "Chair, posture and breaks",
+        "body": "Desk size cannot fix a poor chair. Seat height adjustment is the key feature. Feet should rest flat or on a footrest. Thighs should feel supported without pressure behind knees. Armrests should not force shoulders up. Health and Safety Executive display screen guidance stresses workstation assessment, posture change and breaks. Home workers can borrow those principles even when employer duties differ. Stand, look away and move regularly. A sit stand desk helps some people, but range, stability and cable management matter. Cost drivers in pounds include frame, top material, monitor arm, chair, lighting, cable tray and delivery. Spend first on chair and screen position. Decor can follow."
+      },
+      {
+        "h": "Small rooms, alcoves and shared spaces",
+        "body": "Alcoves can make a calm desk nook if width and shelf height work. Keep enough clear height above the desk for monitor and adjustment. A shelf too low forces screen tilt and neck strain. In a living room, a desk 100 to 120 cm wide with closed storage looks calmer on video calls and at rest. Cable clutter makes a small desk feel smaller. Use a cable tray, one power strip fixed safely and labels for chargers. Do not overload sockets. Keep drinks away from laptops and paper. If the desk doubles as a dressing table or homework station, choose depth for the largest job. A folding desk suits occasional use, but daily work needs stable surface and chair space."
+      },
+      {
+        "h": "Buy once: checks before ordering",
+        "body": "Measure wall width, skirting, radiator position, sockets, window opening and door swing. Check desk top thickness and leg position for knee and chair arm clearance. Confirm monitor arm clamp fits the top edge and thickness. Read delivery access for large tops. January sales can push a bigger desk than the room needs. Let tape on the floor decide. A 120 cm desk with good depth, chair and light beats a 160 cm desk that blocks the room. Keep the surface mostly clear. Notebook, keyboard, mouse, lamp and one drink should fit without stacking. If every item needs moving before work starts, the desk is too small or storage is missing."
+      }
+    ,
+      {
+        "h": "Lighting, sockets and video call background",
+        "body": "Desk size fails if light and power are wrong. Place a lamp so it lights paper without reflecting in the screen. Daylight from the side is kind for faces on video calls. A window behind you can turn your face dark. Check socket count for laptop, monitor, lamp, phone and printer. Avoid trailing cables across walkways. A cable tray under the desk keeps feet and vacuum clear. Background matters if clients see the room. Closed storage, one plant and a calm wall beat open shelves of clutter. In a bedroom office, a desk that can be cleared at night helps sleep. The best setup disappears when work ends."
+      }
+    ],
+    "checklist": [
+      "Aim for 120 cm width and 60 to 80 cm depth for daily work.",
+      "Allow 80 to 100 cm clear behind the desk for chair movement.",
+      "Set chair first: feet flat, forearms level, shoulders relaxed.",
+      "Place screen about an arm length away, top near eye level.",
+      "Tape desk footprint and test door swing before ordering.",
+      "Budget in pounds for chair, monitor arm, lighting and cables.",
+      "Take posture breaks and change position through the day."
+    ],
+    "faqs": [
+      {
+        "q": "What size desk do I need for one monitor?",
+        "a": "About 120 cm wide and 60 to 70 cm deep suits many daily single monitor setups, with 80 to 100 cm clear behind for your chair."
+      },
+      {
+        "q": "Is a 50 cm deep desk enough?",
+        "a": "It can suit laptop only or occasional use. For a monitor and keyboard, 60 cm is a better minimum and 70 to 80 cm is more comfortable."
+      },
+      {
+        "q": "What desk size suits dual monitors?",
+        "a": "Usually 140 to 160 cm wide and 80 cm deep, so both screens sit at a comfortable distance with keyboard space in front."
+      },
+      {
+        "q": "How high should a home office desk be?",
+        "a": "Standard fixed desks are about 72 to 75 cm high. Adjust chair and footrest so forearms sit roughly level and feet rest flat."
+      },
+      {
+        "q": "Can a desk fit in a box room?",
+        "a": "Yes, if tape testing proves chair space and door swing. A 120 cm by 70 cm desk often beats a larger desk that traps the room."
+      }
+    ],
+    "related": [
+      "home-office-ergonomics",
+      "small-space-decor-tricks",
+      "layered-lighting-guide"
+    ],
+    "sources": [
+      {
+        "label": "Standard desk dimensions UK",
+        "url": "https://www.furnitureinfashion.net/blog/standard-desk-dimensions-uk-height-width-depth/"
+      },
+      {
+        "label": "How to choose a desk",
+        "url": "https://elystraliving.co.uk/how-to-choose-a-desk/"
+      }
+    ]
+  },
+  {
+    "slug": "low-light-houseplants-north-facing",
+    "title": "Low-Light Houseplants for North-Facing Rooms in the UK",
+    "category": "Plants",
+    "excerpt": "Cast iron plant, ZZ plant, snake plant, ivy, pothos, peace lily and parlour palm cope best in north-facing UK rooms. Low light means slow growth and slower drying, so water less, move plants closer to glass in winter and check pet safety.",
+    "metaDescription": "Low-light houseplants for north-facing UK rooms: cast iron plant, ZZ, snake plant, watering, winter care, pet safety and cost drivers.",
+    "image": "https://images.pexels.com/photos/9710609/pexels-photo-9710609.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "alt": "Potted houseplants in terracotta pots lined along a bright indoor windowsill",
+    "readMinutes": 8,
+    "date": "2027-01-01",
+    "sections": [
+      {
+        "h": "The short answer: shade tolerant, not darkness proof",
+        "body": "This guide is for UK homes with north-facing windows, small windows or rooms shaded by buildings and trees. Low light does not mean no light. The Royal Horticultural Society gives a simple test: if there is enough natural light to read a book by, you can grow a houseplant. North-facing sills are tricky in winter when days are short. Plants grow slowly and compost dries slowly. Overwatering kills more shade plants than dim light. Choose tough foliage plants, place them as close to glass as the room allows, and expect steady survival rather than fast growth. Checked against the sources listed for this article on 1 January 2027."
+      },
+      {
+        "h": "Plant table by spot and watering",
+        "body": "Match plant to distance from window. A metre back from glass is much darker than the sill.\n\n| Plant | Best spot | Watering guide | Note |\n| --- | --- | --- | --- |\n| Cast iron plant | Dim corner, hallway | When top half of compost is dry | Very shade tolerant |\n| ZZ plant | Low light room | When fully dry | Stores water in rhizomes |\n| Snake plant | Near window or back a little | When fully dry | Slow in dim light |\n| Ivy | Sill or shelf near glass | Lightly moist, not wet | Trails or climbs |\n| Golden pothos | Bright shade near window | When top few cm dry | Less shade proof than cast iron |\n| Peace lily | Bright shade, humid room | Evenly moist, not soggy | Flowers need more light |\n| Parlour palm | Near north window | When top few cm dry | Soft palm look |\n| Boston fern | Bright shade bathroom | Evenly moist | Dislikes drying out |\n\nCheck labels for pet and child safety before buying. Some shade plants are harmful if eaten or can irritate skin and eyes."
+      },
+      {
+        "h": "Read your light before you buy",
+        "body": "Stand in the room at midday in January. Can you read comfortably without a lamp? Is the spot on the sill, beside the window, or two metres back? Light falls fast with distance. A plant that copes on a north sill may sulk on a bookcase across the room. Sheer curtains, dirty glass, deep reveals and the building opposite all cut light. Clean glass, open blinds fully in the day and move plants closer to the window in winter. Rotate pots a quarter turn now and then for even growth. Avoid cold draughts and radiator heat. A sill over a radiator can cook roots while leaves stay dim. Grouping plants can raise local humidity, but leave air space to reduce pests and mould."
+      },
+      {
+        "h": "Watering in low light: less, checked by finger",
+        "body": "Low light plants use water slowly. Check compost with a finger a few centimetres down before watering. Empty saucers so roots do not sit in water. Use pots with drainage holes and a cachepot for looks. In winter, many shade plants need water far less often than in summer. Yellow leaves, mushy stems and fungus gnats often point to wet compost. Crispy edges can point to dry air, radiator heat or irregular watering. Feed lightly only in active growth, following label rates. More feed will not replace light. Repot only when roots fill the pot or compost stays sour. A much larger pot holds wet compost around small roots and invites rot."
+      },
+      {
+        "h": "A worked example: sill to bookcase",
+        "body": "Here is a worked example with illustrative placement only. Suppose a pothos sits on a north-facing sill in June and grows well. In January, daylight is shorter and weaker. Moving it two metres back to a bookcase cuts light again. The plant may stretch, drop older leaves and stop variegation. The fix is not more water. Move it back beside the glass for winter, clean the window, open blinds fully and water only when the top few centimetres dry. If the bookcase must have greenery, choose cast iron plant or ZZ plant and accept slow growth. A small grow light can help a valued plant, but cost drivers in pounds include fitting, timer, electricity and visual clutter. Daylight placement is cheaper and calmer."
+      },
+      {
+        "h": "Pet safety, pests and buying well",
+        "body": "Check pet safety before a plant comes home. ASPCA listings are a useful starting point, and RHS plant profiles note hazards where relevant. Keep toxic plants out of reach of cats, dogs and toddlers. Inspect leaves underside for pests before buying. Isolate new plants for a week or two if you have a collection. Wipe dust from leaves so light reaches the surface. Quarantine sticky, webbed or heavily marked plants. Buy compact healthy plants rather than huge weak specimens for a dim room. Cost drivers in pounds include pot size, rarity, variegation, delivery in cold weather and replacement if light is too low. A tough cast iron plant that lives for years beats a fashionable plant that fades by March."
+      },
+      {
+        "h": "January care plan for north rooms",
+        "body": "January is for placement and patience. Move shade plants closer to glass. Clean windows inside. Open curtains and blinds fully each morning. Check compost before watering, not by calendar. Hold off repotting and heavy feeding unless roots or pests force action. Prune dead leaves with clean scissors. Watch for cold damage on sills at night, especially behind closed curtains. If a plant keeps stretching toward light, it is telling you the spot is too dark. Believe it. Swap in a tougher plant or add light. A north-facing room can feel green and calm, but only when plant choice matches the light you actually have."
+      }
+    ,
+      {
+        "h": "Grow lights: when they help and when they do not",
+        "body": "A grow light can help a valued plant on a dark bookcase or keep seedlings compact. It is not magic for a whole north room. Distance matters: a weak bulb across the room does little. Timer control gives steady day length and avoids lights left on all night. Heat, glare and cable routes matter in living spaces. Cost drivers in pounds include fitting, bulb replacement, timer and electricity. For most decor plants, moving closer to glass and choosing tougher species is simpler and looks calmer. Use grow lights where the plant has a job, such as herbs, seedlings or a collection shelf. For a hallway corner, cast iron plant is usually the honest answer."
+      }
+    ],
+    "checklist": [
+      "Use the reading light test before buying a shade plant.",
+      "Place plants close to north glass in winter.",
+      "Water by compost check, not by calendar.",
+      "Empty saucers and use pots with drainage holes.",
+      "Check pet and child safety on the label or RHS profile.",
+      "Clean glass and leaves so weak light goes further.",
+      "Swap stretching plants for cast iron, ZZ or snake plant."
+    ],
+    "faqs": [
+      {
+        "q": "What houseplant is best for a north-facing room?",
+        "a": "Cast iron plant is one of the toughest for deep shade. ZZ plant, snake plant, ivy, pothos, peace lily and parlour palm also cope near north glass."
+      },
+      {
+        "q": "Can houseplants grow with no light?",
+        "a": "No. Low light plants still need daylight. If you cannot read by natural light in the spot, a plant will struggle."
+      },
+      {
+        "q": "Why is my low-light plant turning yellow?",
+        "a": "Wet compost is a common cause because shade plants dry slowly. Check drainage, empty saucers and water only when compost has dried enough."
+      },
+      {
+        "q": "Should I move plants closer to windows in winter?",
+        "a": "Yes. UK winter daylight is short and weak, so north-facing plants usually benefit from sitting on or beside the sill."
+      },
+      {
+        "q": "Are low-light houseplants safe for pets?",
+        "a": "Not all. Check ASPCA or RHS hazard information before buying and keep toxic plants out of reach."
+      }
+    ],
+    "related": [
+      "indoor-plants-guide",
+      "north-facing-bedroom-paint-colours",
+      "small-balcony-decor-ideas"
+    ],
+    "sources": [
+      {
+        "label": "RHS houseplants for dark and shady rooms",
+        "url": "https://www.rhs.org.uk/plants/types/houseplants/houseplants-for-shady-rooms"
+      },
+      {
+        "label": "Best low-light houseplants for UK homes",
+        "url": "https://theindoorgrowingcompany.com/blogs/plant-care/best-low-light-houseplants"
+      }
+    ]
   }
 ];
