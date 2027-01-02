@@ -2846,5 +2846,955 @@ export const articlesDaily: Article[] = [
         "url": "https://theindoorgrowingcompany.com/blogs/plant-care/best-low-light-houseplants"
       }
     ]
-  }
+  },
+{
+  "slug": "how-to-measure-curtains-uk",
+  "title": "How to Measure for Curtains: Width, Drop and Fullness",
+  "category": "Windows",
+  "excerpt": "Measure the pole or track, not the window. Fit hardware 10 to 15 cm above the frame and 15 to 20 cm past each side, choose each panel about the pole width for standard fullness, then measure the drop from the point your heading hangs from.",
+  "metaDescription": "How to measure for curtains in the UK: pole width, fullness, eyelet and pencil pleat drop points, sill and floor finishes, with a worked example.",
+  "image": "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=1600&q=80",
+  "alt": "Dining area with tall windows dressed in light, full length curtains",
+  "readMinutes": 6,
+  "date": "2027-01-02",
+  "sections": [
+    {
+      "h": "Measure the pole or track first",
+      "body": "Curtains hang from hardware, so the pole or track is your starting measurement, not the glass. If nothing is fitted yet, plan the pole about 10 to 15 cm above the window frame and 15 to 20 cm beyond each side, wall space allowing. That extra width lets open curtains stack back on the wall instead of covering daylight. It also makes a small UK window look wider. Measure a pole between the finials, the decorative ends, and leave the finials out. Measure a track from end to end, and add any overlap arm in the middle. For a bay, follow the track around each corner and add the straight sections together. Write every number in centimetres, even if the shop lists inches. Checked against UK retailer measuring guides on 2 January 2027."
+    },
+    {
+      "h": "Fullness: how wide each curtain should be",
+      "body": "Fullness is the ratio of fabric width to pole width. Flat fabric looks mean and strains at the centre. Standard fullness is about twice the pole width in total, so each curtain in a pair is roughly the width of the pole. A 1.5 times ratio gives a calmer, more modern fall and suits wave headings. A 2.5 times ratio looks richer but stacks back wider, needs a longer pole and costs more in fabric and lining. Ready made pairs are usually labelled by the width of each panel, which confuses many buyers. Check the listing wording before you order. If your pole is 200 cm and you want standard fullness, look for panels around 200 cm wide each, not 100 cm each."
+    },
+    {
+      "h": "Worked example for a typical UK window",
+      "body": "Take an illustrative window 150 cm wide. Add 20 cm of stack back space each side and the pole becomes 190 cm. For standard fullness, choose two panels of about 190 cm each, giving 380 cm of fabric across a 190 cm pole. If the nearest ready made width is 168 cm, the pair gives 336 cm, a fullness of about 1.77 times. That still hangs in soft folds for most fabrics. If the nearest width is 229 cm, fullness rises to about 2.4 times, which suits a formal room but needs more wall space when open. This arithmetic, not the window width alone, is what stops curtains looking stretched. Cost drivers in pounds are fabric width, lining, heading type and whether the drop needs joining widths."
+    },
+    {
+      "h": "Measure the drop from the right point",
+      "body": "The drop start point depends on the heading. Eyelet curtains measure from the top of the pole, because fabric sits around it. Pencil pleat curtains on a pole measure from the eye of the ring, the small loop the hook enters. Pencil pleat on a track usually measures from the top of the track so fabric hides the rail. Pinch pleat often measures from under the track or ring. Ask the maker if unsure, because a few centimetres here decides whether hems float or drag. Measure in three places across the window and use the shortest drop. Floors, ceilings and sills in older UK homes are rarely level, and the shortest point prevents pooling on one side."
+    },
+    {
+      "h": "Choose sill, below sill or floor length",
+      "body": "Sill length finishes about 1 cm above the sill and suits kitchens, bathrooms and windows over worktops. Below sill length finishes about 15 cm under the sill and is the safe choice above a radiator, because fabric should not trap heat or sit against a hot surface. Floor length finishes about 1 cm above the floor for a clean line that does not collect dust. A slight break on the floor looks relaxed in bedrooms, but it wears hems and makes vacuuming harder. Avoid the awkward middle ground that ends just above a radiator or halfway down a wall with nothing to explain it. Length should look chosen, not accidental."
+    },
+    {
+      "h": "Table: heading, measure from, and watch outs",
+      "body": "Use this table before you cut or order. It prevents the most common measuring errors.\n\n| Heading | Measure drop from | Watch out |\n|---|---|---|\n| Eyelet on pole | Top of pole | Pole diameter changes fabric position |\n| Pencil pleat on pole | Eye of ring | Rings add drop below pole |\n| Pencil pleat on track | Top of track | Fabric should hide track |\n| Pinch pleat | Under track or ring eye | Confirm with maker |\n| Wave on track | Top or underside per system | Fullness often lower |\n\nBay windows, very wide glazing and heavy interlined curtains need bracket positions checked too. A long pole without a centre bracket can sag, which changes the drop in the middle."
+    },
+    {
+      "h": "Common mistakes that cost money",
+      "body": "Measuring the window instead of the pole is mistake one. Mistake two is buying a pair whose combined width only equals the pole, leaving no folds. Mistake three is measuring drop to the floor from the frame rather than from the heading point. Mistake four is forgetting radiators, window handles, trickle vents and inward opening sashes. Curtains need clearance from handles, and poles need projection so fabric clears the sill. Mistake five is ignoring stack back in a small room. Very full curtains can steal 30 cm or more of wall each side when open. In a box room, a slimmer heading or a blind may serve better than dramatic fabric."
+    },
+    {
+      "h": "Safety and final checks",
+      "body": "Curtain cords and chains must be kept away from babies and young children. Use cord cleats or tensioners as the maker directs, and never leave a loop hanging within reach. Check wall construction before drilling. Plasterboard, dot and dab walls and old lath need the right fixings, and lintels above windows can be hard to drill. Keep a steel tape, not a fabric one, because cloth stretches. Record pole width, drop, heading, finish point and room name on one note. That note makes returns, alterations and second pairs far easier. Measure twice, order once, and keep the offcuts for tiebacks or cushion backs."
+    },
+    {
+      "h": "Ready made sizes and blackout edges",
+      "body": "UK ready made widths commonly include 117, 168 and 229 cm per panel, with drops such as 137, 183 and 229 cm. Choose width by fullness first, then drop closest without being short. For blackout bedrooms, width past the window and a track close to ceiling or wall reduce light leaks at edges. Pencil pleat on a track often seals better than eyelets on a pole, because eyelet folds stand away from wall. Test with a torch at night before ordering expensive fabric. Light leak is a fitting problem as much as a fabric problem."
+    }
+  ],
+  "checklist": [
+    "Fit or mark the pole 10 to 15 cm above the frame.",
+    "Extend 15 to 20 cm past each side where wall allows.",
+    "Measure pole between finials, track end to end.",
+    "Choose each panel about the pole width for standard fullness.",
+    "Measure drop from the heading point, in three places.",
+    "Finish 1 cm above sill or floor, or 15 cm below sill over radiators.",
+    "Secure cords away from children."
+  ],
+  "faqs": [
+    {
+      "q": "How wide should curtains be for a 200 cm pole?",
+      "a": "For standard fullness, choose two panels of about 200 cm each. Together they give twice the pole width in fabric, so they hang in folds when closed."
+    },
+    {
+      "q": "Do I measure curtains from the top of the pole?",
+      "a": "Only for eyelets. Pencil pleat on a pole measures from the ring eye, and pencil pleat on a track usually measures from the top of the track."
+    },
+    {
+      "q": "How long should curtains be above a radiator?",
+      "a": "Finish about 15 cm below the sill and clear of the radiator. Floor length fabric over a radiator traps heat and can mark."
+    },
+    {
+      "q": "What size curtains for a 150 cm window?",
+      "a": "Add stack back space first. A 190 cm pole with two panels near 190 cm each gives standard fullness in the worked example above."
+    },
+    {
+      "q": "Should curtains touch the floor?",
+      "a": "A finish about 1 cm above the floor looks clean and wears better. Pooling suits some bedrooms but collects dust and makes cleaning harder."
+    }
+  ],
+  "related": [
+    "curtains-and-window-treatments",
+    "roman-blind-vs-roller-blind",
+    "condensation-on-windows-guide"
+  ],
+  "sources": [
+    {
+      "label": "Hombe curtain measuring guide",
+      "url": "https://hombe.co.uk/blogs/news/how-to-measure-for-curtains"
+    },
+    {
+      "label": "See It In My Home curtain sizing",
+      "url": "https://seeitinmyhome.com/uk/walls-and-windows/how-to-measure-curtains/"
+    }
+  ]
+},
+{
+  "slug": "what-tog-duvet-do-i-need-uk",
+  "title": "What Tog Duvet Do I Need? UK Guide by Bedroom",
+  "category": "Bedroom",
+  "excerpt": "Choose tog by bedroom temperature, not by month. Most heated UK bedrooms suit 7 to 10.5 tog most of the year, summer or hot sleepers suit 1 to 4.5 tog, and 12 to 15 tog is for genuinely cold rooms.",
+  "metaDescription": "What tog duvet do you need in the UK? Summer, winter and all season tog bands, duvet sizes, children safety and how to choose by bedroom temperature.",
+  "image": "https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=1600&q=80",
+  "alt": "Calm bedroom with layered bedding and soft bedside lighting",
+  "readMinutes": 5,
+  "date": "2027-01-02",
+  "sections": [
+    {
+      "h": "Quick answer by bedroom, not by calendar",
+      "body": "Tog measures how well a duvet traps heat. Higher tog means warmer, not heavier. UK retailers broadly agree on the bands. Summer and warm bedrooms suit 1 to 4.5 tog. Spring, autumn and most heated bedrooms suit about 7 to 10.5 tog. Winter in a cold or draughty room suits 12 to 15 tog. The mistake is buying 13.5 tog because it is January, then sleeping hot in a well insulated flat with heating on overnight. Start with how your bedroom feels at 3am, how warm you sleep, and whether a partner runs hotter or colder. Checked against UK retailer guides on 2 January 2027."
+    },
+    {
+      "h": "What tog actually means",
+      "body": "A tog is a unit of thermal resistance. It describes insulation, not fill weight, thickness or quality. A light down duvet can be warmer than a heavy synthetic one. Fill type still matters for feel and care. Down and feather drape closely and pack small, but need the right washing and allergy checks. Synthetic fills suit many allergy households and often wash more easily at home. Wool regulates temperature well for some sleepers and feels heavier. Read the care label before buying, because a duvet that cannot fit your machine becomes a launderette cost every wash. Cost drivers in pounds are fill, size, casing cotton quality and whether covers are included."
+    },
+    {
+      "h": "Table: tog bands and who they suit",
+      "body": "Retailer bands differ slightly, so use ranges rather than one magic number.\n\n| Tog | Warmth | Suits |\n|---|---|---|\n| 1 to 4.5 | Light | Summer, hot sleepers, warm flats |\n| 7 to 10.5 | Medium | Most heated UK bedrooms, most of the year |\n| 12 to 13.5 | Warm | Cold bedrooms, draughty houses |\n| 15 | Very warm | Unheated rooms in winter |\n| 4.5 plus 9 set | Flexible | 4.5, 9 or 13.5 combined |\n\nIf you wake sweaty, drop a band before you change anything else. If you wake cold with heating off overnight, add a throw first and see whether the problem is draughts rather than tog."
+    },
+    {
+      "h": "All season sets and dual tog for couples",
+      "body": "An all season set is two duvets that fasten together, commonly 4.5 tog and 9 tog. Used alone they cover summer and mid seasons. Combined they make 13.5 tog for cold weeks. Storage is the catch in small UK homes, because the spare duvet needs a dry cupboard. Dual tog duvets give each side a different warmth and help couples who disagree. A cheaper test is two single duvets on one bed, common in parts of Europe. Each sleeper controls their own cover and night time tug of war ends. Check width carefully so neither side feels short."
+    },
+    {
+      "h": "Sizes: duvet, cover and bed must agree",
+      "body": "UK duvet sizes commonly run single 135 by 200 cm, double 200 by 200 cm, king about 225 by 220 cm and super king about 260 by 220 cm. Retailers vary a little, so read the label. A king duvet on a double bed gives generous overhang and can feel luxurious, but the cover must match the duvet, not the bed. Too much overhang drags on the floor in a small room and pulls during the night. Too little leaves shoulders cold. Measure mattress width and drop to the floor, then decide how much overhang you want each side. That simple sum prevents the common cover mismatch."
+    },
+    {
+      "h": "Worked example: warm flat versus cold terrace",
+      "body": "Take two illustrative January bedrooms. A new build flat stays warm overnight with heating low. A 10.5 tog duvet may already feel hot, so 7 tog with a throw for cold snaps is the calmer buy. A Victorian terrace bedroom cools sharply after heating goes off, with a draughty sash window. There, 12 or 13.5 tog plus draught proofing makes sense. Same month, same country, different answer. Your bedroom temperature and insulation matter more than the season name on the packaging. A cheap room thermometer for one week tells you more than guesswork."
+    },
+    {
+      "h": "Children and baby safety",
+      "body": "Adult tog charts do not apply to babies. Babies under 12 months should not sleep with a duvet or pillow in the cot, following NHS safer sleep advice. For toddlers and older children, retailers suggest lower togs than adults, commonly around 3 to 4.5 tog for toddlers and up to about 9 or 10.5 tog for older children, depending on age and room temperature. Always follow current NHS and Lullaby Trust guidance for your child age, and check room temperature rather than piling on bedding. If in doubt, ask a health visitor or GP. Decor never outranks safe sleep."
+    },
+    {
+      "h": "Care, washing and when to replace",
+      "body": "Shake and air the duvet daily when you make the bed. Wash or professionally clean to the label, and dry fully before use, because damp fill smells and can grow mould. A protector under the cover extends time between washes. Replace a duvet when fill clumps, cold spots appear, or it no longer lofts after shaking. Store spares dry, loosely folded, away from damp external walls. In a January UK home, condensation on cold walls can reach bedding stored against them. A breathable storage bag in an internal cupboard beats a sealed box in a cold loft."
+    },
+    {
+      "h": "Decision in one evening",
+      "body": "Put a thermometer in the bedroom for three nights and note waking comfort. Hot and sweaty means drop tog or improve ventilation. Cold shoulders with warm core means duvet too small or cover slipping. Cold all night with heating off means raise tog or reduce draughts. Two sleepers disagreeing means dual tog or two singles. This small record beats buying by season label. Keep the note with bedding sizes so replacement buying is calm and exact."
+    }
+  ],
+  "checklist": [
+    "Judge tog by 3am bedroom temperature, not month.",
+    "Hot sleepers start at 1 to 4.5 tog in warm rooms.",
+    "Most heated bedrooms start at 7 to 10.5 tog.",
+    "Reserve 12 to 15 tog for genuinely cold rooms.",
+    "Match cover size to duvet size, not bed name.",
+    "No duvet or pillow for babies under 12 months.",
+    "Dry fully after washing before use or storage."
+  ],
+  "faqs": [
+    {
+      "q": "What tog duvet is best for winter in the UK?",
+      "a": "In a cold bedroom, 12 to 13.5 tog suits many people, with 15 tog for very cold rooms. In a warm heated flat, 10.5 tog or less may be enough."
+    },
+    {
+      "q": "Is 10.5 tog enough all year?",
+      "a": "For many heated UK bedrooms, yes. Hot sleepers may still need 4.5 tog in summer, and cold rooms may need a throw or higher tog in winter."
+    },
+    {
+      "q": "What tog should a hot sleeper buy?",
+      "a": "Start with 1 to 4.5 tog for warm months and consider 7 tog for cooler months. Breathable casing and a cooler room help as much as tog."
+    },
+    {
+      "q": "Does higher tog mean heavier?",
+      "a": "No. Tog measures warmth, not weight. Down can be warm and light, while some synthetic duvets feel heavier at a lower tog."
+    },
+    {
+      "q": "Can couples use different togs?",
+      "a": "Yes. Dual tog duvets or two single duvets on one bed let each person choose their own warmth without heating the whole bed."
+    }
+  ],
+  "related": [
+    "uk-mattress-size-guide",
+    "winter-bedroom-decor-ideas",
+    "bedroom-sleep-setup"
+  ],
+  "sources": [
+    {
+      "label": "Argos duvet and pillow guide",
+      "url": "https://www.argos.co.uk/features/duvet-and-pillow-guide/"
+    },
+    {
+      "label": "Duvet tog guide compared",
+      "url": "https://www.itogs.com/post/tog-rating-chart-by-season/"
+    }
+  ]
+},
+{
+  "slug": "lvt-vs-laminate-flooring-uk",
+  "title": "LVT vs Laminate Flooring: Which Suits UK Rooms?",
+  "category": "Flooring",
+  "excerpt": "Choose LVT for kitchens, bathrooms, hallways and pets because vinyl does not swell with surface water. Choose laminate for dry living rooms and bedrooms where a hard, wood like surface and lower material cost matter more.",
+  "metaDescription": "LVT vs laminate flooring for UK homes: water, underfloor heating, wear layers, AC ratings, subfloors, lease checks and room by room choices.",
+  "image": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1600&q=80",
+  "alt": "Open plan interior with pale wood flooring and neutral furniture",
+  "readMinutes": 5,
+  "date": "2027-01-02",
+  "sections": [
+    {
+      "h": "Quick answer room by room",
+      "body": "LVT, luxury vinyl tile or plank, is the safer floor where water lands. Kitchens, bathrooms, utility rooms, hallways with wet boots and homes with pets suit LVT. Laminate suits dry living rooms, bedrooms and studies, where its hard surface resists scratches and often costs less in materials. Neither floor fixes a damp or uneven subfloor. Neither is a wet room floor unless the specific system says so. Start with water risk, then underfloor heating, then looks. Checked against maker based UK comparisons on 2 January 2027."
+    },
+    {
+      "h": "What each floor is made of",
+      "body": "Laminate has a high density fibreboard core made from wood fibres, a printed design layer and a hard resin wear surface. It clicks together as a floating floor over underlay. LVT is layered vinyl, often with limestone filler, a printed design and a clear wear layer. It comes as glue down planks, click rigid core planks and loose lay formats. That construction explains the behaviour gap. Wood fibre swells when water reaches joints and edges. Vinyl does not absorb surface water in the same way, though water can still travel under click joints or around edges if sealing is poor."
+    },
+    {
+      "h": "Water is the deciding difference",
+      "body": "A spilled drink wiped up quickly harms neither floor. Standing water, a slow dishwasher leak or bath splashes left in joints are different. Laminate edges can swell, peak and lose surface, and swollen boards usually need replacement. Water resistant laminate buys time, it does not make the core waterproof. Glue down LVT with sealed perimeter is the calmer bathroom choice, while click LVT still needs care at joints and edges. In a UK kitchen with a washing machine, think about leak paths, not just mop water. A floor that survives the bad day is worth more than a showroom sample."
+    },
+    {
+      "h": "Table: LVT and laminate compared",
+      "body": "Use maker data for the exact product, because ranges vary.\n\n| Factor | LVT | Laminate |\n|---|---|---|\n| Core | Vinyl layers | Wood fibre board |\n| Surface water | Withstands splashes | Joints can swell |\n| Best rooms | Kitchen, bathroom, hall | Living room, bedroom |\n| Wear measure | Wear layer in mm | AC rating |\n| Feel | Quieter, warmer | Harder, can sound hollow |\n| Repair | Glue down plank swap easier | Board replacement harder |\n\nA thicker wear layer or higher AC rating helps in busy halls, but grit at the door still scratches both. Mats and felt pads do quiet, cheap work."
+    },
+    {
+      "h": "Underfloor heating and warmth",
+      "body": "Both floors can work over underfloor heating when the maker allows it. A common limit is a floor surface temperature at or below 27 degrees Celsius, so the heating installer and floor fitter must agree settings. Thin glue down LVT transfers heat quickly. Laminate plus underlay insulates more, so heat up can feel slower and the underlay must be rated for underfloor heating. Never guess from the box front. Read the technical sheet for maximum temperature, underlay thermal resistance and acclimatisation. In flats, check lease or freeholder rules on hard flooring and acoustic underlay before ordering."
+    },
+    {
+      "h": "Subfloor, fitting and hidden cost drivers",
+      "body": "Cost drivers in pounds include subfloor levelling, damp proof membrane, underlay or adhesive, skirting removal, door trimming, thresholds and waste cuts. Glue down LVT needs a smooth, dry subfloor, often with smoothing compound. Laminate needs expansion gaps around edges and under door frames, commonly around 8 to 12 mm, covered by skirting or beading. Old floors in pre 2000 homes can contain asbestos in tiles or adhesive. Do not sand, scrape or break suspect material. Get it tested first. A cheap board over a poor subfloor telegraphs every bump and can fail early."
+    },
+    {
+      "h": "Worked example: hall, kitchen and bedroom",
+      "body": "Take an illustrative UK semi. The hall takes wet boots and a dog, so LVT earns its keep. The kitchen has a dishwasher and back door, so LVT again, ideally glue down with sealed edges near appliances. Bedrooms stay dry and quiet matters less, so laminate can save money for better underlay. Matching wood tones across both floors is possible, but plank width, bevel and sheen must be compared in daylight. A near match that clashes at the threshold looks worse than a deliberate change. Order samples and live with them for a few days."
+    },
+    {
+      "h": "Care and mistakes to avoid",
+      "body": "Sweep grit often, mop with a well wrung mop and use cleaner the maker allows. Steam mops harm some floors, so check first. Put mats at external doors and pads under chair legs. Avoid dragging appliances across either surface. Do not fit standard laminate in a bathroom because a sale price tempts you. Do not assume LVT means no preparation. Do not cover damp concrete and hope. Fix leaks, ventilation and subfloor moisture first. The best floor is the one matched to water, heat, noise rules and daily life in that room."
+    },
+    {
+      "h": "Noise, flats and neighbours",
+      "body": "Hard floors transmit impact sound. In flats, lease terms may require acoustic underlay, carpet in bedrooms or permission before hard flooring. Laminate on poor underlay can sound hollow and annoy neighbours below. Glue down LVT is often quieter, but it does not remove the need to check rules. Rugs in halls and under dining chairs cut noise and grit. A floor that breaks lease terms is expensive however well it is fitted. Ask managing agent in writing before ordering."
+    }
+  ],
+  "checklist": [
+    "Map water risk room by room before choosing.",
+    "LVT for kitchen, bathroom, hall and pets.",
+    "Laminate for dry living rooms and bedrooms.",
+    "Check wear layer mm or AC rating for traffic.",
+    "Confirm underfloor heating limit, often 27C surface.",
+    "Check flat lease rules on hard flooring.",
+    "Test suspect old tiles or adhesive for asbestos."
+  ],
+  "faqs": [
+    {
+      "q": "Is LVT better than laminate?",
+      "a": "For wet and busy rooms, usually yes. For dry rooms on a tight budget, laminate can be the better value. Water risk decides first."
+    },
+    {
+      "q": "Can laminate go in a bathroom?",
+      "a": "Standard laminate should stay out of bathrooms. Its wood fibre core can swell at joints. Use LVT or another bathroom rated floor."
+    },
+    {
+      "q": "Which is better with underfloor heating?",
+      "a": "Thin glue down LVT usually transfers heat faster. Both need maker approval and a surface temperature limit, commonly 27 degrees Celsius."
+    },
+    {
+      "q": "Does LVT need underlay?",
+      "a": "Glue down LVT usually goes on prepared subfloor with adhesive. Click LVT may need specific underlay. Follow the exact product instructions."
+    },
+    {
+      "q": "Which scratches less, LVT or laminate?",
+      "a": "Laminate has a very hard surface. LVT depends on wear layer thickness. Grit control and furniture pads matter for both."
+    }
+  ],
+  "related": [
+    "flooring-guide",
+    "kitchen-island-size-clearance-guide",
+    "small-balcony-decor-ideas"
+  ],
+  "sources": [
+    {
+      "label": "LVT vs laminate comparison",
+      "url": "https://www.jobprices.co.uk/guides/lvt-vs-laminate/"
+    },
+    {
+      "label": "Laminate vs LVT UK guide",
+      "url": "https://www.homegraft.co.uk/guides/laminate-vs-lvt"
+    }
+  ]
+},
+{
+  "slug": "kitchen-worktop-quartz-laminate-wood",
+  "title": "Quartz vs Laminate vs Wood Worktops for UK Kitchens",
+  "category": "Kitchen",
+  "excerpt": "Laminate wins on budget and speed, quartz wins on low maintenance and undermount sinks, and solid wood wins on warmth if you will oil it and keep water away from joints. Hot pans need a trivet on all three.",
+  "metaDescription": "Quartz vs laminate vs solid wood kitchen worktops in the UK: heat, water, joints, sinks, templating, maintenance and cost drivers without fake prices.",
+  "image": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1600&q=80",
+  "alt": "Kitchen with clear counters, open shelves and warm wood details",
+  "readMinutes": 5,
+  "date": "2027-01-02",
+  "sections": [
+    {
+      "h": "Quick answer by household habit",
+      "body": "Choose laminate for a tight budget, rental refresh or fast fit. Choose quartz for heavy daily use, easy wiping, consistent stone look and an undermount sink. Choose solid wood for warmth and repairability, if you will oil it and wipe water near the sink. Be honest about habits. A household that leaves puddles by the tap and hot trays on the surface will punish wood and laminate, and can still damage quartz resin with heat. The best worktop is the one whose weakness you can live with. Checked against UK kitchen guides on 2 January 2027."
+    },
+    {
+      "h": "What each material really is",
+      "body": "Laminate worktops are a hard printed surface bonded to a chipboard core, often around 38 mm thick with slimmer options. Quartz is engineered stone, mostly crushed quartz bound with resin, cut from slabs to a template. Solid wood is strips of timber such as oak or walnut glued into boards, commonly around 40 mm thick. Those constructions explain care. Laminate fears water in joints and cut edges. Quartz fears heat on resin. Wood moves with moisture and needs oil, but scratches can be sanded out. No material is indestructible, whatever the showroom says."
+    },
+    {
+      "h": "Heat, water and stains",
+      "body": "Use a trivet on all three. Laminate can scorch. Quartz resin can mark or crack with hot pans. Wood can ring and scorch, though repair is easier. For water, quartz is non porous and does not need sealing. Laminate surface resists stains, but swollen joints do not recover. Wood needs oil, especially around sink and hob, and standing water can blacken it. For stains, quartz and laminate wipe clean easily. Wood can take turmeric, tea and red wine marks that need sanding. If you cook with strong spices daily, that matters more than a sample board suggests."
+    },
+    {
+      "h": "Table: worktop trade offs",
+      "body": "Compare the whole job, not just the slab or board.\n\n| Factor | Laminate | Quartz | Solid wood |\n|---|---|---|---|\n| Budget | Lowest | Highest | Middle |\n| Fit speed | Often one visit | Template then fit | Cut and oil |\n| Undermount sink | Not suitable | Best choice | Possible with care |\n| Heat | Trivet always | Trivet always | Trivet always |\n| Repair | Replace section | Specialist repair | Sand and re-oil |\n| Upkeep | Wipe, seal joints | Wipe only | Oil regularly |\n\nAccess matters too. A quartz slab that cannot turn on a tight UK stair or through a narrow hall may need extra joints."
+    },
+    {
+      "h": "Sinks, hobs and joints",
+      "body": "Sink choice often decides the material. Undermount and Belfast sinks suit quartz and, with proper sealing, wood. Laminate suits inset sinks where cut edges are sealed and protected. Joints near sinks and dishwashers are weak points for laminate because steam and water attack the core. Quartz joints can be near invisible when templated and fitted well. Wood joints need movement allowance and oil on every face, including undersides and cut outs, before fitting. Ask who templates, who cuts, who seals edges and what happens if a unit is out of level. Worktops reveal cabinet errors mercilessly."
+    },
+    {
+      "h": "Cost drivers without fake prices",
+      "body": "Cost drivers in pounds include linear metres, thickness, edge profile, upstands, splashbacks, sink and hob cut outs, tap holes, joints, templating visits, delivery access and disposal of the old top. Laminate is usually cheapest to buy and fit. Wood sits in the middle. Quartz costs most and takes two visits, template after units are in, then fitting after fabrication. Get quotes on the same specification, including cut outs and edges, or comparisons mislead. A low headline price that excludes templating, upstands and waste removal is not low."
+    },
+    {
+      "h": "Worked example: family kitchen, rental, period home",
+      "body": "A busy family kitchen with undermount sink, homework, baking and daily wiping suits quartz if budget allows, with trivets kept by the hob. A rental refresh with inset sink and a need for speed suits good laminate, joints sealed carefully and away from the sink where possible. A period home with an island away from the sink suits wood on the island for warmth, perhaps with quartz or laminate on the wet run. Mixing materials is allowed. Put each surface where its strength matters and its weakness matters least."
+    },
+    {
+      "h": "Safety, dust and fitting checks",
+      "body": "Cutting engineered stone creates silica dust that is dangerous to workers. Use reputable fabricators who control dust properly, and never dry cut quartz at home. Wood and laminate cutting also need dust control, eye protection and secure support. Check unit level, wall straightness and appliance clearances before templating. Confirm hob cut out size from the appliance manual, not the old top. Keep offcuts for chopping boards only if finish is food safe and edges are sealed. A worktop is a daily work surface, so choose for hands, heat, water and cleaning, not only photographs."
+    },
+    {
+      "h": "Edge profile and daily hands",
+      "body": "Edge shape changes comfort and damage. Square edges look sharp and modern but chip more easily on stone and feel hard on forearms. Slightly rounded or pencil edges suit family kitchens. Waterfall ends look dramatic and cost more in material and fitting. Upstands protect wall junctions but must be sealed. Breakfast bar overhang needs support and knee space. Run your hand along samples. Worktops are touched every day, so edge comfort is not a minor detail."
+    }
+  ],
+  "checklist": [
+    "Decide sink type before material.",
+    "Trivet on laminate, quartz and wood, always.",
+    "Keep laminate joints away from sink and dishwasher steam.",
+    "Oil wood on all faces, including cut outs.",
+    "Quote same edges, cut outs and upstands for comparison.",
+    "Check stair and door access for quartz slabs.",
+    "Use reputable fabricators for engineered stone dust control."
+  ],
+  "faqs": [
+    {
+      "q": "Which worktop is best overall?",
+      "a": "Quartz suits heavy use and low upkeep. Laminate suits budget and speed. Wood suits warmth and repair if you will oil it."
+    },
+    {
+      "q": "Can you put hot pans on quartz?",
+      "a": "No. Quartz resin can mark or crack with heat. Use a trivet every time, just as with laminate and wood."
+    },
+    {
+      "q": "Is wood worktop hard to maintain?",
+      "a": "It needs oiling, especially near sink and hob, and water should not sit on it. In return, scratches can be sanded and re-oiled."
+    },
+    {
+      "q": "Can laminate have an undermount sink?",
+      "a": "Generally no, because cut edges expose the core to water. Choose quartz for undermount, or an inset sink with laminate."
+    },
+    {
+      "q": "Why does quartz take longer to fit?",
+      "a": "Units go in first, then the top is templated, fabricated off site and fitted on a second visit. Laminate and wood are cut on site."
+    }
+  ],
+  "related": [
+    "kitchen-cabinet-colours-guide",
+    "paint-kitchen-cabinets-guide",
+    "kitchen-styling-guide"
+  ],
+  "sources": [
+    {
+      "label": "Worktop materials compared",
+      "url": "https://kitchenfitterglasgow.co.uk/guides/laminate-vs-quartz-vs-solid-wood-worktops/"
+    },
+    {
+      "label": "Kitchen worktops compared",
+      "url": "https://www.avelline.co.uk/blog/kitchen-worktops-compared"
+    }
+  ]
+},
+{
+  "slug": "how-to-clean-tile-grout-safely",
+  "title": "How to Clean Tile Grout Safely Without Damage",
+  "category": "Bathroom",
+  "excerpt": "Start with a nylon brush and pH neutral cleaner. Use mould remover only as its label directs, never mix bleach with vinegar or descaler, and keep acids off marble and natural stone.",
+  "metaDescription": "How to clean tile grout safely in UK bathrooms: black mould, soap scum, coloured grout, natural stone warnings, ventilation and when to regrout.",
+  "image": "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1600&q=80",
+  "alt": "Serene bathroom with a freestanding bath, pale tiles and natural textures",
+  "readMinutes": 5,
+  "date": "2027-01-02",
+  "sections": [
+    {
+      "h": "Quick answer and safety first",
+      "body": "Open a window, run the extractor fan and wear rubber gloves. Scrub grout with a nylon brush and a pH neutral tile and grout cleaner, rinse with clean water and dry. For black mould, use a suitable mould and mildew remover exactly as its label directs, with eye protection. Never mix cleaning products. Bleach mixed with acid such as vinegar, lemon or limescale remover can release chlorine gas. Bleach mixed with ammonia is also dangerous. Use one product at a time and rinse between products. Checked against UK cleaning and safety guidance on 2 January 2027."
+    },
+    {
+      "h": "Why grout goes grey, orange or black",
+      "body": "Most UK grout is cement based and porous, so it absorbs dirty water, soap scum, shampoo and body oils. Grey grout is often soil. Orange or pink staining can be soap and bacteria friendly film in damp corners. Black spots usually mean mould feeding on moisture and residue. Hard water areas add limescale, especially around shower heads and lower tiles. Silicone sealant is different from grout. Mould can grow into silicone and may not clean out fully, so black silicone often needs cutting out and resealing. Diagnose the material before you scrub harder."
+    },
+    {
+      "h": "Match cleaner to tile and grout",
+      "body": "Ceramic and porcelain tiles tolerate more cleaners than natural stone. Marble, limestone and travertine need pH neutral stone cleaner. Acids such as vinegar and lemon can etch and dull them permanently. Coloured grout can fade with bleach or peroxide, so test a hidden patch. Dark grout should not be bleached routinely. Bicarbonate of soda paste, often mixed about two parts bicarb to one part water, can help light soil where tile and grout guides allow it. Keep abrasive paste off polished stone. Wire brushes and metal scourers scratch tile and tear grout, so use nylon."
+    },
+    {
+      "h": "Table: problem, method, avoid",
+      "body": "Work from gentle to strong, and stop when the grout is clean.\n\n| Problem | Try first | Avoid |\n|---|---|---|\n| Grey soil | pH neutral cleaner, nylon brush | Wire brush |\n| Soap scum | Bicarb paste where allowed, rinse | Mixing cleaners |\n| Black mould spots | Mould remover per label, ventilate | Bleach plus vinegar |\n| Limescale on ceramic | Suitable descaler per label | Acid on natural stone |\n| Coloured grout | Patch test, gentle cleaner | Routine bleach |\n| Black silicone | Clean, then reseal if ingrained | Endless scrubbing |\n\nIf mould returns in the same place, look for leaks, failed sealant or poor ventilation behind the tiles."
+    },
+    {
+      "h": "Step by step for shower grout",
+      "body": "Clear bottles and loose hair first. Wet the grout, apply cleaner and leave it for the label dwell time so chemistry does the work. Scrub along lines with a narrow nylon brush in short strokes. Rinse thoroughly, because residue attracts dirt and can irritate skin. Dry with a microfibre cloth or squeegee tiles and run the fan after showering. For floor grout, vacuum or sweep first so grit does not become mud. Work in sections and change rinse water often. A small area done properly beats a whole room smeared with dirty solution."
+    },
+    {
+      "h": "Ventilation stops mould coming back",
+      "body": "Cleaning without drying is a short term fix. In England, bathroom extract guidance is built around removing moist air, and every UK home benefits from a working fan, trickle vents and opening windows after showers where safe. Wipe or squeegee shower walls, hang towels to dry and keep bottles off grout lines. Condensation on cold external walls feeds mould behind storage. If a fan is noisy, weak or venting into a loft, get it checked. Renters should report persistent mould and leaks to the landlord or agent in writing, with photos and dates."
+    },
+    {
+      "h": "Worked example: black spots in one corner",
+      "body": "Take an illustrative shower corner that turns black every month. Cleaning lifts the spots, but the silicone is split and the fan timer stops as soon as the light goes off. Water sits in the corner and mould returns. The lasting fix is reseal the joint, run extraction longer, squeegee after use and keep shampoo bottles out of the corner. If tiles sound hollow, grout crumbles or the wall stays damp, water may be behind the tiling. That needs investigation, not stronger bleach. Cost drivers in pounds are cleaner, brushes, sealant, fan repair and, if needed, regrouting labour."
+    },
+    {
+      "h": "When to regrout or call for help",
+      "body": "Regrout when grout is cracked, missing, powdery or stained through despite correct cleaning. Rake out failed grout to a sound depth, clean dust, then regrout and seal if the product requires it. Do not smear new grout over mouldy, crumbling lines. Call a tiler or plumber for leaks, loose tiles, damp walls or mould across a large area. People with asthma or mould sensitivity should avoid disturbing heavy mould and seek advice. Clean grout should look even, feel sound and stay clean with weekly wiping and dry air."
+    },
+    {
+      "h": "Weekly routine that prevents deep cleans",
+      "body": "After showers, squeegee walls and run extraction. Weekly, wipe grout lines with pH neutral cleaner and rinse. Monthly, inspect silicone, fan grille and corners where bottles sit. Move bottles so bases dry. Wash bath mats and shower curtains to label, because they hold moisture against tiles. This routine takes minutes and prevents the black corner that needs strong chemicals. In hard water areas, dry chrome and lower tiles to slow limescale. Prevention is gentler than rescue."
+    }
+  ],
+  "checklist": [
+    "Ventilate, gloves on, one product at a time.",
+    "Never mix bleach with vinegar, descaler or ammonia.",
+    "pH neutral cleaner and nylon brush first.",
+    "Acids off marble, limestone and travertine.",
+    "Patch test coloured grout.",
+    "Squeegee and run fan after showers.",
+    "Reseal black silicone, regrout crumbling lines."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best way to clean grout?",
+      "a": "Use a pH neutral tile and grout cleaner with a nylon brush, rinse and dry. Move to mould remover only for black mould, per label."
+    },
+    {
+      "q": "Can I use vinegar on grout?",
+      "a": "Avoid routine vinegar, especially on natural stone and coloured grout. Never mix vinegar with bleach, because that can release chlorine gas."
+    },
+    {
+      "q": "Why does grout turn black again?",
+      "a": "Moisture, soap residue, failed silicone or poor ventilation lets mould return. Fix drying and leaks, not just the stain."
+    },
+    {
+      "q": "Does bicarbonate of soda clean grout?",
+      "a": "It can help light soil as a paste where tile guides allow. Keep it off polished stone and rinse well."
+    },
+    {
+      "q": "When should grout be replaced?",
+      "a": "When it cracks, crumbles, goes missing or stays stained through. New grout needs sound, clean joints to bond."
+    }
+  ],
+  "related": [
+    "spa-bathroom-guide",
+    "condensation-on-windows-guide",
+    "washing-machine-maintenance-guide"
+  ],
+  "sources": [
+    {
+      "label": "Clean black grout guide",
+      "url": "https://www.plumbworld.co.uk/blog/how-to-clean-grout-that-has-turned-black"
+    },
+    {
+      "label": "How to clean grout",
+      "url": "https://tidygo.net/articles/how-to-clean-grout"
+    }
+  ]
+},
+{
+  "slug": "radiator-valve-numbers-trv-guide",
+  "title": "Radiator Valve Numbers: What TRV Settings Mean",
+  "category": "Heating",
+  "excerpt": "TRV numbers set room temperature, not radiator heat. On many UK valves 3 is about 20C, 2 about 16C and the snowflake is frost protection. Set living rooms around 3 and bedrooms around 2 to 3.",
+  "metaDescription": "What radiator valve numbers mean in the UK: TRV settings 1 to 5 in degrees, frost symbol, room by room settings, thermostat room rule and stuck valves.",
+  "image": "https://images.unsplash.com/photo-1631679706909-1844bbd07221?auto=format&fit=crop&w=1600&q=80",
+  "alt": "Living room arranged around a fireplace with balanced seating",
+  "readMinutes": 5,
+  "date": "2027-01-02",
+  "sections": [
+    {
+      "h": "Quick answer: numbers are room temperatures",
+      "body": "A thermostatic radiator valve, or TRV, is a small thermostat for one radiator. It senses air around the valve head and adjusts hot water flow. When the room reaches the setting, the radiator cools. That is normal, not a fault. On many UK valves, 3 is about 20 degrees Celsius. Energy Saving Trust guidance is to use the lowest setting that keeps the room comfortable, starting around 3 to 4 for rooms you use most and 2 to 3 for bedrooms and less used rooms. Checked against maker and Energy Saving Trust based guides on 2 January 2027."
+    },
+    {
+      "h": "Table: TRV numbers in degrees",
+      "body": "Exact temperatures vary by make, so treat this as a starting chart and check your valve leaflet.\n\n| Setting | Rough room temperature | Typical use |\n|---|---|---|\n| 0 | Off | Only when system allows |\n| Snowflake or star | About 7 to 8C | Frost protection |\n| 1 | About 12C | Spare room, hall |\n| 2 | About 16C | Bedroom, landing |\n| 3 | About 20C | Living room, office |\n| 4 | About 24C | Bathroom, cold room |\n| 5 or max | About 28C, fully open | Rarely needed |\n\nHalf marks sit between numbers. A room thermometer tells you what your setting really gives."
+    },
+    {
+      "h": "Set rooms by use, then adjust slowly",
+      "body": "Living rooms and home offices usually start at 3. Bedrooms often suit 2 to 3, cooler for sleep but not cold enough for condensation. Halls and landings can sit at 1 to 2. Spare rooms need frost protection or low background heat in cold weather, not full off for long periods, because cold surfaces invite condensation and mould. Bathrooms may need 3 to 4 for comfort and drying towels, with ventilation running. Change one number at a time and wait a day. TRVs react slowly, and chasing settings hourly teaches you nothing."
+    },
+    {
+      "h": "The thermostat room rule",
+      "body": "The room with the main wall thermostat should usually have its radiator fully open or without a TRV. Otherwise the TRV can shut that radiator while the wall thermostat still calls for heat, and the boiler keeps running for other rooms. Programmer, room thermostat and TRVs have different jobs. The programmer decides when heating runs. The room thermostat decides overall temperature. TRVs fine tune each room. If one room is always cold while others are hot, balancing, sludge, air in radiators or an undersized radiator may be the cause, not the number on the valve."
+    },
+    {
+      "h": "Why a radiator goes cold at setting 3",
+      "body": "If the room is already about 20C, a TRV at 3 closes down and the radiator cools. Sun through south facing glass, cooking, a wood burner or many people can warm the air near the valve. Curtains over the valve, a radiator cover or furniture tight against the head can trap warm air and fool it. Energy Saving Trust generally does not recommend radiator covers for this reason. Keep the head in free air. If the whole radiator is cold from the start, check boiler pressure and controls to the manual, bleed air if top is cold, and see our radiator bleeding guide."
+    },
+    {
+      "h": "Worked example: January evening settings",
+      "body": "Take an illustrative UK house at 6pm in January. Living room TRV 3, kitchen diner 3, bedrooms 2, bathroom 4 before showers then back to 3, hall 1 to 2, spare room snowflake or 1 during a cold snap. The wall thermostat room radiator stays open. Doors to unused rooms stay shut. That setup heats people, not empty air. Cost drivers in pounds are gas or electricity unit price, boiler efficiency, insulation and how long heating runs. Turning unused rooms down saves only if doors, draughts and condensation are managed too."
+    },
+    {
+      "h": "Stuck TRV pin and safe checks",
+      "body": "After summer, a TRV pin under the head can stick shut, leaving a cold radiator. With heating off and radiator cool, many heads unscrew or unclip by hand to the maker instructions. The small pin should move in and spring back with gentle pressure from a flat tool. Do not pull it out, bend it or use force. A little movement is enough. If water leaks, the valve body is damaged or you are unsure, stop and call a heating engineer. Gas boiler work and sealed system repairs are professional jobs. Renters should report faults rather than dismantle valves."
+    },
+    {
+      "h": "Smart TRVs, heat pumps and limits",
+      "body": "Smart TRV heads can schedule rooms separately, but they still need correct boiler control, open bypass routes and maker setup. Heat pump systems often run lower flow temperatures for longer, and closing many radiators can harm efficiency or cause cycling. Follow the heat pump installer guidance before zoning aggressively. TRVs do not fix poor insulation, single glazing draughts or a boiler short cycling. They are room trim, not magic. Set them thoughtfully, keep heads clear, and judge comfort with a thermometer at sitting height, away from the radiator itself."
+    },
+    {
+      "h": "Record settings room by room",
+      "body": "Write each room, TRV setting and morning temperature on one note. Change one room at a time. After a week, patterns appear. A bedroom at 2 that stays 18C is fine. A living room at 4 that never passes 18C points to radiator size, balancing, draughts or boiler settings. Notes stop random turning and help a heating engineer if you call one. Keep note near boiler manual, not on the radiator where heat fades ink."
+    }
+  ],
+  "checklist": [
+    "Living rooms start around TRV 3, about 20C.",
+    "Bedrooms start around 2 to 3.",
+    "Snowflake is frost protection, not comfort heat.",
+    "Keep valve heads clear of curtains and covers.",
+    "Thermostat room radiator usually fully open.",
+    "Adjust one step, then wait a day.",
+    "Call an engineer for leaks or stuck valve bodies."
+  ],
+  "faqs": [
+    {
+      "q": "What does 3 mean on a radiator valve?",
+      "a": "On many UK TRVs, 3 is about 20 degrees Celsius room temperature. The radiator cools once the room reaches that setting."
+    },
+    {
+      "q": "What should bedroom TRVs be set to?",
+      "a": "Start at 2 to 3. That is roughly 16 to 20 degrees Celsius on many valves. Adjust for comfort and condensation."
+    },
+    {
+      "q": "What is the snowflake on a TRV?",
+      "a": "Frost protection. The valve opens only if the room falls to about 7 to 8 degrees Celsius, helping protect pipes in empty rooms."
+    },
+    {
+      "q": "Why is my radiator cold when heating is on?",
+      "a": "The room may already be at the TRV setting, the head may be trapped by curtains, air may be in the radiator, or the pin may be stuck."
+    },
+    {
+      "q": "Should TRVs be turned to 5 to heat faster?",
+      "a": "No. A higher number sets a higher final room temperature. It does not make the boiler heat the room much faster."
+    }
+  ],
+  "related": [
+    "bleed-radiator-guide",
+    "condensation-on-windows-guide",
+    "winter-bedroom-decor-ideas"
+  ],
+  "sources": [
+    {
+      "label": "Radiator valve numbers guide",
+      "url": "https://heathacks.com/heating/guides/radiator-valve-settings/"
+    },
+    {
+      "label": "TRV settings room by room",
+      "url": "https://boxheat.co.uk:443/help-and-advice/thermostatic-radiator-valves"
+    }
+  ]
+},
+{
+  "slug": "small-bathroom-storage-no-drilling-uk",
+  "title": "Small Bathroom Storage Ideas Without Drilling",
+  "category": "Bathroom",
+  "excerpt": "Use five no drill zones: freestanding shelf over the toilet, tension or adhesive shower caddy, over door hooks, a slim trolley beside the basin and lidded boxes under the sink, all measured in centimetres first.",
+  "metaDescription": "Small bathroom storage without drilling for UK renters: over toilet shelves, shower caddies, over door hooks, slim trolleys, humidity and deposit safety.",
+  "image": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=1600&q=80",
+  "alt": "Serene bathroom with a freestanding bath and soft natural light",
+  "readMinutes": 5,
+  "date": "2027-01-02",
+  "sections": [
+    {
+      "h": "Quick answer: five zones, measured first",
+      "body": "Small rented bathrooms gain storage from vertical and dead space, not bigger furniture. Use a freestanding shelf over the toilet, a tension pole or water resistant adhesive caddy in the shower, hooks on the back of the door, a slim trolley beside the basin or bath, and lidded boxes under the sink. Measure width, depth, height and door swing in centimetres before buying. Leave at least 2 cm spare so units slide in and air can move. Checked against UK renter guides on 2 January 2027. Humidity control matters as much as boxes, or mould grows behind them."
+    },
+    {
+      "h": "Over the toilet without touching tiles",
+      "body": "A freestanding etagere straddles the toilet on legs and puts shelves above the cistern. Typical units are about 55 to 65 cm wide and 25 to 30 cm deep, but your cistern decides. Measure cistern width, height and lid clearance. You must still lift the lid for flush repairs, so leave clear space above it. Check internal leg width against the widest part of the pan, not just the cistern. Pad feet to protect vinyl or tile. Closed boxes on the top shelf hide spares, while towels sit lower where hands reach. Nothing screws into the wall, so deposit risk stays low."
+    },
+    {
+      "h": "Shower storage that survives steam",
+      "body": "Tension pole caddies wedge between bath or shower floor and ceiling and adjust to height. They suit renters because they leave no holes, but the pole must sit vertical and shelves must not overload one side. Water resistant adhesive caddies can work on smooth tile, glass or mirror when the surface is cleaned and dried first. Suction cups often slip on textured tile and in steam. Keep heavy bottles low. Leave gaps so water drains and air dries the corner. A caddy that traps a wet sponge against grout creates the mould you are trying to avoid."
+    },
+    {
+      "h": "Door, trolley and under sink zones",
+      "body": "Over door hook rails use the back of the bathroom door for towels and robes. Check door thickness, commonly about 35 to 44 mm, and the gap at the top so the door still closes. Padded or flat hooks protect paint. A slim rolling trolley about 15 to 25 cm wide fits beside a basin or bath if door swing and knee space allow. Under the sink, stackable lidded boxes and a riser shelf work around the waste pipe. Measure around the pipe, not just the cupboard. A tension rod can hang spray bottles by triggers in a vanity unit."
+    },
+    {
+      "h": "Table: zone, measure, deposit risk",
+      "body": "Plan each zone lightly rather than stuffing one corner.\n\n| Zone | No drill option | Measure first |\n|---|---|---|\n| Over toilet | Freestanding shelf | Cistern width, lid clearance |\n| Shower | Tension pole caddy | Ceiling height, bath edge |\n| Door back | Over door hooks | Door thickness, top gap |\n| Beside basin | Slim trolley | Gap width minus 2 cm |\n| Under sink | Lidded boxes, riser | Pipe position, depth |\n\nCost drivers in pounds are material, rust resistance and whether boxes have lids. Bathroom metal that is not rust resistant marks floors and fails early."
+    },
+    {
+      "h": "Humidity is half the storage job",
+      "body": "Bathrooms need moisture removed after showers. Run the extractor fan, open a window where safe and keep storage a few centimetres off cold external walls so air moves. Aim for a room that dries between uses rather than staying steamy all day. Do not store medicines long term in a humid bathroom if the label says cool and dry. Keep mains powered hairdryers, heaters and radios out of the bathroom. Electrical Safety First warns against portable mains appliances in bathrooms. Storage should not encourage unsafe habits or block the fan, window or towel rail heat."
+    },
+    {
+      "h": "Worked example: pedestal basin, no cupboard",
+      "body": "Take an illustrative rented bathroom with pedestal basin and no vanity. An over toilet shelf holds towels and spare rolls. A 20 cm trolley beside the basin holds daily toiletries in lidded boxes. Over door hooks take robes. A tension caddy lifts shampoo off the bath edge. Nothing drills into tile, and every piece can move at tenancy end. The room still needs a clear floor path and door swing. If the trolley blocks knees at the toilet or the shelf stops cistern access, it is too big, however neat it looks online."
+    },
+    {
+      "h": "What to avoid in a rented bathroom",
+      "body": "Avoid adhesive on wallpaper, flaking paint or textured tile. Avoid overloading adhesive hooks beyond maker weight limits. Avoid baskets that sit in bath water and stay damp. Avoid blocking trickle vents, extractor grilles or radiator valves. Check your tenancy agreement before any fixing, even small screws. Photograph walls before and after removable storage if you are worried about marks. Choose rust resistant, washable materials and clean boxes monthly. Good renter storage is reversible, dry and boring in the best way. It gives every bottle a home and leaves the room easy to clean."
+    },
+    {
+      "h": "Decant less, edit more",
+      "body": "Storage fails when every hotel miniature and duplicate bottle stays. Keep daily items in bathroom, spares in a labelled box elsewhere if space is tight. Decanting into matching bottles looks calm but adds cleaning and label confusion, especially with medicines and cleaning chemicals. Never decant bleach or descaler into unlabelled bottles. Editing one shelf often beats buying another unit. Small bathrooms feel larger when surfaces are mostly clear and towels have air to dry."
+    }
+  ],
+  "checklist": [
+    "Measure in centimetres, leave 2 cm spare.",
+    "Freestanding over toilet shelf, lid clearance kept.",
+    "Tension caddy before suction cups in steam.",
+    "Check door thickness for over door hooks.",
+    "Slim trolley only if door swing stays clear.",
+    "Lidded boxes around under sink pipework.",
+    "Run fan and keep storage off cold walls."
+  ],
+  "faqs": [
+    {
+      "q": "How can renters add bathroom storage without drilling?",
+      "a": "Use freestanding over toilet shelves, tension pole caddies, over door hooks, slim trolleys and under sink boxes. Measure first and check tenancy terms."
+    },
+    {
+      "q": "Are adhesive shower caddies safe for tiles?",
+      "a": "Water resistant adhesive on clean smooth tile can work within weight limits. Avoid wallpaper, flaking paint and textured surfaces."
+    },
+    {
+      "q": "What size trolley fits a small bathroom?",
+      "a": "Slim trolleys about 15 to 25 cm wide are common. Measure your gap and leave at least 2 cm spare plus door swing clearance."
+    },
+    {
+      "q": "Should medicines be stored in the bathroom?",
+      "a": "Often no, because humidity and heat can affect them. Follow the medicine label and choose a cool dry place if directed."
+    },
+    {
+      "q": "How do I stop mould behind storage?",
+      "a": "Run extraction, dry the room after showers, keep units off cold walls and avoid trapping wet items against grout or sealant."
+    }
+  ],
+  "related": [
+    "spa-bathroom-guide",
+    "storage-and-organisation",
+    "rental-friendly-decor"
+  ],
+  "sources": [
+    {
+      "label": "Small bathroom storage no drilling",
+      "url": "https://cosyflatclub.com/small-bathroom-storage-no-drilling/"
+    },
+    {
+      "label": "UK renter bathroom storage",
+      "url": "https://www.tidynook.co.uk/2026/12/small-bathroom-storage-ideas-renters-uk.html"
+    }
+  ]
+},
+{
+  "slug": "dining-chair-seat-height-guide",
+  "title": "Dining Chair Seat Height: Table and Apron Fit",
+  "category": "Dining",
+  "excerpt": "Most dining chairs sit 45 to 48 cm high for a 74 to 76 cm table. Leave about 28 to 30 cm from seat to tabletop and at least 18 cm from seat to the underside of the apron.",
+  "metaDescription": "Dining chair seat height guide in cm: standard table heights, apron clearance, armchair tuck in, seat depth, place width and a worked example.",
+  "image": "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=1600&q=80",
+  "alt": "An inviting dining room with a wooden table, comfortable chairs and pendant lighting",
+  "readMinutes": 5,
+  "date": "2027-01-02",
+  "sections": [
+    {
+      "h": "Quick answer: start from the table",
+      "body": "Dining chair seat height is a relationship, not a chair label. Most dining tables are about 74 to 76 cm high. Most adult dining chairs sit about 45 to 48 cm from floor to top of seat. That leaves roughly 28 to 30 cm between seat and tabletop for thighs, napkin and comfortable leaning. Measure the compressed cushion, not the showroom loft. A soft seat that sinks 4 cm changes the fit. Checked against furniture sizing guides on 2 January 2027. If you remember one sum, table height minus about 30 cm gives starting seat height."
+    },
+    {
+      "h": "Table: table height and seat height",
+      "body": "Use ranges, then sit in the chair at your table if possible.\n\n| Table height | Starting seat height | Note |\n|---|---|---|\n| 72 cm | 41 to 44 cm | Low or lounge dining |\n| 74 cm | 43 to 46 cm | Common UK table |\n| 75 to 76 cm | 45 to 48 cm | Standard dining |\n| 78 cm | 47 to 50 cm | Tall table |\n| 86 to 91 cm | 61 to 66 cm | Counter height, footrest helps |\n\nChildren, shorter adults and wheelchair users need individual fit, not averages. Feet should rest supported and knees should not press the apron."
+    },
+    {
+      "h": "The apron is the hidden measurement",
+      "body": "Many tables have an apron, the rail under the top between legs. Thigh clearance is seat to underside of apron, not seat to tabletop. Aim for at least about 18 cm, more if you cross legs or sit long. A thick top plus deep apron can turn a standard table into a knee trap. Measure floor to lowest obstruction, which may be apron, drawer box, stretcher or trestle beam. Subtract seat height. If the result is under 18 cm, choose a lower seat, a table without deep apron, or accept chairs that cannot tuck close. Dining comfort lives in that hidden gap."
+    },
+    {
+      "h": "Armchairs must tuck under",
+      "body": "Dining armchairs feel generous until arms hit the apron and chairs stand proud of the table. Arm height is often about 62 to 68 cm. For tuck in, arm top must sit below apron underside, with a couple of centimetres spare. Measure arm height at its highest point and width between arms against leg spacing. Corner legs can block wide chairs even when height works. In small UK dining rooms, armless side chairs with two armchairs at the ends often give comfort without stealing circulation space. Test pushing the chair in fully before buying a set."
+    },
+    {
+      "h": "Seat depth, width and place setting",
+      "body": "Seat height alone does not make a chair comfortable. Seat depth around 40 to 45 cm suits many adults, but a deep seat pushes shorter legs forward and stops backs reaching support. Allow about 60 cm of table width per person for elbows and settings, 50 cm as a tight minimum. Chair width, leg splay and table leg position decide how many truly fit. Leave about 75 to 90 cm behind chairs to pull out and stand, more where a walkway passes. A table that seats eight on paper can seat six in a real room with a sideboard and door swing."
+    },
+    {
+      "h": "Worked example: 76 cm table with apron",
+      "body": "Take an illustrative table 76 cm high with apron underside at 66 cm. A chair seat at 47 cm gives 29 cm to tabletop, which is in range. Apron clearance is 66 minus 47, which is 19 cm, just enough. An armchair with arms at 67 cm will not tuck under, because arms sit above apron underside. A lower seat at 45 cm gives 21 cm apron clearance but may feel low for taller diners. That trade off is the real buying decision. Cost drivers in pounds are frame material, upholstery, armrests and whether chairs stack or fold."
+    },
+    {
+      "h": "Bench, banquette and mixed seating",
+      "body": "Benches save space along a wall and suit family dining, but seat height and depth still matter. A bench that is too deep makes adults perch and children kneel. Banquette seating should let feet rest and table edge sit close without trapping thighs. Mixed chairs can look relaxed if seat heights align within a couple of centimetres. Vintage chairs often sit lower than modern tables expect. Measure every chair in a mixed set. Cushions can raise a low hard seat, but loose pads slide and change apron clearance. Fix pads securely if you use them."
+    },
+    {
+      "h": "Buying checks before a full set",
+      "body": "Measure tabletop height, apron underside, leg spacing and room pull out space. Sit for ten minutes, not ten seconds. Check feet support, back support, arm clearance and whether you can stand without pushing the table. For online buying, ask for seat height to compressed cushion, arm height, overall width and depth. Photograph your tape measure readings and keep them with room dimensions. A beautiful chair at the wrong height makes every meal slightly awkward. Correct height is invisible, which is exactly why it works."
+    },
+    {
+      "h": "Children, guests and accessibility",
+      "body": "Children need feet supported, not dangling, for long meals. A firm booster or footrest helps, checked for stability. Older guests may prefer arms and a slightly higher seat to stand, provided apron clearance still works. Wheelchair users need knee space under table and clear approach, which aprons and stretchers can block. Measure the person and the table together. Inclusive dining is not a style extra. It is whether everyone can sit, eat and leave comfortably."
+    }
+  ],
+  "checklist": [
+    "Measure tabletop and apron underside in cm.",
+    "Standard seat height is about 45 to 48 cm.",
+    "Leave 28 to 30 cm seat to tabletop.",
+    "Leave at least 18 cm seat to apron.",
+    "Arm top must sit below apron to tuck in.",
+    "Allow about 60 cm table width per person.",
+    "Leave 75 to 90 cm behind chairs to stand."
+  ],
+  "faqs": [
+    {
+      "q": "What is standard dining chair seat height?",
+      "a": "About 45 to 48 cm for most adults at a 74 to 76 cm dining table, measured to the compressed seat."
+    },
+    {
+      "q": "How much space between chair seat and table?",
+      "a": "About 28 to 30 cm to the tabletop, and at least about 18 cm to the underside of the apron for thighs."
+    },
+    {
+      "q": "Why do my dining chairs not tuck under?",
+      "a": "Arm height may be above the apron underside, or chair width may clash with table legs. Measure both before buying."
+    },
+    {
+      "q": "What seat height for a 75 cm table?",
+      "a": "Start around 45 to 46 cm, then check apron clearance and sit in the chair if possible."
+    },
+    {
+      "q": "How much table width per person?",
+      "a": "About 60 cm per person is comfortable. Fifty centimetres is a tight minimum for occasional use."
+    }
+  ],
+  "related": [
+    "dining-table-size-guide",
+    "coffee-table-size-shape-guide",
+    "furniture-arrangement-guide"
+  ],
+  "sources": [
+    {
+      "label": "Dining chair height guide",
+      "url": "https://www.sitendo.com/blog/dining-chair-height"
+    },
+    {
+      "label": "Dining chair seat height",
+      "url": "https://www.sizemarker.com/blog/dining-chair-seat-height"
+    }
+  ]
+},
+{
+  "slug": "wall-panelling-styles-mdf-wood-uk",
+  "title": "Wall Panelling Styles: MDF, Wood, Height and Rooms",
+  "category": "Walls",
+  "excerpt": "Painted MDF suits dry rooms and Shaker style boxes. Timber suits visible grain and period homes. Dado height around 90 to 110 cm protects halls, while three quarter height around 150 to 180 cm suits bedrooms.",
+  "metaDescription": "Wall panelling styles for UK homes: Shaker, tongue and groove, board and batten, MDF vs wood, dado and three quarter heights, moisture and cost drivers.",
+  "image": "https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=1600&q=80",
+  "alt": "A serene japandi interior with low wooden furniture and soft neutral tones",
+  "readMinutes": 5,
+  "date": "2027-01-02",
+  "sections": [
+    {
+      "h": "Quick answer by room and finish",
+      "body": "If panelling will be painted in a dry room, MDF is straight, stable and smooth. If grain should show or the house is period, timber earns its place. Shaker boxes and board and batten suit modern UK bedrooms and halls. Tongue and groove suits cottages, utility rooms and bathroom walls away from direct splash. Raised panels suit formal period rooms. Height changes the effect more than style name. Dado height protects walls. Three quarter height makes a feature. Full height turns the wall into joinery and shows every uneven joint. Checked against UK joinery guides on 2 January 2027."
+    },
+    {
+      "h": "Styles explained in plain terms",
+      "body": "Shaker panelling is flat rectangular frames, often MDF strips on a flat wall. Panel mouldings are thin frames applied to plaster, so the wall itself becomes the panel and depth stays minimal. Board and batten uses vertical battens over boards or wall, with a cap rail. Tongue and groove boards slot together for a continuous lined surface. Slat and fluted panels create rhythm and shadow, but gaps show dust and cutting errors. Raised and fielded panels sit inside frames and belong to traditional joinery. Choose by wall condition and skill, not only by photograph."
+    },
+    {
+      "h": "Heights: dado, three quarter and full",
+      "body": "Dado or half height around 90 to 110 cm works in halls, dining rooms and staircases, where bags, coats and chair backs knock walls. Three quarter height around 150 to 180 cm suits bedrooms behind beds and living rooms with tall ceilings. Picture rail height in period rooms may sit around 195 to 240 cm depending on ceiling. Full height to ceiling is bold and needs careful setting out around doors, sockets and coving. Avoid stopping exactly halfway without a reason. Line the rail with a window sill, headboard, picture rail or door detail so the height looks intentional."
+    },
+    {
+      "h": "Table: material, best use, limit",
+      "body": "Material choice is moisture, finish and movement.\n\n| Material | Best use | Limit |\n|---|---|---|\n| Standard MDF | Painted dry rooms | Swells if wet |\n| Moisture resistant MDF | Humid rooms, not wet zones | Not waterproof |\n| Softwood pine | Tongue and groove, painted frames | Knots, movement |\n| Oak hardwood | Visible grain, period work | Cost, weight, staining fixings |\n| PVC or SPC panels | Splash prone areas | Printed finish, edge sealing |\n\nMoisture resistant MDF is not a shower lining. Direct splash zones need tile or a wet area panel system designed for that job."
+    },
+    {
+      "h": "Setting out boxes without maths tears",
+      "body": "Measure wall width at floor, rail height and ceiling, because older walls taper. Decide end margins, then divide remaining width by number of boxes or gaps. Keep boxes similar width and avoid a narrow sliver at one end. Mark sockets, radiators, switches and picture lights before cutting. Battens around 60 to 90 mm wide with gaps around 30 to 45 cm suit many board and batten walls. Slim mouldings around 25 to 40 mm suit picture frame boxes. Tape the layout on the wall and live with it for a day. Furniture height will reveal whether the rail fights the headboard or sofa back."
+    },
+    {
+      "h": "Worked example: bedroom feature wall",
+      "body": "Take an illustrative bedroom wall 360 cm wide with a king bed centred. Three quarter panelling to 160 cm sits above most headboards and leaves calm wall above. End margins of 20 cm each side leave 320 cm. Four boxes with three internal battens can be set out evenly once batten width is included. Paint panelling and wall the same colour for a quiet architectural effect, or paint panelling deeper for contrast. Cost drivers in pounds are sheet or batten material, primer, filler, caulk, paint, socket moves and joiner time. Spray finish costs more than brush painting."
+    },
+    {
+      "h": "Fixing, filling and painting sequence",
+      "body": "Walls must be sound, dry and reasonably flat. Find studs, pipes and cables before screwing. Adhesive plus pins suits many MDF strips on flat plaster, while heavier timber frames need mechanical fixing. Prime MDF edges well, because cut edges drink paint. Fill pin holes, caulk wall junctions neatly and sand between coats. Two thin coats beat one thick coat that sags in corners. In halls, durable eggshell or satin trim paint wipes better than flat matt. Keep a labelled offcut and paint tin for touch ups. Panelling that cannot be repaired after knocks becomes a liability."
+    },
+    {
+      "h": "Rentals, damp and when not to panel",
+      "body": "Renters need written permission for glued or screwed panelling, because removal damages paint and plaster. Peel and stick panels can still mark walls and trap moisture. Do not panel over damp, mould or leaking pipes. Fix the cause, let the wall dry and check salts or staining. External cold walls with condensation need ventilation and insulation thought before covering. Listed buildings and conservation areas may need consent for internal changes in some cases, so check before altering historic fabric. Good panelling adds order and protection. Bad panelling hides problems and makes them expensive."
+    },
+    {
+      "h": "Sockets, radiators and future access",
+      "body": "Panelling must not bury stopcocks, junction boxes, radiator valves or access panels. Cut neat openings and keep removable sections where services hide. Socket extenders may be needed when battens add depth, and electrical work must follow UK rules and competence. Radiators may need brackets moved if panelling sits behind them, which can mean draining heating. Plan services before style. A beautiful wall that blocks a valve turns a small leak into joinery damage."
+    }
+  ],
+  "checklist": [
+    "Painted dry room: MDF is a sensible start.",
+    "Visible grain or period detail: consider timber.",
+    "Dado height about 90 to 110 cm for halls.",
+    "Three quarter height about 150 to 180 cm for bedrooms.",
+    "Moisture resistant MDF is not waterproof.",
+    "Tape layout and check sockets, radiators, headboard.",
+    "Fix damp before covering any wall."
+  ],
+  "faqs": [
+    {
+      "q": "Is MDF or wood better for wall panelling?",
+      "a": "MDF suits painted panelling in dry rooms because it is straight and smooth. Wood suits visible grain and period detail."
+    },
+    {
+      "q": "What height should wall panelling be?",
+      "a": "Dado height around 90 to 110 cm suits halls. Three quarter height around 150 to 180 cm suits many bedrooms and feature walls."
+    },
+    {
+      "q": "Can MDF panelling go in a bathroom?",
+      "a": "Moisture resistant MDF can suit humid areas away from direct splash. It is not waterproof and should not line a shower."
+    },
+    {
+      "q": "Does panelling make a room look smaller?",
+      "a": "Full height heavy panelling can, especially in low rooms. Half height or same colour panelling usually feels calmer."
+    },
+    {
+      "q": "Can renters install wall panelling?",
+      "a": "Only with landlord permission for fixings or adhesive. Removal can damage paint and plaster, so reversible options need care."
+    }
+  ],
+  "related": [
+    "limewash-paint-walls-guide",
+    "wallpaper-vs-paint-walls",
+    "north-facing-bedroom-paint-colours"
+  ],
+  "sources": [
+    {
+      "label": "Wall panelling ideas UK",
+      "url": "https://oakandnook.co.uk/wall-panelling-ideas/"
+    },
+    {
+      "label": "Types of wall panelling",
+      "url": "https://heritagejoiners.co.uk/guides/types-of-wall-panelling"
+    }
+  ]
+},
+{
+  "slug": "south-facing-room-paint-colours-uk",
+  "title": "South-Facing Room Paint Colours That Stay Calm",
+  "category": "Colour",
+  "excerpt": "South facing UK rooms need cooling, not warming. Choose neutral or cool undertones, muted blues, sage greens and soft greys, and test large samples at midday and evening before committing.",
+  "metaDescription": "South facing room paint colours for UK homes: cool undertones, whites that stay white, glare, fading, sample testing and palettes by room use.",
+  "image": "https://images.unsplash.com/photo-1618221118493-9cfa1a1c00da?auto=format&fit=crop&w=1600&q=80",
+  "alt": "Bright living room with a large mirror reflecting windows and seating",
+  "readMinutes": 5,
+  "date": "2027-01-02",
+  "sections": [
+    {
+      "h": "Quick answer: cool the light, do not fight it",
+      "body": "A south facing UK room receives direct sun for much of the day, strongest around midday and afternoon. Colours look stronger, whites can glare and warm creams can turn yellow. Choose cool or neutral undertones to balance the golden light. Soft sage, muted blue, blue grey and clean off white usually stay calm. Be careful with buttery cream, honey beige, peachy pink and yellow green, because south light pushes warm undertones forward. Checked against UK decorating guides on 2 January 2027. The room does not need warming up. It needs colour that holds its nerve."
+    },
+    {
+      "h": "Confirm aspect and watch the sun patch",
+      "body": "Stand at the main window facing out and check a compass. South facing glass gets a clear sun patch that moves across floor and furniture. In summer the sun is high and intense. In winter it sits lower and reaches deeper into the room, which is why a January afternoon can feel bright even when days are short. Note where glare hits screens, where fabrics fade and which wall takes direct light. A colour that works on the shaded wall may wash out opposite the window. Aspect is a starting point, but trees, extensions and neighbouring buildings change real light."
+    },
+    {
+      "h": "Undertones decide the result",
+      "body": "Every paint has an undertone. White can lean yellow, pink, grey or blue. Grey can lean warm beige or cool blue. In south light, warm undertones get louder. Look for descriptions such as cool, clean, grey based, blue based or green based. Be cautious with creamy, buttery, golden and honeyed if the room already feels hot. Greige, grey mixed with beige, can warm considerably. Cool sage and dusty blue often look balanced because sunlight removes their chill. Test undertones side by side on white card, because shop lighting hides the difference."
+    },
+    {
+      "h": "Table: colour families for south light",
+      "body": "Use families, then sample exact shades in your room.\n\n| Family | Why it works | Watch out |\n|---|---|---|\n| Clean off white | Stays fresh, less yellow | Brightest whites can glare |\n| Blue grey | Cools golden light | Too icy in evening lamps |\n| Sage green | Calm, natural, balanced | Yellow green turns acid |\n| Muted blue | Holds colour in sun | Vivid blue can shout |\n| Deep green or navy | Strong light supports depth | Needs good evening lighting |\n| Warm terracotta | Cosy in small doses | Can feel hot at midday |\n\nMatt finishes soften glare. Eggshell woodwork adds gentle sheen without mirror shine."
+    },
+    {
+      "h": "Whites that stay white",
+      "body": "The safest south facing white is neutral or slightly cool, with a touch of grey to reduce glare. Very bright white on a sun wall can hurt eyes and make furniture look dull by contrast. Creamy white that looked soft in the shop can read yellow by afternoon. Paint large A4 samples with two coats and move them around the room. Check morning, midday, late afternoon and evening with lamps on. Compare ceiling, walls and woodwork together. A cool wall with warm cream woodwork can look dirty, while matching undertones keeps the scheme intentional."
+    },
+    {
+      "h": "Worked example: living room with oak floor",
+      "body": "Take an illustrative south facing living room with warm oak flooring and a pale sofa. A buttery cream wall plus oak plus afternoon sun may become yellow on yellow. A soft blue grey or sage wall cools the floor and lets the sofa stay light. Cushions can carry warmer rust or ochre in small doses. Curtains or blinds control glare at peak sun and protect fabrics. Cost drivers in pounds are paint quality, primer over strong existing colour, lining paper repairs and whether woodwork needs repainting to match undertone. Samples are cheap insurance."
+    },
+    {
+      "h": "Fading, heat and furnishings",
+      "body": "Strong sun fades fabrics, rugs, artwork and wood finishes unevenly. Rotate cushions, move rugs occasionally and use blinds or voiles during peak hours when the room is empty. Lightfastness ratings matter for curtains and upholstery in south rooms. Dark colours can look rich because light supports them, but they also show dust and may heat the feel of the room in summer. Pale carpets can bleach in patches. Plan furniture placement so valuable pieces are not in the harshest sun patch all day. Paint choice and sun control work together."
+    },
+    {
+      "h": "Sample method that prevents regret",
+      "body": "Shortlist three colours maximum. Paint each on A4 lining paper with two coats, label the back and tape samples to different walls. Live with them for at least one bright day and one evening. Photographs help memory but screens shift colour, so trust your eyes in the room. Check sample against flooring, sofa, curtains and woodwork. If a colour only works at one time of day, it does not work. South facing rooms reward muted, cool leaning colour and punish warm guesswork. Sample properly and the light becomes an asset."
+    },
+    {
+      "h": "Evening light can undo a good choice",
+      "body": "South rooms change character after sunset. Cool blue grey that felt fresh at noon can feel chilly under warm lamps if lighting is weak. Layer lamps at sitting height, use warm white bulbs consistently and test samples at night. Deep colours need light to show depth. Pale colours need texture so they do not look flat. Paint, bulbs and curtains are one system. Judge the room at the hours you actually use it most."
+    }
+  ],
+  "checklist": [
+    "Choose cool or neutral undertones first.",
+    "Beware buttery cream turning yellow at midday.",
+    "Soft sage, muted blue and blue grey stay calm.",
+    "Test A4 samples morning, midday and evening.",
+    "Matt walls reduce glare in strong sun.",
+    "Use blinds to protect fabrics from fading.",
+    "Match wall and woodwork undertones."
+  ],
+  "faqs": [
+    {
+      "q": "What colours suit a south facing room?",
+      "a": "Cool and neutral colours suit best: clean off white, blue grey, sage green, muted blue and deeper green or navy where light is strong."
+    },
+    {
+      "q": "Why does cream look yellow in my south facing room?",
+      "a": "Warm sunlight pushes yellow undertones forward. A creamy paint can read buttery or peachy by afternoon."
+    },
+    {
+      "q": "Can I use dark colours in a south facing room?",
+      "a": "Yes. Strong light supports deep green, navy and charcoal better than a north room. Check evening lighting so it does not feel flat."
+    },
+    {
+      "q": "What white is best for south facing walls?",
+      "a": "A neutral or slightly cool off white with a touch of grey usually stays clean and reduces glare compared with bright warm white."
+    },
+    {
+      "q": "How should I test paint samples?",
+      "a": "Paint large A4 samples with two coats, move them around walls and check morning, midday, afternoon and evening lamp light."
+    }
+  ],
+  "related": [
+    "north-facing-bedroom-paint-colours",
+    "colour-palettes-by-room",
+    "colour-theory-for-beginners"
+  ],
+  "sources": [
+    {
+      "label": "South facing room colours UK",
+      "url": "https://spirehomes.org.uk/south-facing-room-colours-uk/"
+    },
+    {
+      "label": "Paint colours for south facing rooms",
+      "url": "https://www.bapainting.co.uk/blog/best-paint-colours-for-south-facing-rooms-decorating-guide"
+    }
+  ]
+}
 ];
